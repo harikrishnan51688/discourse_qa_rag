@@ -1,0 +1,1264 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 553715,
+        "name": "Mayank Singh ",
+        "username": "23f1001516",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png",
+        "created_at": "2024-11-10T06:51:59.231Z",
+        "cooked": "<p>My specific doubt is on the topic: can someone explain this statement in simple language?</p>\n<p>My doubt is: </p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt: <br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/9/999e09a4870f4b60a0c956480543b2df7095c8e2.png\" data-download-href=\"/uploads/short-url/lUXE7wmLuBdSPUbGDWOKS1dhesW.png?dl=1\" title=\"Screenshot 2024-11-10 120200\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/9/999e09a4870f4b60a0c956480543b2df7095c8e2.png\" alt=\"Screenshot 2024-11-10 120200\" data-base62-sha1=\"lUXE7wmLuBdSPUbGDWOKS1dhesW\" width=\"690\" height=\"105\" data-dominant-color=\"F4F4F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2024-11-10 120200</span><span class=\"informations\">847×129 8.2 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-11-10T06:52:24.481Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 3.4,
+        "yours": false,
+        "topic_id": 156029,
+        "topic_slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+        "display_username": "Mayank Singh ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17991,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/1",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 553727,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2024-11-10T07:21:48.307Z",
+        "cooked": "<p>It is saying the “hypothesis” mentioned in the question is about the words which are starting with consonants. like CC and CV. Thats why to calculate the percentage in favor of hypothesis we will consider CC and CV (these are the only ones which are starting with Consonants) and VV and VC will not be considered.<br>\nSo, ques is saying percentage which confirms hypothesis(words starts with conso followed by conso)<br>\nWords starts with conso= CV+CC=20+60=80<br>\nwords that confirms the hypo are CC only because they are ending with conso too. Percentage=60/80*100=75%</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-11-10T07:21:48.307Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 33.2,
+        "yours": false,
+        "topic_id": 156029,
+        "topic_slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/2",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 553728,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2024-11-10T07:23:23.124Z",
+        "cooked": "<p>And upload the whole questions that will make things easier for people helping you.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-11-10T07:23:23.124Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 8.0,
+        "yours": false,
+        "topic_id": 156029,
+        "topic_slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/3",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 553730,
+        "name": "Mayank Singh ",
+        "username": "23f1001516",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png",
+        "created_at": "2024-11-10T07:28:18.001Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0fab91d6dd9fdebd33b76ccfad737a40e5f4d5.png\" data-download-href=\"/uploads/short-url/AonklBmIbanKCZqMv3b438KRZ7T.png?dl=1\" title=\"Screenshot 2024-11-10 120210\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/f/ff0fab91d6dd9fdebd33b76ccfad737a40e5f4d5_2_690x354.png\" alt=\"Screenshot 2024-11-10 120210\" data-base62-sha1=\"AonklBmIbanKCZqMv3b438KRZ7T\" width=\"690\" height=\"354\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/f/ff0fab91d6dd9fdebd33b76ccfad737a40e5f4d5_2_690x354.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0fab91d6dd9fdebd33b76ccfad737a40e5f4d5.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0fab91d6dd9fdebd33b76ccfad737a40e5f4d5.png 2x\" data-dominant-color=\"EDEDF0\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2024-11-10 120210</span><span class=\"informations\">955×491 53.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-11-10T07:28:18.001Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 7.6,
+        "yours": false,
+        "topic_id": 156029,
+        "topic_slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+        "display_username": "Mayank Singh ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39529,
+          "username": "Gurkirat",
+          "name": "Gurkirat Singh",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17991,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/4",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 553731,
+        "name": "Mayank Singh ",
+        "username": "23f1001516",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png",
+        "created_at": "2024-11-10T07:28:38.070Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/e/bed4cc958a56e2efee776367539e91e36b54ab6f.png\" data-download-href=\"/uploads/short-url/reaDE93Dl5eGw6789OpFrPEfuBp.png?dl=1\" title=\"Screenshot 2024-11-10 120235\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/e/bed4cc958a56e2efee776367539e91e36b54ab6f_2_690x326.png\" alt=\"Screenshot 2024-11-10 120235\" data-base62-sha1=\"reaDE93Dl5eGw6789OpFrPEfuBp\" width=\"690\" height=\"326\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/e/bed4cc958a56e2efee776367539e91e36b54ab6f_2_690x326.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/e/bed4cc958a56e2efee776367539e91e36b54ab6f_2_1035x489.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/e/bed4cc958a56e2efee776367539e91e36b54ab6f.png 2x\" data-dominant-color=\"FCFCFC\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2024-11-10 120235</span><span class=\"informations\">1165×552 24.6 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-11-10T07:28:38.070Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 7.6,
+        "yours": false,
+        "topic_id": 156029,
+        "topic_slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+        "display_username": "Mayank Singh ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 17991,
+          "username": "23f1001516",
+          "name": "Mayank Singh ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17991,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/5",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 553732,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2024-11-10T07:29:21.608Z",
+        "cooked": "<p>Yeah its fine i solved it either way i was telling for future purpose. <img src=\"https://emoji.discourse-cdn.com/google/+1.png?v=12\" title=\":+1:\" class=\"emoji\" alt=\":+1:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-11-10T07:29:21.608Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 2.6,
+        "yours": false,
+        "topic_id": 156029,
+        "topic_slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 17991,
+          "username": "23f1001516",
+          "name": "Mayank Singh ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/6",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      553715,
+      553727,
+      553728,
+      553730,
+      553731,
+      553732
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      759
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in the solution of question 2 in AQ6.5",
+  "id": 156029,
+  "title": "Doubt in the solution of question 2 in AQ6.5",
+  "posts_count": 6,
+  "created_at": "2024-11-10T06:51:59.035Z",
+  "views": 21,
+  "reply_count": 3,
+  "like_count": 2,
+  "last_posted_at": "2024-11-10T07:29:21.608Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-the-solution-of-question-2-in-aq6-5",
+  "category_id": 20,
+  "word_count": 198,
+  "deleted_at": null,
+  "user_id": 17991,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/9/999e09a4870f4b60a0c956480543b2df7095c8e2.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_156029",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 847,
+      "height": 129,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/9/999e09a4870f4b60a0c956480543b2df7095c8e2.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "W6 aq 6.5",
+      "id": 155368,
+      "title": "W6 aq 6.5",
+      "slug": "w6-aq-6-5",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/e/6e63289e5744aa8cb67b5e50e5877f7c7346fc37_2_1024x435.png",
+      "created_at": "2024-11-02T20:05:52.180Z",
+      "last_posted_at": "2024-11-03T02:42:30.619Z",
+      "bumped": true,
+      "bumped_at": "2024-11-03T02:42:30.619Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 20,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 38034,
+            "username": "NidhishwarReddy",
+            "name": "nidhish",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nidhishwarreddy/{size}/156434_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in options",
+      "id": 157150,
+      "title": "Doubt in options",
+      "slug": "doubt-in-options",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/5/456105f8cd8a83b4d9059d745885c36b938fbe33_2_1024x768.jpeg",
+      "created_at": "2024-11-24T01:32:21.587Z",
+      "last_posted_at": "2024-11-24T11:27:02.621Z",
+      "bumped": true,
+      "bumped_at": "2024-11-24T11:27:02.621Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 8,
+          "name": "week-6",
+          "slug": "week-6"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 18,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 36809,
+            "username": "kri526",
+            "name": "Krishna Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kri526/{size}/111230_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 30846,
+            "username": "24f2002843",
+            "name": "Loading... ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47774/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Activity 5.7",
+      "id": 37879,
+      "title": "Activity 5.7",
+      "slug": "activity-5-7",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-03-07T05:54:20.976Z",
+      "last_posted_at": "2022-03-07T06:58:22.011Z",
+      "bumped": true,
+      "bumped_at": "2022-03-07T06:58:22.011Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 88,
+          "name": "week-5-feedback",
+          "slug": "week-5-feedback"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 23,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8474,
+            "username": "21f3001826",
+            "name": "Shrishti Jain",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001826/{size}/19790_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 45,
+            "username": "rahul_gupta",
+            "name": "RAHUL GUPTA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rahul_gupta/{size}/18087_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "AQ6.5 doubt",
+      "id": 156255,
+      "title": "AQ6.5 doubt",
+      "slug": "aq6-5-doubt",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8b97577acfe2bd4829e6ec37a398d7ff2561d180_2_1024x586.png",
+      "created_at": "2024-11-13T02:50:43.221Z",
+      "last_posted_at": "2024-11-13T03:02:36.830Z",
+      "bumped": true,
+      "bumped_at": "2024-11-13T03:02:36.830Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 8,
+          "name": "week-6",
+          "slug": "week-6"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 19,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 38053,
+            "username": "24f3001020",
+            "name": "Gagan Panth",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3001020/{size}/111592_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in Week 6 A.Q. 6.5",
+      "id": 97072,
+      "title": "Doubt in Week 6 A.Q. 6.5",
+      "slug": "doubt-in-week-6-a-q-6-5",
+      "posts_count": 5,
+      "reply_count": 2,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2023-07-28T17:12:29.322Z",
+      "last_posted_at": "2023-08-01T13:23:08.359Z",
+      "bumped": true,
+      "bumped_at": "2023-08-01T13:23:08.359Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 8,
+          "name": "week-6",
+          "slug": "week-6"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 84,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 20287,
+            "username": "ITz_INX",
+            "name": "Aditya Ramprasad Vaidhya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/itz_inx/{size}/94584_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 11428,
+            "username": "22f1000218",
+            "name": "Rishita Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1000218/{size}/13796_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 18578,
+            "username": "Manaswi",
+            "name": "Siripurapu Manaswi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manaswi/{size}/66738_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 3230,
+            "username": "shriaviator",
+            "name": "Srinivas Chilukuri",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/59ef9b/{size}.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 13670,
+            "username": "pds_staff",
+            "name": "Discourse Staff",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pds_staff/{size}/71791_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 553727,
+      "username": "Gurkirat",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+      "created_at": "2024-11-10T07:21:48.307Z",
+      "cooked": "<p>It is saying the “hypothesis” mentioned in the question is about the words which are starting with consonants. like CC and CV. Thats why to calculate the percentage in favor of hypothesis we will consider CC and CV (these are the only ones which are starting with Consonants) and VV and VC will not be considered.<br>\nSo, ques is saying percentage which confirms hypothesis(words starts with conso followed by conso)<br>\nWords starts with conso= CV+CC=20+60=80<br>\nwords that confirms the hypo are CC only because they are ending with conso too. Percentage=60/80*100=75%</p>",
+      "post_number": 2,
+      "topic_id": 156029,
+      "url": "/t/doubt-in-the-solution-of-question-2-in-aq6-5/156029/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 39529,
+        "username": "Gurkirat",
+        "name": "Gurkirat Singh",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 17991,
+        "username": "23f1001516",
+        "name": "Mayank Singh ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 17991,
+      "username": "23f1001516",
+      "name": "Mayank Singh ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001516/{size}/86804_2.png"
+    },
+    "last_poster": {
+      "id": 39529,
+      "username": "Gurkirat",
+      "name": "Gurkirat Singh",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

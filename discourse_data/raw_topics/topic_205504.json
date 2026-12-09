@@ -1,0 +1,1128 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 777725,
+        "name": "Shreyasi Kundu",
+        "username": "Shreyasi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+        "created_at": "2026-06-10T16:13:06.349Z",
+        "cooked": "<p>Week-1 content just got released, but there is no week-0 yet.. Will it be released later? Or is it skipped? I know it’s just revision <img src=\"https://emoji.discourse-cdn.com/google/sweat_smile.png?v=15\" title=\":sweat_smile:\" class=\"emoji\" alt=\":sweat_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"> but I wanted to attempt those</p>\n<p><a class=\"mention\" href=\"/u/23f3002782\">@23f3002782</a></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-06-11T07:30:26.010Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 68,
+        "readers_count": 67,
+        "score": 73.6,
+        "yours": false,
+        "topic_id": 205504,
+        "topic_slug": "week-0-content",
+        "display_username": "Shreyasi Kundu",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 3,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 54771,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/week-0-content/205504/1",
+        "can_assign": false,
+        "user_cakedate": "2025-09-26",
+        "user_birthdate": "1904-10-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 3
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 3,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 777739,
+        "name": "Thanoj Sai Krishna Veeramalla ",
+        "username": "Thanoj",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/thanoj/{size}/151880_2.png",
+        "created_at": "2026-06-10T16:54:04.011Z",
+        "cooked": "<p>They are available in the youtube playlist<br>\n“<a href=\"https://www.youtube.com/watch?v=k4oWqYT6tjk&amp;list=PLZ2ps__7DhBbLZ6RdNTIXvFdaMpvqagt0\" rel=\"noopener nofollow ugc\">https://www.youtube.com/watch?v=k4oWqYT6tjk&amp;list=PLZ2ps__7DhBbLZ6RdNTIXvFdaMpvqagt0</a>”</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-06-10T16:54:04.011Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 64,
+        "readers_count": 63,
+        "score": 47.8,
+        "yours": false,
+        "topic_id": 205504,
+        "topic_slug": "week-0-content",
+        "display_username": "Thanoj Sai Krishna Veeramalla ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://www.youtube.com/watch?v=k4oWqYT6tjk&list=PLZ2ps__7DhBbLZ6RdNTIXvFdaMpvqagt0",
+            "internal": false,
+            "reflection": false,
+            "clicks": 6
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 57885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/week-0-content/205504/2",
+        "can_assign": false,
+        "user_cakedate": "2026-02-04",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 777742,
+        "name": "Shreyasi Kundu",
+        "username": "Shreyasi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+        "created_at": "2026-06-10T17:08:33.844Z",
+        "cooked": "<p>Thanks, but I do have the videos already, just wanted to attempt the questions.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-06-10T17:08:33.844Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 59,
+        "readers_count": 58,
+        "score": 26.8,
+        "yours": false,
+        "topic_id": 205504,
+        "topic_slug": "week-0-content",
+        "display_username": "Shreyasi Kundu",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 57885,
+          "username": "Thanoj",
+          "name": "Thanoj Sai Krishna Veeramalla ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/thanoj/{size}/151880_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 54771,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/week-0-content/205504/3",
+        "can_assign": false,
+        "user_cakedate": "2025-09-26",
+        "user_birthdate": "1904-10-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 778259,
+        "name": "Shreyasi Kundu",
+        "username": "Shreyasi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+        "created_at": "2026-06-12T11:37:03.101Z",
+        "cooked": "<p>It is now available, thanks team!</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-06-12T11:37:03.101Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 19.0,
+        "yours": false,
+        "topic_id": 205504,
+        "topic_slug": "week-0-content",
+        "display_username": "Shreyasi Kundu",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 54771,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/week-0-content/205504/4",
+        "can_assign": false,
+        "user_cakedate": "2025-09-26",
+        "user_birthdate": "1904-10-26",
+        "reactions": [
+          {
+            "id": "confetti_ball",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      777725,
+      777739,
+      777742,
+      778259
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      93
+    ],
+    [
+      4,
+      91
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 366,
+      "name": "term2-2026",
+      "slug": "term2-2026"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Week-0 content",
+  "id": 205504,
+  "title": "Week-0 content",
+  "posts_count": 4,
+  "created_at": "2026-06-10T16:13:06.162Z",
+  "views": 92,
+  "reply_count": 1,
+  "like_count": 7,
+  "last_posted_at": "2026-06-12T11:37:03.101Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "week-0-content",
+  "category_id": 24,
+  "word_count": 71,
+  "deleted_at": null,
+  "user_id": 54771,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_205504",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Statistic 2 - open session content",
+      "id": 47935,
+      "title": "Statistic 2 - open session content",
+      "slug": "statistic-2-open-session-content",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-05-10T15:21:58.416Z",
+      "last_posted_at": "2022-05-10T15:51:01.158Z",
+      "bumped": true,
+      "bumped_at": "2022-05-10T15:51:01.158Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 36,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8116,
+            "username": "22ds1000264",
+            "name": "Kalpana Subramani",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/bbce88/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7142,
+            "username": "Partha",
+            "name": "Partha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/partha/{size}/7493_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Should I do the Week 0 content?",
+      "id": 195485,
+      "title": "Should I do the Week 0 content?",
+      "slug": "should-i-do-the-week-0-content",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-02-02T18:02:15.542Z",
+      "last_posted_at": "2026-02-04T05:06:42.123Z",
+      "bumped": true,
+      "bumped_at": "2026-02-04T05:06:42.123Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 132,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 56474,
+            "username": "25f3002735",
+            "name": "Aamir",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f17d59/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 50735,
+            "username": "Hx_xA",
+            "name": "Hiba Sineen",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 50633,
+            "username": "25f2007057",
+            "name": "MD Danish Alam ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007057/{size}/120558_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Hindi lectures",
+      "id": 195618,
+      "title": "Hindi lectures",
+      "slug": "hindi-lectures",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-02-06T14:11:00.317Z",
+      "last_posted_at": "2026-02-06T14:13:02.534Z",
+      "bumped": true,
+      "bumped_at": "2026-02-06T14:13:02.534Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 365,
+          "name": "term1-2026",
+          "slug": "term1-2026"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 50,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 51571,
+            "username": "25f3000685",
+            "name": "Sayantan Chakraborty",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000685/{size}/166731_2.png",
+            "flair_name": "aws-activity-group",
+            "flair_group_id": 891,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 39529,
+            "username": "Gurkirat",
+            "name": "Gurkirat Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "How to solve this Question",
+      "id": 15001,
+      "title": "How to solve this Question",
+      "slug": "how-to-solve-this-question",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/2X/8/8cf83370e04b311eeb393d5224626947f54096a3_2_1024x576.png",
+      "created_at": "2021-09-10T06:52:22.384Z",
+      "last_posted_at": "2021-09-10T06:52:22.494Z",
+      "bumped": true,
+      "bumped_at": "2021-09-10T06:52:22.494Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 39,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 705,
+            "username": "Yashchoudhary",
+            "name": "Yash choudhary ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/yashchoudhary/{size}/271_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Can someone provide the link for week 10 stats open session video",
+      "id": 144018,
+      "title": "Can someone provide the link for week 10 stats open session video",
+      "slug": "can-someone-provide-the-link-for-week-10-stats-open-session-video",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2024-08-26T09:50:16.140Z",
+      "last_posted_at": "2024-08-26T09:50:16.309Z",
+      "bumped": true,
+      "bumped_at": "2024-08-26T09:50:16.309Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 12,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 30929,
+            "username": "Jayson",
+            "name": "Sarvesh Bhavedia",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/j/aeb1de/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 778259,
+      "username": "Shreyasi",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+      "created_at": "2026-06-12T11:37:03.101Z",
+      "cooked": "<p>It is now available, thanks team!</p>",
+      "post_number": 4,
+      "topic_id": 205504,
+      "url": "/t/week-0-content/205504/4",
+      "accepter_username": "Shreyasi"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 54771,
+        "username": "Shreyasi",
+        "name": "Shreyasi Kundu",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 57885,
+        "username": "Thanoj",
+        "name": "Thanoj Sai Krishna Veeramalla ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/thanoj/{size}/151880_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 54771,
+      "username": "Shreyasi",
+      "name": "Shreyasi Kundu",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png"
+    },
+    "last_poster": {
+      "id": 54771,
+      "username": "Shreyasi",
+      "name": "Shreyasi Kundu",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png"
+    },
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=k4oWqYT6tjk&list=PLZ2ps__7DhBbLZ6RdNTIXvFdaMpvqagt0",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 6,
+        "user_id": 57885,
+        "domain": "www.youtube.com",
+        "root_domain": "youtube.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

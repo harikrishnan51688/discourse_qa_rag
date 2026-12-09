@@ -1,0 +1,943 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 700061,
+        "name": "aryan kulhari",
+        "username": "aryan_kulhari02",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/97f17d/{size}.png",
+        "created_at": "2025-11-20T06:34:26.376Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/0/1081542937c856e41468a791c539fc33634973ca.png\" data-download-href=\"/uploads/short-url/2m0IXiJ00D3cuqEc2msSvhqvIIG.png?dl=1\" title=\"Screenshot 2025-11-19 180252\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/0/1081542937c856e41468a791c539fc33634973ca_2_690x388.png\" alt=\"Screenshot 2025-11-19 180252\" data-base62-sha1=\"2m0IXiJ00D3cuqEc2msSvhqvIIG\" width=\"690\" height=\"388\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/0/1081542937c856e41468a791c539fc33634973ca_2_690x388.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/0/1081542937c856e41468a791c539fc33634973ca_2_1035x582.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/0/1081542937c856e41468a791c539fc33634973ca_2_1380x776.png 2x\" data-dominant-color=\"DFE0E3\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2025-11-19 180252</span><span class=\"informations\">1917×1079 214 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2025-11-20T06:34:26.376Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 9.8,
+        "yours": false,
+        "topic_id": 191822,
+        "topic_slug": "options-not-visible-graded-assignment-stats-2-week-8-for-ques-11-to-19",
+        "display_username": "aryan kulhari",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 49591,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/options-not-visible-graded-assignment-stats-2-week-8-for-ques-11-to-19/191822/1",
+        "can_assign": false,
+        "user_cakedate": "2025-06-19",
+        "user_birthdate": "1904-12-23",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 700063,
+        "name": "Hiba Sineen",
+        "username": "Hx_xA",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+        "created_at": "2025-11-20T06:39:23.496Z",
+        "cooked": "<p>This Query was asked earlier by <strong>A LOT</strong> of people like <strong>A LOT OF PEOPLE</strong>…..</p>\n<p>The team has said that the question is configured as incorrectly and that they will be removing this question from evaluation and so the Evaluation will be done for remaining questions. So you don’t have to attend the answers to those questions.</p>\n<p>We have also received an email regarding the same.</p>\n<p>oh and btw, the deadline is over.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2025-11-20T06:39:33.767Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 4.2,
+        "yours": false,
+        "topic_id": 191822,
+        "topic_slug": "options-not-visible-graded-assignment-stats-2-week-8-for-ques-11-to-19",
+        "display_username": "Hiba Sineen",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50735,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/options-not-visible-graded-assignment-stats-2-week-8-for-ques-11-to-19/191822/2",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "user_birthdate": "1904-03-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      700061,
+      700063
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      295
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    },
+    {
+      "id": 37,
+      "name": "operational",
+      "slug": "operational"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Options not visible graded assignment stats 2 week 8 for ques 11 to 19",
+  "id": 191822,
+  "title": "Options not visible graded assignment stats 2 week 8 for ques 11 to 19",
+  "posts_count": 2,
+  "created_at": "2025-11-20T06:34:26.051Z",
+  "views": 26,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2025-11-20T06:39:23.496Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "options-not-visible-graded-assignment-stats-2-week-8-for-ques-11-to-19",
+  "category_id": 24,
+  "word_count": 83,
+  "deleted_at": null,
+  "user_id": 49591,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/0/1081542937c856e41468a791c539fc33634973ca_2_1024x576.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_191822",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1917,
+      "height": 1079,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/0/1081542937c856e41468a791c539fc33634973ca.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 576,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/0/1081542937c856e41468a791c539fc33634973ca_2_1024x576.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Question is not visible properly in GA-8",
+      "id": 191681,
+      "title": "Question is not visible properly in GA-8",
+      "slug": "question-is-not-visible-properly-in-ga-8",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/b/fb15151af06b17c5b135a64410f73b3962d3c8b3.png",
+      "created_at": "2025-11-17T17:20:09.713Z",
+      "last_posted_at": "2025-11-26T14:13:45.047Z",
+      "bumped": true,
+      "bumped_at": "2025-11-26T14:13:45.047Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 246,
+          "name": "diploma-level",
+          "slug": "diploma-level"
+        },
+        {
+          "id": 340,
+          "name": "term1-2025",
+          "slug": "term1-2025"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        },
+        {
+          "id": 10,
+          "name": "week-8",
+          "slug": "week-8"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 61,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 52658,
+            "username": "25ds3000131",
+            "name": "Avinash",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25ds3000131/{size}/143288_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 50735,
+            "username": "Hx_xA",
+            "name": "Hiba Sineen",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 50898,
+            "username": "25f2006981",
+            "name": "Edakkolathur Stash Joseph",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006981/{size}/126800_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in graded assignment",
+      "id": 191806,
+      "title": "Doubt in graded assignment",
+      "slug": "doubt-in-graded-assignment",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2025-11-19T17:28:50.905Z",
+      "last_posted_at": "2025-11-19T17:48:40.447Z",
+      "bumped": true,
+      "bumped_at": "2025-11-19T17:48:40.447Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 28,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 21084,
+            "username": "23f2001637",
+            "name": "HARSHITA KUMARI ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001637/{size}/67994_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 50735,
+            "username": "Hx_xA",
+            "name": "Hiba Sineen",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Statistics for Data science II",
+      "id": 134700,
+      "title": "Statistics for Data science II",
+      "slug": "statistics-for-data-science-ii",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c8eb4fc6f535933c9f3ae05fa92cd9d56d1cd61_2_1024x480.png",
+      "created_at": "2024-06-14T11:38:10.078Z",
+      "last_posted_at": "2024-06-14T11:38:10.240Z",
+      "bumped": true,
+      "bumped_at": "2024-06-14T11:38:10.240Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 50,
+      "category_id": 7,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 29591,
+            "username": "TWINKSTAR22",
+            "name": "Pragati Chaddha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/twinkstar22/{size}/112008_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "No options given in the week 8 graded assignment last questions?",
+      "id": 191257,
+      "title": "No options given in the week 8 graded assignment last questions?",
+      "slug": "no-options-given-in-the-week-8-graded-assignment-last-questions",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/2/123bed56d6c17c4894681fcb89686dc1b652eb75_2_1024x623.png",
+      "created_at": "2025-11-11T15:34:05.396Z",
+      "last_posted_at": "2025-11-11T15:57:59.468Z",
+      "bumped": true,
+      "bumped_at": "2025-11-11T15:57:59.468Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 39,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 50937,
+            "username": "25f2008117",
+            "name": "Rishi wadhwani",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008117/{size}/123182_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 50827,
+            "username": "Narya1501",
+            "name": "Namita Arya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/narya1501/{size}/143626_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats-2 ga week 8 last section question same as week 7 ga question",
+      "id": 191799,
+      "title": "Stats-2 ga week 8 last section question same as week 7 ga question",
+      "slug": "stats-2-ga-week-8-last-section-question-same-as-week-7-ga-question",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2025-11-19T16:16:40.509Z",
+      "last_posted_at": "2025-11-19T16:43:08.506Z",
+      "bumped": true,
+      "bumped_at": "2025-11-19T16:43:08.506Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 34,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 46512,
+            "username": "25f1002597",
+            "name": "Dibyajyoti Nayak",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1002597/{size}/151026_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 50735,
+            "username": "Hx_xA",
+            "name": "Hiba Sineen",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 700063,
+      "username": "Hx_xA",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+      "created_at": "2025-11-20T06:39:23.496Z",
+      "cooked": "<p>This Query was asked earlier by <strong>A LOT</strong> of people like <strong>A LOT OF PEOPLE</strong>…..</p>\n<p>The team has said that the question is configured as incorrectly and that they will be removing this question from evaluation and so the Evaluation will be done for remaining questions. So you don’t have to attend the answers to those questions.</p>\n<p>We have also received an email regarding the same.</p>\n<p>oh and btw, the deadline is over.</p>",
+      "post_number": 2,
+      "topic_id": 191822,
+      "url": "/t/options-not-visible-graded-assignment-stats-2-week-8-for-ques-11-to-19/191822/2",
+      "accepter_username": "aryan_kulhari02"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 49591,
+        "username": "aryan_kulhari02",
+        "name": "aryan kulhari",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/97f17d/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 50735,
+        "username": "Hx_xA",
+        "name": "Hiba Sineen",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 49591,
+      "username": "aryan_kulhari02",
+      "name": "aryan kulhari",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/97f17d/{size}.png"
+    },
+    "last_poster": {
+      "id": 50735,
+      "username": "Hx_xA",
+      "name": "Hiba Sineen",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

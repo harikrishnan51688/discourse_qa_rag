@@ -1,0 +1,1975 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 604683,
+        "name": "Prince",
+        "username": "PrinceDixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "created_at": "2025-03-09T03:35:40.449Z",
+        "cooked": "<p>I think I remember an instruction to avoid <a href=\"http://Kaggle.com\" rel=\"noopener nofollow ugc\">Kaggle.com</a> but to confirm again, can I use data from there?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T03:35:40.449Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 78,
+        "readers_count": 77,
+        "score": 20.6,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Prince",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "http://Kaggle.com",
+            "internal": false,
+            "reflection": false,
+            "title": "Kaggle: Your Machine Learning and Data Science Community",
+            "clicks": 2
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39044,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-27",
+        "user_birthdate": "1904-11-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 604688,
+        "name": "S.M.Suhail Akthar",
+        "username": "24f2002684",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002684/{size}/133439_2.png",
+        "created_at": "2025-03-09T03:59:57.684Z",
+        "cooked": "<p>if it’s not kaggle then where can you find the data?</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T04:00:11.212Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 75,
+        "readers_count": 74,
+        "score": 20.0,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "S.M.Suhail Akthar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30238,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-05-25",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604689,
+        "name": "Prince",
+        "username": "PrinceDixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "created_at": "2025-03-09T04:04:22.775Z",
+        "cooked": "<p>data.gov.in for example. Authentic sources. Unlike sources which do not have information about the authors of many datsets.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T04:04:22.775Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 69,
+        "readers_count": 68,
+        "score": 33.8,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Prince",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30238,
+          "username": "24f2002684",
+          "name": "S.M.Suhail Akthar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002684/{size}/133439_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39044,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/3",
+        "can_assign": false,
+        "user_cakedate": "2024-09-27",
+        "user_birthdate": "1904-11-07",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604691,
+        "name": "S.M.Suhail Akthar",
+        "username": "24f2002684",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002684/{size}/133439_2.png",
+        "created_at": "2025-03-09T04:06:25.618Z",
+        "cooked": "<p>Ultimately it’s your choice, the main motive of the extra activity is to gain experience of actual statistics through dataset</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T04:06:25.618Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 66,
+        "readers_count": 65,
+        "score": 33.2,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "S.M.Suhail Akthar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39044,
+          "username": "PrinceDixit",
+          "name": "Prince",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30238,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/4",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-05-25",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604695,
+        "name": "Prince",
+        "username": "PrinceDixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "created_at": "2025-03-09T04:18:47.233Z",
+        "cooked": "<p>I think finding and cleaning data from novel sources is the first part of this work. But if it is allowed, I have no issues using any dataset.</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T04:18:47.233Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 65,
+        "readers_count": 64,
+        "score": 48.0,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Prince",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30238,
+          "username": "24f2002684",
+          "name": "S.M.Suhail Akthar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002684/{size}/133439_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39044,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/5",
+        "can_assign": false,
+        "user_cakedate": "2024-09-27",
+        "user_birthdate": "1904-11-07",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          },
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604788,
+        "name": "Sujal Raj Pradhan",
+        "username": "23f2004759",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+        "created_at": "2025-03-09T09:36:32.065Z",
+        "cooked": "<p>Yes you can use kaggle for getting the data.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T09:36:32.065Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 46,
+        "readers_count": 45,
+        "score": 74.2,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Sujal Raj Pradhan",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 4,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22623,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/6",
+        "can_assign": false,
+        "user_cakedate": "2023-09-25",
+        "user_birthdate": "1904-11-28",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 2
+          },
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 4,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604799,
+        "name": "Prince",
+        "username": "PrinceDixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "created_at": "2025-03-09T09:56:03.918Z",
+        "cooked": "<p>Thankyou for responding. It is settled now that a Course TA has confirmed.</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T09:56:03.918Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 45,
+        "readers_count": 44,
+        "score": 24.0,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Prince",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22623,
+          "username": "23f2004759",
+          "name": "Sujal Raj Pradhan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39044,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/7",
+        "can_assign": false,
+        "user_cakedate": "2024-09-27",
+        "user_birthdate": "1904-11-07",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604914,
+        "name": "Madhav Rimal",
+        "username": "24f3004979",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png",
+        "created_at": "2025-03-09T13:57:46.840Z",
+        "cooked": "<p>Hm geting data takes lot of time , i use to get intrested in space related data and when i fetch any they become either too complicated or too easy , or not enough to give a kick to start <img src=\"https://emoji.discourse-cdn.com/google/melting_face.png?v=13\" title=\":melting_face:\" class=\"emoji\" alt=\":melting_face:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>Andrew sir said to struggle to get data then i explored other options , used kaggle and didnt got data of intrest ,</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T13:57:46.840Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 39,
+        "readers_count": 38,
+        "score": 22.8,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Madhav Rimal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43027,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/8",
+        "can_assign": false,
+        "user_cakedate": "2025-01-11",
+        "user_birthdate": "1904-06-09",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 604915,
+        "name": "Madhav Rimal",
+        "username": "24f3004979",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png",
+        "created_at": "2025-03-09T13:59:12.918Z",
+        "cooked": "<p>could you please point any such sources , i would love to process those thorough my scripts but i dont get any …</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-09T13:59:12.918Z",
+        "reply_count": 2,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 34,
+        "readers_count": 33,
+        "score": 16.8,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Madhav Rimal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 39044,
+          "username": "PrinceDixit",
+          "name": "Prince",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43027,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/9",
+        "can_assign": false,
+        "user_cakedate": "2025-01-11",
+        "user_birthdate": "1904-06-09",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 605215,
+        "name": "Prince",
+        "username": "PrinceDixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "created_at": "2025-03-10T03:02:09.369Z",
+        "cooked": "<p>Unfortunately, I have never yet found much usable data on official sources. It always gets too off topic. I recently used Video Games data but that too from kaggle <img src=\"https://emoji.discourse-cdn.com/google/laughing.png?v=14\" title=\":laughing:\" class=\"emoji\" alt=\":laughing:\" loading=\"lazy\" width=\"20\" height=\"20\">. Finding nice and clean space data might be much more complicated. We will learn sooner or later to clean our data ourselves so no worries.</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-10T03:02:09.369Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 4.8,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Prince",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 43027,
+          "username": "24f3004979",
+          "name": "Madhav Rimal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39044,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/10",
+        "can_assign": false,
+        "user_cakedate": "2024-09-27",
+        "user_birthdate": "1904-11-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 605245,
+        "name": "Prince",
+        "username": "PrinceDixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "created_at": "2025-03-10T05:10:58.349Z",
+        "cooked": "<p>By the way there is a meteorite dataset introduced in Week-7 Stas-II. You can look into it if it serves you relevance.</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2025-03-10T05:10:58.349Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 18,
+        "readers_count": 17,
+        "score": 18.6,
+        "yours": false,
+        "topic_id": 169447,
+        "topic_slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+        "display_username": "Prince",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 43027,
+          "username": "24f3004979",
+          "name": "Madhav Rimal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39044,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/11",
+        "can_assign": false,
+        "user_cakedate": "2024-09-27",
+        "user_birthdate": "1904-11-07",
+        "reactions": [
+          {
+            "id": "rocket",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      604683,
+      604688,
+      604689,
+      604691,
+      604695,
+      604788,
+      604799,
+      604914,
+      604915,
+      605215,
+      605245
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      551
+    ],
+    [
+      10,
+      550
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Can I use Kaggle.com for datasets for Extra Activities?",
+  "id": 169447,
+  "title": "Can I use Kaggle.com for datasets for Extra Activities?",
+  "posts_count": 11,
+  "created_at": "2025-03-09T03:35:40.282Z",
+  "views": 96,
+  "reply_count": 7,
+  "like_count": 11,
+  "last_posted_at": "2025-03-10T05:10:58.349Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "can-i-use-kaggle-com-for-datasets-for-extra-activities",
+  "category_id": 24,
+  "word_count": 283,
+  "deleted_at": null,
+  "user_id": 39044,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_169447",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 11,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 4,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Where can we find data sets for the statistics extra activity",
+      "id": 109171,
+      "title": "Where can we find data sets for the statistics extra activity",
+      "slug": "where-can-we-find-data-sets-for-the-statistics-extra-activity",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-11-11T03:34:10.172Z",
+      "last_posted_at": "2023-11-11T06:25:52.408Z",
+      "bumped": true,
+      "bumped_at": "2023-11-11T06:25:52.408Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 58,
+      "category_id": 75,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 23250,
+            "username": "23f3000346",
+            "name": "Nasheeta Farzana ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000346/{size}/82151_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15475,
+            "username": "22f3002293",
+            "name": "Rajat Goel",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Datasets for extra activity",
+      "id": 20286,
+      "title": "Datasets for extra activity",
+      "slug": "datasets-for-extra-activity",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2021-11-05T12:37:50.332Z",
+      "last_posted_at": "2022-01-26T14:00:03.031Z",
+      "bumped": true,
+      "bumped_at": "2022-01-26T14:00:03.031Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 91,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 970,
+            "username": "Soumya",
+            "name": "Soumya Namboodiripad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/soumya/{size}/108_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8966,
+            "username": "Vignesh-Edithal",
+            "name": "Vignesh Edithal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vignesh-edithal/{size}/29441_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 8476,
+            "username": "21f3001865",
+            "name": "G Nair",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001865/{size}/14196_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Where to find Data for Extra Activity",
+      "id": 30402,
+      "title": "Where to find Data for Extra Activity",
+      "slug": "where-to-find-data-for-extra-activity",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2022-01-25T08:47:17.078Z",
+      "last_posted_at": "2022-01-26T07:57:44.050Z",
+      "bumped": true,
+      "bumped_at": "2022-01-26T07:57:44.050Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 130,
+          "name": "extra_activity",
+          "slug": "extra-activity"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 77,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 5431,
+            "username": "sherloque",
+            "name": "Chirag Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sherloque/{size}/1289_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 26,
+            "username": "Vishal",
+            "name": "Vishal Raj",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal/{size}/1480_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7183,
+            "username": "21f2001112",
+            "name": "Azhaguraja.R",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001112/{size}/17533_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 1212,
+            "username": "vishalreddyp",
+            "name": "Vishal Reddy Parvatha Reddy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishalreddyp/{size}/19271_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra question",
+      "id": 109430,
+      "title": "Extra question",
+      "slug": "extra-question",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-11-15T15:02:22.863Z",
+      "last_posted_at": "2023-11-16T10:25:33.359Z",
+      "bumped": true,
+      "bumped_at": "2023-11-16T10:25:33.359Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 28,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 18728,
+            "username": "23f2001959",
+            "name": "ManIsh k",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001959/{size}/151852_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15475,
+            "username": "22f3002293",
+            "name": "Rajat Goel",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 24073,
+            "username": "23f3002527",
+            "name": "SriCharitha Atluri ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002527/{size}/67114_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats extra",
+      "id": 110194,
+      "title": "Stats extra",
+      "slug": "stats-extra",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2023-11-24T15:51:40.301Z",
+      "last_posted_at": "2023-11-25T13:13:21.636Z",
+      "bumped": true,
+      "bumped_at": "2023-11-25T13:13:21.636Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 156,
+          "name": "extra-activity",
+          "slug": "156-tag"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 77,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 22781,
+            "username": "23f3002427",
+            "name": "VANYA TENTIWALA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002427/{size}/78500_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15517,
+            "username": "23f1000318",
+            "name": "Asit Kumar Nayak ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000318/{size}/132746_2.png",
+            "flair_name": "moderator_CourseTA",
+            "flair_url": "handshake-angle",
+            "flair_group_id": 232,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3230,
+            "username": "shriaviator",
+            "name": "Srinivas Chilukuri",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/59ef9b/{size}.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 604788,
+      "username": "23f2004759",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+      "created_at": "2025-03-09T09:36:32.065Z",
+      "cooked": "<p>Yes you can use kaggle for getting the data.</p>",
+      "post_number": 6,
+      "topic_id": 169447,
+      "url": "/t/can-i-use-kaggle-com-for-datasets-for-extra-activities/169447/6",
+      "accepter_username": "PrinceDixit"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 39044,
+        "username": "PrinceDixit",
+        "name": "Prince",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+        "post_count": 6,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 43027,
+        "username": "24f3004979",
+        "name": "Madhav Rimal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 30238,
+        "username": "24f2002684",
+        "name": "S.M.Suhail Akthar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002684/{size}/133439_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22623,
+        "username": "23f2004759",
+        "name": "Sujal Raj Pradhan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 39044,
+      "username": "PrinceDixit",
+      "name": "Prince",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png"
+    },
+    "last_poster": {
+      "id": 39044,
+      "username": "PrinceDixit",
+      "name": "Prince",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png"
+    },
+    "links": [
+      {
+        "url": "http://Kaggle.com",
+        "title": "Kaggle: Your Machine Learning and Data Science Community",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 2,
+        "user_id": 39044,
+        "domain": "Kaggle.com",
+        "root_domain": "Kaggle.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

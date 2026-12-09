@@ -1,0 +1,1089 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 718907,
+        "name": "Anura Ajith",
+        "username": "26ds100052",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26ds100052/{size}/119666_2.png",
+        "created_at": "2026-02-05T15:26:33.134Z",
+        "cooked": "<p>My specific doubt is on the topic: Course calendar Issue</p>\n<p>My doubt is: I am unable to add the schedules of Statistics for Data Science 2 to my calendar as it shows “Access denied” for my student ID</p>\n<hr>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-02-05T15:26:33.134Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 41,
+        "readers_count": 40,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 195586,
+        "topic_slug": "access-denied-to-add-calendar",
+        "display_username": "Anura Ajith",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 58057,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/access-denied-to-add-calendar/195586/1",
+        "can_assign": false,
+        "user_cakedate": "2026-02-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 718914,
+        "name": "Anupam ",
+        "username": "iitm_student",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitm_student/{size}/164819_2.png",
+        "created_at": "2026-02-05T16:11:55.351Z",
+        "cooked": "<p>It is very rarely<br>\n<a href=\"https://calendar.google.com/calendar/embed?src=c_4cl17p1etna3gbbeivov0p5mko%40group.calendar.google.com&amp;ctz=Asia%2FKolkata\" rel=\"noopener nofollow ugc\">Click on this</a> and then at bottom Left Click on Add to Calendar option and switch to your Student Mail Id and then click on Add<br>\nIf the Issue persist Share the Screenshot of the issue.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-02-05T16:11:55.351Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 39,
+        "readers_count": 38,
+        "score": 42.8,
+        "yours": false,
+        "topic_id": 195586,
+        "topic_slug": "access-denied-to-add-calendar",
+        "display_username": "Anupam ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://calendar.google.com/calendar/embed?src=c_4cl17p1etna3gbbeivov0p5mko%40group.calendar.google.com&ctz=Asia%2FKolkata",
+            "internal": false,
+            "reflection": false,
+            "clicks": 3
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42676,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/access-denied-to-add-calendar/195586/2",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 719033,
+        "name": "Anura Ajith",
+        "username": "26ds100052",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26ds100052/{size}/119666_2.png",
+        "created_at": "2026-02-06T12:44:26.234Z",
+        "cooked": "<p>My issue is solved now. Thank you</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-02-06T12:44:26.234Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 19,
+        "readers_count": 18,
+        "score": 3.8,
+        "yours": false,
+        "topic_id": 195586,
+        "topic_slug": "access-denied-to-add-calendar",
+        "display_username": "Anura Ajith",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 42676,
+          "username": "iitm_student",
+          "name": "Anupam ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitm_student/{size}/164819_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 58057,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/access-denied-to-add-calendar/195586/3",
+        "can_assign": false,
+        "user_cakedate": "2026-02-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      718907,
+      718914,
+      719033
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      218
+    ],
+    [
+      3,
+      217
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    },
+    {
+      "id": 246,
+      "name": "diploma-level",
+      "slug": "diploma-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Access denied to add calendar",
+  "id": 195586,
+  "title": "Access denied to add calendar",
+  "posts_count": 3,
+  "created_at": "2026-02-05T15:26:32.975Z",
+  "views": 52,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2026-02-06T12:44:26.234Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "access-denied-to-add-calendar",
+  "category_id": 24,
+  "word_count": 100,
+  "deleted_at": null,
+  "user_id": 58057,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_195586",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Access for adding course calendar",
+      "id": 135661,
+      "title": "Access for adding course calendar",
+      "slug": "access-for-adding-course-calendar",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-06-21T12:48:16.335Z",
+      "last_posted_at": "2024-06-21T19:03:53.154Z",
+      "bumped": true,
+      "bumped_at": "2024-06-21T19:03:53.154Z",
+      "archetype": "regular",
+      "unseen": false,
+      "last_read_post_number": null,
+      "unread": 0,
+      "new_posts": 0,
+      "unread_posts": 0,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "notification_level": 1,
+      "bookmarked": false,
+      "liked": false,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 190,
+          "name": "feature-request",
+          "slug": "feature-request"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 13,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 27610,
+            "username": "Ehsaas_Bhalla",
+            "name": "Ehsaas Bhalla",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ehsaas_bhalla/{size}/98257_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 27095,
+            "username": "ifeelsam",
+            "name": "Sam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ifeelsam/{size}/89458_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Class Schedule for Stats 2 &amp; Permission Issue for Adding/Seeing Course Calendar",
+      "id": 195584,
+      "title": "Class Schedule for Stats 2 & Permission Issue for Adding/Seeing Course Calendar",
+      "slug": "class-schedule-for-stats-2-permission-issue-for-adding-seeing-course-calendar",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-02-05T15:09:37.557Z",
+      "last_posted_at": "2026-02-05T16:13:43.322Z",
+      "bumped": true,
+      "bumped_at": "2026-02-05T16:13:43.322Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 51,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 57136,
+            "username": "25f3005977",
+            "name": "Varsha Bhatia",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3005977/{size}/123208_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 42676,
+            "username": "iitm_student",
+            "name": "Anupam ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitm_student/{size}/164819_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Operational doubt(calendar)",
+      "id": 76218,
+      "title": "Operational doubt(calendar)",
+      "slug": "operational-doubt-calendar",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-01-30T05:34:43.076Z",
+      "last_posted_at": "2023-01-30T14:30:45.222Z",
+      "bumped": true,
+      "bumped_at": "2023-01-30T14:30:45.222Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 30,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 12802,
+            "username": "22f2000553",
+            "name": "Pyari Kumaran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2000553/{size}/13064_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "How to join calendar for Stats2",
+      "id": 25487,
+      "title": "How to join calendar for Stats2",
+      "slug": "how-to-join-calendar-for-stats2",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2022-01-02T10:54:58.373Z",
+      "last_posted_at": "2022-01-02T12:46:57.540Z",
+      "bumped": true,
+      "bumped_at": "2022-01-02T12:46:57.540Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 51,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 3270,
+            "username": "umaskn",
+            "name": "Uma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/umaskn/{size}/1432_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6463,
+            "username": "21f2000548",
+            "name": "Sakshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000548/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 1087,
+            "username": "ijangov",
+            "name": "Janani G",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ijangov/{size}/834_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6375,
+            "username": "21f2000999",
+            "name": "Pawan Kumar Pathak",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000999/{size}/284_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Cannot add statistics 2 calender",
+      "id": 149648,
+      "title": "Cannot add statistics 2 calender",
+      "slug": "cannot-add-statistics-2-calender",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2024-09-28T18:08:05.835Z",
+      "last_posted_at": "2024-09-28T18:55:42.907Z",
+      "bumped": true,
+      "bumped_at": "2024-09-28T18:55:42.907Z",
+      "archetype": "regular",
+      "unseen": false,
+      "last_read_post_number": 3,
+      "unread": 0,
+      "new_posts": 0,
+      "unread_posts": 0,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "notification_level": 1,
+      "bookmarked": false,
+      "liked": false,
+      "tags": [
+        {
+          "id": 307,
+          "name": "calender",
+          "slug": "calender"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 35,
+      "category_id": 7,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 24079,
+            "username": "23f3000198",
+            "name": "Anjela Bhowal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000198/{size}/166221_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 37873,
+            "username": "24f2005321",
+            "name": "Shreyank Singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2005321/{size}/111983_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 17092,
+            "username": "ImRis_17",
+            "name": "Rishabh Kumar Gupta",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/i/71c47a/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3230,
+            "username": "shriaviator",
+            "name": "Srinivas Chilukuri",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/59ef9b/{size}.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 718914,
+      "username": "iitm_student",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitm_student/{size}/164819_2.png",
+      "created_at": "2026-02-05T16:11:55.351Z",
+      "cooked": "<p>It is very rarely<br>\n<a href=\"https://calendar.google.com/calendar/embed?src=c_4cl17p1etna3gbbeivov0p5mko%40group.calendar.google.com&amp;ctz=Asia%2FKolkata\" rel=\"noopener nofollow ugc\">Click on this</a> and then at bottom Left Click on Add to Calendar option and switch to your Student Mail Id and then click on Add<br>\nIf the Issue persist Share the Screenshot of the issue.</p>",
+      "post_number": 2,
+      "topic_id": 195586,
+      "url": "/t/access-denied-to-add-calendar/195586/2",
+      "accepter_username": "26ds100052"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 58057,
+        "username": "26ds100052",
+        "name": "Anura Ajith",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26ds100052/{size}/119666_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 42676,
+        "username": "iitm_student",
+        "name": "Anupam ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitm_student/{size}/164819_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 58057,
+      "username": "26ds100052",
+      "name": "Anura Ajith",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26ds100052/{size}/119666_2.png"
+    },
+    "last_poster": {
+      "id": 58057,
+      "username": "26ds100052",
+      "name": "Anura Ajith",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26ds100052/{size}/119666_2.png"
+    },
+    "links": [
+      {
+        "url": "https://calendar.google.com/calendar/embed?src=c_4cl17p1etna3gbbeivov0p5mko%40group.calendar.google.com&ctz=Asia%2FKolkata",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 3,
+        "user_id": 42676,
+        "domain": "calendar.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

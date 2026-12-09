@@ -1,0 +1,2033 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 123908,
+        "name": "Suraj Kumar Bhagat",
+        "username": "surajkbhagat",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/surajkbhagat/{size}/13547_2.png",
+        "created_at": "2022-02-27T16:44:11.864Z",
+        "cooked": "<p>For CT Quiz no. 2, till what weeks will be the syllabus? 9/10/11???</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-02-27T16:44:11.864Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 5,
+        "reads": 152,
+        "readers_count": 151,
+        "score": 70.2,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Suraj Kumar Bhagat",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11276,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/1",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 123929,
+        "name": "Utkarsh  Mishra",
+        "username": "UtkarshJM",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/u/6de8d8/{size}.png",
+        "created_at": "2022-02-27T17:09:00.723Z",
+        "cooked": "<p>Hi,<br>\nQuiz 2 syllabus : Week 1-8</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-02-27T17:09:00.723Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 150,
+        "readers_count": 149,
+        "score": 35.0,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Utkarsh  Mishra",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 7943,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/2",
+        "can_assign": false,
+        "user_cakedate": "2021-12-28",
+        "user_birthdate": "1904-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 123940,
+        "name": "Abinarthana Jayakumar",
+        "username": "21f3000728",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/da6949/{size}.png",
+        "created_at": "2022-02-27T17:19:01.492Z",
+        "cooked": "<p>Syllabus is from Week 1 to 8</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-02-27T17:19:01.492Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 133,
+        "readers_count": 132,
+        "score": 26.6,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Abinarthana Jayakumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6273,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/3",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 124037,
+        "name": "SUMISH JOSE",
+        "username": "21f3001179",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001179/{size}/12608_2.png",
+        "created_at": "2022-02-27T19:25:41.369Z",
+        "cooked": "<p>if it is from 1-8, if they postpone  the deadline for the weekly assignments of 9,10. we will get ample time to prepare for quiz2</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-02-27T19:25:41.369Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 126,
+        "readers_count": 125,
+        "score": 30.2,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "SUMISH JOSE",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11114,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/4",
+        "can_assign": false,
+        "user_cakedate": "2022-01-06",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 124223,
+        "name": "Tanu",
+        "username": "21f3000144",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000144/{size}/687_2.png",
+        "created_at": "2022-02-28T05:20:46.400Z",
+        "cooked": "<p>Specify the weightage for every week.</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-02-28T05:20:46.400Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 116,
+        "readers_count": 115,
+        "score": 28.2,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Tanu",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 7943,
+          "username": "UtkarshJM",
+          "name": "Utkarsh  Mishra",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/u/6de8d8/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6731,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/5",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-02-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 125803,
+        "name": "Suraj Kumar Bhagat",
+        "username": "surajkbhagat",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/surajkbhagat/{size}/13547_2.png",
+        "created_at": "2022-03-01T21:02:14.619Z",
+        "cooked": "<p>Are there any such chances ?</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-01T21:02:14.619Z",
+        "reply_count": 0,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 106,
+        "readers_count": 105,
+        "score": 21.2,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Suraj Kumar Bhagat",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 11114,
+          "username": "21f3001179",
+          "name": "SUMISH JOSE",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001179/{size}/12608_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11276,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/6",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 125879,
+        "name": "Ananthu MS",
+        "username": "21f3000899",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000899/{size}/14225_2.png",
+        "created_at": "2022-03-02T04:18:36.667Z",
+        "cooked": "<p>I think almost all questions are from 5 to 8 but some questions from w 5 to 8 has connected with week 1 to 4 .</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-02T04:18:36.667Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 98,
+        "readers_count": 97,
+        "score": 19.6,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Ananthu MS",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 6731,
+          "username": "21f3000144",
+          "name": "Tanu",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000144/{size}/687_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 7506,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/7",
+        "can_assign": false,
+        "user_cakedate": "2021-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 126282,
+        "name": "Pragya",
+        "username": "22dp1000047",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22dp1000047/{size}/14247_2.png",
+        "created_at": "2022-03-02T13:02:23.050Z",
+        "cooked": "<p>I think week 1 to week 8</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-02T13:02:23.050Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 90,
+        "readers_count": 89,
+        "score": 23.0,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Pragya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8880,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/8",
+        "can_assign": false,
+        "user_cakedate": "2021-12-31",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 126431,
+        "name": "Omkar Joshi",
+        "username": "Omkar_Joshi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/omkar_joshi/{size}/1245_2.png",
+        "created_at": "2022-03-02T15:50:10.759Z",
+        "cooked": "<p>Syllabus for quiz 2 is from weeks 1 to 8</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-02T15:50:10.759Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 89,
+        "readers_count": 88,
+        "score": 22.8,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Omkar Joshi",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/9",
+        "can_assign": false,
+        "user_cakedate": "2021-04-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 133444,
+        "name": "Suraj Kumar Bhagat",
+        "username": "surajkbhagat",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/surajkbhagat/{size}/13547_2.png",
+        "created_at": "2022-03-09T19:06:27.594Z",
+        "cooked": "<p>Thanks… can we see somewhere syllabus for diff exams?</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-09T19:06:27.594Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 76,
+        "readers_count": 75,
+        "score": 15.2,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Suraj Kumar Bhagat",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 30,
+          "username": "Omkar_Joshi",
+          "name": "Omkar Joshi",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/omkar_joshi/{size}/1245_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11276,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/10",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 136698,
+        "name": "Murari kumar",
+        "username": "immurari",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/immurari/{size}/18957_2.png",
+        "created_at": "2022-03-13T07:05:05.059Z",
+        "cooked": "<p>Hi,</p>\n<p>It is from week 1-8…Most part will be from week 5-8</p>\n<p>Regards,<br>\nMurari</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-13T07:05:05.059Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 62,
+        "readers_count": 61,
+        "score": 17.4,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Murari kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 4128,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/11",
+        "can_assign": false,
+        "user_cakedate": "2021-05-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 137749,
+        "name": "Arun",
+        "username": "21f3003030",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3003030/{size}/14038_2.png",
+        "created_at": "2022-03-14T14:49:24.138Z",
+        "cooked": "<p>there was a question from week 1 to 4</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2022-03-14T14:49:24.138Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 54,
+        "readers_count": 53,
+        "score": 10.8,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Arun",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8127,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/12",
+        "can_assign": false,
+        "user_cakedate": "2021-12-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 808515,
+        "name": "Maharshi Barman",
+        "username": "Maharxiii",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/maharxiii/{size}/166152_2.png",
+        "created_at": "2026-07-26T18:18:02.451Z",
+        "cooked": "<p>will it be same for math , stats and english</p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 13,
+        "updated_at": "2026-07-26T18:18:02.451Z",
+        "reply_count": 0,
+        "reply_to_post_number": 11,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 3.4,
+        "yours": false,
+        "topic_id": 36573,
+        "topic_slug": "syllabus-for-13th-exam",
+        "display_username": "Maharshi Barman",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 4128,
+          "username": "immurari",
+          "name": "Murari kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/immurari/{size}/18957_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60057,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-for-13th-exam/36573/13",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      123908,
+      123929,
+      123940,
+      124037,
+      124223,
+      125803,
+      125879,
+      126282,
+      126431,
+      133444,
+      136698,
+      137749,
+      808515
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      1746
+    ],
+    [
+      5,
+      1745
+    ],
+    [
+      6,
+      1744
+    ],
+    [
+      7,
+      1743
+    ],
+    [
+      10,
+      1736
+    ],
+    [
+      11,
+      1732
+    ],
+    [
+      12,
+      1731
+    ],
+    [
+      13,
+      136
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 21,
+      "name": "compthink",
+      "slug": "compthink"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Syllabus for 13th exam",
+  "id": 36573,
+  "title": "Syllabus for 13th exam",
+  "posts_count": 13,
+  "created_at": "2022-02-27T16:44:11.766Z",
+  "views": 223,
+  "reply_count": 5,
+  "like_count": 1,
+  "last_posted_at": "2026-07-26T18:18:02.451Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "syllabus-for-13th-exam",
+  "category_id": 20,
+  "word_count": 153,
+  "deleted_at": null,
+  "user_id": 11276,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_36573",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 13,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 11,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Quiz2 Syllabus",
+      "id": 35375,
+      "title": "Quiz2 Syllabus",
+      "slug": "quiz2-syllabus",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2022-02-20T21:37:34.948Z",
+      "last_posted_at": "2022-02-21T04:42:34.008Z",
+      "bumped": true,
+      "bumped_at": "2022-02-21T04:42:34.008Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 68,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11329,
+            "username": "21f3003208",
+            "name": "Shravan Khunti",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3003208/{size}/20640_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 9484,
+            "username": "Rituparna",
+            "name": "Rituparna Das",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rituparna/{size}/14274_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 45,
+            "username": "rahul_gupta",
+            "name": "RAHUL GUPTA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rahul_gupta/{size}/18087_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Syllabus for Quiz 2",
+      "id": 140987,
+      "title": "Syllabus for Quiz 2",
+      "slug": "syllabus-for-quiz-2",
+      "posts_count": 6,
+      "reply_count": 1,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2024-07-25T10:40:56.219Z",
+      "last_posted_at": "2024-07-25T14:14:37.667Z",
+      "bumped": true,
+      "bumped_at": "2024-07-25T14:14:37.667Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 57,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 32889,
+            "username": "vedant_j",
+            "name": "VEDANT JADHAV",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vedant_j/{size}/108643_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 30979,
+            "username": "24f2001706",
+            "name": "Mohith Maddala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2001706/{size}/66814_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 30705,
+            "username": "24f2000980",
+            "name": "Aadhinaathan Narendran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000980/{size}/110594_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23715,
+            "username": "23f3001021",
+            "name": "disharani",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3001021/{size}/68126_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt regarding quiz 2 syllabus",
+      "id": 39163,
+      "title": "Doubt regarding quiz 2 syllabus",
+      "slug": "doubt-regarding-quiz-2-syllabus",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2022-03-13T07:07:20.976Z",
+      "last_posted_at": "2022-03-14T07:29:49.792Z",
+      "bumped": true,
+      "bumped_at": "2022-03-14T07:29:49.792Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 48,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 4128,
+            "username": "immurari",
+            "name": "Murari kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/immurari/{size}/18957_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8604,
+            "username": "Nikhil11",
+            "name": "NIKHIL SHAMRA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikhil11/{size}/14068_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11114,
+            "username": "21f3001179",
+            "name": "SUMISH JOSE",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001179/{size}/12608_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Syllabus Quiz 2",
+      "id": 70967,
+      "title": "Syllabus Quiz 2",
+      "slug": "syllabus-quiz-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-11-16T12:29:48.691Z",
+      "last_posted_at": "2022-11-17T03:18:54.745Z",
+      "bumped": true,
+      "bumped_at": "2022-11-17T03:18:54.745Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 66,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14992,
+            "username": "22f2001640",
+            "name": "Telvin Varghese",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001640/{size}/104_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 45,
+            "username": "rahul_gupta",
+            "name": "RAHUL GUPTA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rahul_gupta/{size}/18087_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Need Syllabus for CT 1 Quiz 2",
+      "id": 82722,
+      "title": "Need Syllabus for CT 1 Quiz 2",
+      "slug": "need-syllabus-for-ct-1-quiz-2",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-03-29T17:52:01.884Z",
+      "last_posted_at": "2026-11-19T08:52:19.366Z",
+      "bumped": true,
+      "bumped_at": "2026-11-19T08:52:19.366Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 200,
+          "name": "quiz-syllabus",
+          "slug": "quiz-syllabus"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 90,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 15490,
+            "username": "Neelakandan",
+            "name": "Neelakandan R",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/n/77aa72/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15467,
+            "username": "22f3001657",
+            "name": "Sayan Bhowmick",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001657/{size}/63666_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 66474,
+            "username": "Priya_upadhyay26",
+            "name": "Priya Upadhyay ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/p/c0e974/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 126431,
+      "username": "Omkar_Joshi",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/omkar_joshi/{size}/1245_2.png",
+      "created_at": "2022-03-02T15:50:10.759Z",
+      "cooked": "<p>Syllabus for quiz 2 is from weeks 1 to 8</p>",
+      "post_number": 9,
+      "topic_id": 36573,
+      "url": "/t/syllabus-for-13th-exam/36573/9"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 11276,
+        "username": "surajkbhagat",
+        "name": "Suraj Kumar Bhagat",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/surajkbhagat/{size}/13547_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8880,
+        "username": "22dp1000047",
+        "name": "Pragya",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22dp1000047/{size}/14247_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 6731,
+        "username": "21f3000144",
+        "name": "Tanu",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000144/{size}/687_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 11114,
+        "username": "21f3001179",
+        "name": "SUMISH JOSE",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001179/{size}/12608_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 7943,
+        "username": "UtkarshJM",
+        "name": "Utkarsh  Mishra",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/u/6de8d8/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 30,
+        "username": "Omkar_Joshi",
+        "name": "Omkar Joshi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/omkar_joshi/{size}/1245_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      },
+      {
+        "id": 60057,
+        "username": "Maharxiii",
+        "name": "Maharshi Barman",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/maharxiii/{size}/166152_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 6273,
+        "username": "21f3000728",
+        "name": "Abinarthana Jayakumar",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/da6949/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8127,
+        "username": "21f3003030",
+        "name": "Arun",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3003030/{size}/14038_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 7506,
+        "username": "21f3000899",
+        "name": "Ananthu MS",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000899/{size}/14225_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 4128,
+        "username": "immurari",
+        "name": "Murari kumar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/immurari/{size}/18957_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      }
+    ],
+    "created_by": {
+      "id": 11276,
+      "username": "surajkbhagat",
+      "name": "Suraj Kumar Bhagat",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/surajkbhagat/{size}/13547_2.png"
+    },
+    "last_poster": {
+      "id": 60057,
+      "username": "Maharxiii",
+      "name": "Maharshi Barman",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/maharxiii/{size}/166152_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

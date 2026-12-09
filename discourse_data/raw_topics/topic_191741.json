@@ -1,0 +1,961 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 699733,
+        "name": "Piyush Kumar",
+        "username": "25f2002901",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/8491ac/{size}.png",
+        "created_at": "2025-11-18T18:10:14.135Z",
+        "cooked": "<p>I was attempting mock for quiz-2(from course dashboard) and to my surprise, it had zero questions from week 1 to week 4. So, what is the syllabus exactly?</p>\n<p><a class=\"mention\" href=\"/u/mursleenk\">@MursleenK</a></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2025-11-18T18:10:14.135Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 43,
+        "readers_count": 42,
+        "score": 8.6,
+        "yours": false,
+        "topic_id": 191741,
+        "topic_slug": "syllabus-clarification",
+        "display_username": "Piyush Kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 49533,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-clarification/191741/1",
+        "can_assign": false,
+        "user_cakedate": "2025-06-17",
+        "user_birthdate": "1904-12-14",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 699737,
+        "name": "Hiba Sineen",
+        "username": "Hx_xA",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+        "created_at": "2025-11-18T18:47:25.864Z",
+        "cooked": "<p>Hey Piyush, You can check out the Quiz 2 syllabus for Term 3 : <a href=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vTow_waINrA6kYIAV4Lc7xEZYy3ePkL3FFUqhmnDoLol9IeLxQ8yW_j_bNlyWCoDywxrbdKAVRdEeLJ/pubhtml?gid=2083322586&amp;single=true\" rel=\"noopener nofollow ugc\">T3 2025 - Quiz 2 Syllabus</a></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2025-11-18T18:47:38.281Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 39,
+        "readers_count": 38,
+        "score": 42.8,
+        "yours": false,
+        "topic_id": 191741,
+        "topic_slug": "syllabus-clarification",
+        "display_username": "Hiba Sineen",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTow_waINrA6kYIAV4Lc7xEZYy3ePkL3FFUqhmnDoLol9IeLxQ8yW_j_bNlyWCoDywxrbdKAVRdEeLJ/pubhtml?gid=2083322586&single=true",
+            "internal": false,
+            "reflection": false,
+            "title": "Sep Term Quiz Syllabus -F3- 2025 - Google Drive",
+            "clicks": 15
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50735,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/syllabus-clarification/191741/2",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "user_birthdate": "1904-03-20",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      699733,
+      699737
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      297
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Syllabus Clarification",
+  "id": 191741,
+  "title": "Syllabus Clarification",
+  "posts_count": 2,
+  "created_at": "2025-11-18T18:10:13.843Z",
+  "views": 50,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2025-11-18T18:47:25.864Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "syllabus-clarification",
+  "category_id": 24,
+  "word_count": 63,
+  "deleted_at": null,
+  "user_id": 49533,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_191741",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Quizz 2 syllabus",
+      "id": 183876,
+      "title": "Quizz 2 syllabus",
+      "slug": "quizz-2-syllabus",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/1/61f38e986cfbd4f5d849401e6331220fb268ba4d.png",
+      "created_at": "2025-08-01T06:40:27.671Z",
+      "last_posted_at": "2025-08-02T18:49:59.573Z",
+      "bumped": true,
+      "bumped_at": "2025-08-02T18:49:59.573Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 50,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 43816,
+            "username": "ShreyaSSalian",
+            "name": "Shreya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyassalian/{size}/119348_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 42482,
+            "username": "24f3004310",
+            "name": "Anirban Roy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004310/{size}/123655_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 21617,
+            "username": "23f1002635",
+            "name": "Balaji V",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1002635/{size}/123791_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Clarification regarding of Stats 2 Quiz 2 May 2025",
+      "id": 182458,
+      "title": "Clarification regarding of Stats 2 Quiz 2 May 2025",
+      "slug": "clarification-regarding-of-stats-2-quiz-2-may-2025",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2025-07-18T06:27:06.718Z",
+      "last_posted_at": "2025-07-18T06:39:32.171Z",
+      "bumped": true,
+      "bumped_at": "2025-07-18T06:39:32.171Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 34,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 30774,
+            "username": "Saran",
+            "name": "Saran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/saran/{size}/99660_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 35761,
+            "username": "swathy",
+            "name": "Swathy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Statistics 2 Quiz 2 Syllabus",
+      "id": 169917,
+      "title": "Statistics 2 Quiz 2 Syllabus",
+      "slug": "statistics-2-quiz-2-syllabus",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2025-03-15T04:52:12.838Z",
+      "last_posted_at": "2025-03-15T05:03:26.717Z",
+      "bumped": true,
+      "bumped_at": "2025-03-15T05:03:26.717Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 36,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 29256,
+            "username": "lordsohil",
+            "name": "Sohil Navnitlal Contractor",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lordsohil/{size}/119348_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 22623,
+            "username": "23f2004759",
+            "name": "Sujal Raj Pradhan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Syllabus",
+      "id": 67568,
+      "title": "Syllabus",
+      "slug": "syllabus",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-10-13T12:42:29.763Z",
+      "last_posted_at": "2022-10-13T12:43:32.887Z",
+      "bumped": true,
+      "bumped_at": "2022-10-13T12:43:32.887Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 28,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 12819,
+            "username": "Abhishek.001",
+            "name": "Abhishek Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/abhishek.001/{size}/14204_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7007,
+            "username": "RAVIKANT_LALITKISHOR",
+            "name": "RAVIKANT LALITKISHORE JOSHI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ravikant_lalitkishor/{size}/43849_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Syllabus for quiz 1?",
+      "id": 189670,
+      "title": "Syllabus for quiz 1?",
+      "slug": "syllabus-for-quiz-1",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2025-10-19T15:37:17.408Z",
+      "last_posted_at": "2025-10-19T16:06:26.158Z",
+      "bumped": true,
+      "bumped_at": "2025-10-19T16:06:26.158Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 67,
+      "category_id": 23,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 37762,
+            "username": "24f2008036",
+            "name": "Sudipto Karmakar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2008036/{size}/111669_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 50735,
+            "username": "Hx_xA",
+            "name": "Hiba Sineen",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 50546,
+            "username": "Priyanshi_Dixit",
+            "name": "toxic_cupcake",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/priyanshi_dixit/{size}/169932_2.png",
+            "flair_name": "aws-activity-group",
+            "flair_group_id": 891,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 699737,
+      "username": "Hx_xA",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+      "created_at": "2025-11-18T18:47:25.864Z",
+      "cooked": "<p>Hey Piyush, You can check out the Quiz 2 syllabus for Term 3 : <a href=\"https://docs.google.com/spreadsheets/d/e/2PACX-1vTow_waINrA6kYIAV4Lc7xEZYy3ePkL3FFUqhmnDoLol9IeLxQ8yW_j_bNlyWCoDywxrbdKAVRdEeLJ/pubhtml?gid=2083322586&amp;single=true\" rel=\"noopener nofollow ugc\">T3 2025 - Quiz 2 Syllabus</a></p>",
+      "post_number": 2,
+      "topic_id": 191741,
+      "url": "/t/syllabus-clarification/191741/2",
+      "accepter_username": "25f2002901"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 49533,
+        "username": "25f2002901",
+        "name": "Piyush Kumar",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/8491ac/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      },
+      {
+        "id": 50735,
+        "username": "Hx_xA",
+        "name": "Hiba Sineen",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 49533,
+      "username": "25f2002901",
+      "name": "Piyush Kumar",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/8491ac/{size}.png"
+    },
+    "last_poster": {
+      "id": 50735,
+      "username": "Hx_xA",
+      "name": "Hiba Sineen",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png"
+    },
+    "links": [
+      {
+        "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTow_waINrA6kYIAV4Lc7xEZYy3ePkL3FFUqhmnDoLol9IeLxQ8yW_j_bNlyWCoDywxrbdKAVRdEeLJ/pubhtml?gid=2083322586&single=true",
+        "title": "Sep Term Quiz Syllabus -F3- 2025 - Google Drive",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 15,
+        "user_id": 50735,
+        "domain": "docs.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

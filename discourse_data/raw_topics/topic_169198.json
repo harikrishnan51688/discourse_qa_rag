@@ -1,0 +1,1422 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 603618,
+        "name": "KOUSHIK GARG",
+        "username": "24ds3000006",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds3000006/{size}/110305_2.png",
+        "created_at": "2025-03-05T11:59:34.497Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/d/6d6b9e0006f5c9d689070d222cb3aaa41d173d36.png\" data-download-href=\"/uploads/short-url/fBYC0wL6HsA49IjQMnbyDiSenL8.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/d/6d6b9e0006f5c9d689070d222cb3aaa41d173d36.png\" alt=\"image\" data-base62-sha1=\"fBYC0wL6HsA49IjQMnbyDiSenL8\" width=\"690\" height=\"438\" data-dominant-color=\"F4F4F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">697×443 11.4 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nIn this the derivative of root y is given as 2rooty but the derviative for this will be 1/2rooty.So can anyone please help me in clearing my doubt how it is written as 2rooty.<br>\n<a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a> <a class=\"mention\" href=\"/u/swathy\">@swathy</a> <a class=\"mention\" href=\"/u/prernagupta\">@PrernaGupta</a> <a class=\"mention\" href=\"/u/23f2004759\">@23f2004759</a></p>\n<p>Regards<br>\nKoushik</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-03-05T11:59:34.497Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 4.6,
+        "yours": false,
+        "topic_id": 169198,
+        "topic_slug": "doubt-in-week-5-weekly-notes",
+        "display_username": "KOUSHIK GARG",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39160,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-week-5-weekly-notes/169198/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 603621,
+        "name": "HARSH BHASKAR",
+        "username": "H.BHASKAR_934",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "created_at": "2025-03-05T12:20:50.276Z",
+        "cooked": "<p>First here, we finded the inverse.<br>\nFor this, we assumed y=g(x)=<span class=\"math\">x^2</span><br>\nNow, we know <span class=\"math\">g'(x)=\\cfrac{d g(x)}{dx}</span><br>\nSo, <span class=\"math\">g'(\\sqrt{y})=\\cfrac{d g(\\sqrt{y})}{dx}</span><br>\nThe mistake you did is that you thought <span class=\"math\">g'(x)=\\cfrac{dx}{dy}</span><br>\nNow, <span class=\"math\">\\cfrac{d g(\\sqrt{y})}{dx}=\\cfrac{d(y)}{dx}</span> (Here, we put <span class=\"math\">\\sqrt{y}</span> not as to work as a function but as a value of x in g(x))<br>\nNow, we know from the first step, we know, <span class=\"math\">y=g(x)=x^2</span> and from this <span class=\"math\">x=\\sqrt{y}</span><br>\nSo, <span class=\"math\">\\cfrac{d(y)}{dx}=\\cfrac{d x^2}{dx}=2x=2\\sqrt{y}</span><br>\nHence, <span class=\"math\">g'(g^{-1}(y))=2\\sqrt{y}</span></p>\n<p>Now, in the notes, the instructor did not mentioned the complex things of again and again changing the functions between x and y but directly found g’(x) first and then <span class=\"math\">g^{-1}(y)</span> and directly put the values at the required places.</p>\n<p>Hope your doubt got solved.<br>\nIf you feel any doubt or error, feel free to share.<br>\nThank you</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-03-05T12:23:58.664Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 169198,
+        "topic_slug": "doubt-in-week-5-weekly-notes",
+        "display_username": "HARSH BHASKAR",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 3,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39132,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-week-5-weekly-notes/169198/2",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 603623,
+        "name": "KOUSHIK GARG",
+        "username": "24ds3000006",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds3000006/{size}/110305_2.png",
+        "created_at": "2025-03-05T12:25:06.924Z",
+        "cooked": "<p>Actually I’m not able to understand after g’(x)=dx/dy.Can you please help me in clearing my doubt after that step.</p>\n<p>Regards<br>\nKoushik</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-03-05T12:25:06.924Z",
+        "reply_count": 2,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 13.0,
+        "yours": false,
+        "topic_id": 169198,
+        "topic_slug": "doubt-in-week-5-weekly-notes",
+        "display_username": "KOUSHIK GARG",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 39132,
+          "username": "H.BHASKAR_934",
+          "name": "HARSH BHASKAR",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39160,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-week-5-weekly-notes/169198/3",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 603625,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-03-05T12:30:30.002Z",
+        "cooked": "<p>g’(x)=2x<br>\nconsider g’(x) as a process not as derivative. If i say x=2y and i give y=2 then what will x be? x will be 4 right?<br>\nsimilarly g’(x)=2x for this particular ques so if <span class=\"math\">x=g^{-1}y</span> then what will g’(x) be?<br>\nit will be <span class=\"math\">2(g^{-1}y)</span>. Now put the values.<br>\nAfter doing g(x)=<span class=\"math\">x^2</span> you did derivative of this as g’(x)=2x now follow further as i  mentioned above.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-03-05T12:33:33.252Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 3.0,
+        "yours": false,
+        "topic_id": 169198,
+        "topic_slug": "doubt-in-week-5-weekly-notes",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39160,
+          "username": "24ds3000006",
+          "name": "KOUSHIK GARG",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds3000006/{size}/110305_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-week-5-weekly-notes/169198/4",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 603626,
+        "name": "HARSH BHASKAR",
+        "username": "H.BHASKAR_934",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "created_at": "2025-03-05T12:35:36.459Z",
+        "cooked": "<p>See, to know the value of <span class=\"math\">g'(g^{-1}(y))</span>, you simply must know the value of <span class=\"math\">g^{-1}(y)</span> and <span class=\"math\">g'(x)</span> where x is any value.<br>\nNow what instructor did is that he find the value of g’(x) i.e.<br>\n<span class=\"math\">g'(x)=\\cfrac{d(g(x))}{dx}=\\cfrac{d(x^2)}{dx}=2x</span><br>\nSimilarly, he calculated, <span class=\"math\">g^{-1}(y)=\\sqrt{y}</span>.<br>\nNow, here at the place of x in g’(x), we have to just put <span class=\"math\">g^{-1}(y)=\\sqrt{y}</span> i.e.<br>\n<span class=\"math\">g'(g^{-1}(y))=g'(\\sqrt{y})</span><br>\nNow, we have to did not differentiate it because we know g’(x) =2x not g’(x)=dx/dy as I already described<br>\nSo, just put the values i.e. <span class=\"math\">g'(g^{-1}(y))=2(g^{-1}(y))=2\\sqrt{y}</span></p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-03-05T12:37:04.825Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 3.2,
+        "yours": false,
+        "topic_id": 169198,
+        "topic_slug": "doubt-in-week-5-weekly-notes",
+        "display_username": "HARSH BHASKAR",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 39160,
+          "username": "24ds3000006",
+          "name": "KOUSHIK GARG",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds3000006/{size}/110305_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39132,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-week-5-weekly-notes/169198/5",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 603628,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-03-05T12:36:59.771Z",
+        "cooked": "<p>Solve some ques and you will get the idea of it. Looking at different variables will make it tricky. Do it with numbers in some act ques.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-03-05T12:36:59.771Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 18.2,
+        "yours": false,
+        "topic_id": 169198,
+        "topic_slug": "doubt-in-week-5-weekly-notes",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-week-5-weekly-notes/169198/6",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      603618,
+      603621,
+      603623,
+      603625,
+      603626,
+      603628
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      555
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 44,
+      "name": "extra-resources",
+      "slug": "extra-resources"
+    },
+    {
+      "id": 7,
+      "name": "week-5",
+      "slug": "week-5"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in week 5 weekly notes",
+  "id": 169198,
+  "title": "Doubt in week 5 weekly notes",
+  "posts_count": 6,
+  "created_at": "2025-03-05T11:59:34.250Z",
+  "views": 26,
+  "reply_count": 3,
+  "like_count": 1,
+  "last_posted_at": "2025-03-05T12:36:59.771Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-week-5-weekly-notes",
+  "category_id": 24,
+  "word_count": 502,
+  "deleted_at": null,
+  "user_id": 39160,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/d/6d6b9e0006f5c9d689070d222cb3aaa41d173d36.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_169198",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 697,
+      "height": 443,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/d/6d6b9e0006f5c9d689070d222cb3aaa41d173d36.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Week 5, Lecture 5.1: Derivation for monotonic functions",
+      "id": 67171,
+      "title": "Week 5, Lecture 5.1: Derivation for monotonic functions",
+      "slug": "week-5-lecture-5-1-derivation-for-monotonic-functions",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/0/401f09733ff5a135b49a50e028bf1853f378e88e.png",
+      "created_at": "2022-10-10T03:29:53.780Z",
+      "last_posted_at": "2022-10-12T02:57:35.257Z",
+      "bumped": true,
+      "bumped_at": "2022-10-12T06:37:38.405Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 7,
+          "name": "week-5",
+          "slug": "week-5"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 63,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8252,
+            "username": "syam.sahu",
+            "name": "Syam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/syam.sahu/{size}/12608_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 2608,
+            "username": "Babita",
+            "name": "Dr Babita Tyagi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/babita/{size}/743_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6940,
+            "username": "Amitabhab",
+            "name": "Amitabha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/amitabhab/{size}/16794_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11513,
+            "username": "21f3002975",
+            "name": "Vasu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002975/{size}/17424_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Lecture 5.1, Monotonic differentiable functions formula",
+      "id": 53957,
+      "title": "Lecture 5.1, Monotonic differentiable functions formula",
+      "slug": "lecture-5-1-monotonic-differentiable-functions-formula",
+      "posts_count": 5,
+      "reply_count": 1,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/e/ae2bc40f99537cbe337d49eac77cd11875486b44_2_1024x576.jpeg",
+      "created_at": "2022-06-18T05:09:44.718Z",
+      "last_posted_at": "2023-03-21T20:11:08.375Z",
+      "bumped": true,
+      "bumped_at": "2023-03-21T20:11:08.375Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 7,
+          "name": "week-5",
+          "slug": "week-5"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 107,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 957,
+            "username": "Deepa_Prasad",
+            "name": "Deepa Prasad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/deepa_prasad/{size}/6714_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8252,
+            "username": "syam.sahu",
+            "name": "Syam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/syam.sahu/{size}/12608_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 12761,
+            "username": "rahulg101",
+            "name": "Rahul Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rahulg101/{size}/119708_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Functions of continuous random variable week 4",
+      "id": 19397,
+      "title": "Functions of continuous random variable week 4",
+      "slug": "functions-of-continuous-random-variable-week-4",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/2X/d/db45a4559fa932d48147d5d84ed5a2c5a8e6583c.jpeg",
+      "created_at": "2021-10-24T22:01:35.694Z",
+      "last_posted_at": "2021-10-29T03:32:41.534Z",
+      "bumped": true,
+      "bumped_at": "2021-10-29T03:32:41.534Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 6,
+      "views": 80,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 1298,
+            "username": "Rohit_kumar",
+            "name": "ROHIT KUMAR",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/c89c15/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 723,
+            "username": "imlx81",
+            "name": "Yuvraj Alex",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/imlx81/{size}/146_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 5 Lecture 5.1",
+      "id": 51494,
+      "title": "Week 5 Lecture 5.1",
+      "slug": "week-5-lecture-5-1",
+      "posts_count": 9,
+      "reply_count": 5,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/a/fad328172e36168aca344b7d1b4d5dc2af6714a5_2_1024x576.jpeg",
+      "created_at": "2022-06-02T03:16:09.720Z",
+      "last_posted_at": "2024-02-28T11:51:01.238Z",
+      "bumped": true,
+      "bumped_at": "2024-02-28T11:51:01.238Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 7,
+          "name": "week-5",
+          "slug": "week-5"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 188,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8494,
+            "username": "21f3001661",
+            "name": "Alex Joseph",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001661/{size}/13932_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster, Accepted Answer",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 14218,
+            "username": "22f2001465",
+            "name": "Saravana Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001465/{size}/45325_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16603,
+            "username": "23ds1000045",
+            "name": "SUKANYA S",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 19399,
+            "username": "23f2001696",
+            "name": "JAI SUBIKSHA T",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001696/{size}/68091_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week-5 Lecture-1 Monotonic differentiable functions",
+      "id": 94706,
+      "title": "Week-5 Lecture-1 Monotonic differentiable functions",
+      "slug": "week-5-lecture-1-monotonic-differentiable-functions",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/0/a/0a208cf22aa72e253ebdaf0f65ade35b455b1b19.jpeg",
+      "created_at": "2023-07-10T13:29:31.095Z",
+      "last_posted_at": "2023-07-11T04:54:52.848Z",
+      "bumped": true,
+      "bumped_at": "2023-07-11T04:54:52.848Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 7,
+          "name": "week-5",
+          "slug": "week-5"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 16922,
+            "username": "22f3002110",
+            "name": "Kartik",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002110/{size}/122524_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 25636,
+            "username": "22f3003227",
+            "name": "Sambhav Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3003227/{size}/89167_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 603626,
+      "username": "H.BHASKAR_934",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+      "created_at": "2025-03-05T12:35:36.459Z",
+      "cooked": "<p>See, to know the value of <span class=\"math\">g'(g^{-1}(y))</span>, you simply must know the value of <span class=\"math\">g^{-1}(y)</span> and <span class=\"math\">g'(x)</span> where x is any value.<br>\nNow what instructor did is that he find the value of g’(x) i.e.<br>\n<span class=\"math\">g'(x)=\\cfrac{d(g(x))}{dx}=\\cfrac{d(x^2)}{dx}=2x</span><br>\nSimilarly, he calculated, <span class=\"math\">g^{-1}(y)=\\sqrt{y}</span>.<br>\nNow, here at the place of x in g’(x), we have to just put <span class=\"math\">g^{-1}(y)=\\sqrt{y}</span> i.e.<br>\n<span class=\"math\">g'(g^{-1}(y))=g'(\\sqrt{y})</span><br>\nNow, we have to did not differentiate it because we know g’(x) =2x not g’(x)=dx/dy as I already described<br>\nSo, just put the values i.e. <span class=\"math\">g'(g^{-1}(y))=2(g^{-1}(y))=2\\sqrt{y}</span></p>",
+      "post_number": 5,
+      "topic_id": 169198,
+      "url": "/t/doubt-in-week-5-weekly-notes/169198/5",
+      "accepter_username": "24ds3000006"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 39160,
+        "username": "24ds3000006",
+        "name": "KOUSHIK GARG",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds3000006/{size}/110305_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 39529,
+        "username": "Gurkirat",
+        "name": "Gurkirat Singh",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 39132,
+        "username": "H.BHASKAR_934",
+        "name": "HARSH BHASKAR",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 39160,
+      "username": "24ds3000006",
+      "name": "KOUSHIK GARG",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds3000006/{size}/110305_2.png"
+    },
+    "last_poster": {
+      "id": 39529,
+      "username": "Gurkirat",
+      "name": "Gurkirat Singh",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

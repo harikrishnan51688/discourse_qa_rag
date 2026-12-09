@@ -1,0 +1,1238 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 543144,
+        "name": "Anirudha",
+        "username": "bunny",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png",
+        "created_at": "2024-10-18T13:41:56.238Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5.png\" data-download-href=\"/uploads/short-url/mPse5b180FEk7pTPckDh8xDg6dD.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5_2_690x222.png\" alt=\"image\" data-base62-sha1=\"mPse5b180FEk7pTPckDh8xDg6dD\" width=\"690\" height=\"222\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5_2_690x222.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5_2_1035x333.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5_2_1380x444.png 2x\" data-dominant-color=\"F9F9F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">2450×789 58.6 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>In this question, the wording describes putting aside each each product chosen, which implies that there is no replacement. However the answer is given according to the formula of the geometric series, assuming that the probability of a defective product remains constant 5/100, which would require replacement (putting the product back in instead of aside)<br>\nThe scenario without replacement would result in a negative hypergeometric distribution, which isn’t covered by the course and so I believe that this question should be reworded  from ‘…aside…’ to ‘…keep back the product…’<br>\nI’ve also verified this fact and that assuming without replacement, that my answer would be correct according to a python Monte Carlo simulation<br>\nWhat do you guys think? Did anyone else encounter this issue as well?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-18T13:41:56.238Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 28,
+        "readers_count": 27,
+        "score": 5.6,
+        "yours": false,
+        "topic_id": 152559,
+        "topic_slug": "stat2-w3-graded-q8-incorrect-and-misleading-wording",
+        "display_username": "Anirudha",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36000,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stat2-w3-graded-q8-incorrect-and-misleading-wording/152559/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 543151,
+        "name": "Devam Shah",
+        "username": "devam_07",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+        "created_at": "2024-10-18T14:02:39.829Z",
+        "cooked": "<p>I don’t think so because it says “Suppose <strong>5 in 100 products</strong> that are <strong>coming out of <em><code>production line</code></em></strong>”</p>\n<p>So whenever you are picking, it is from the <strong>production line</strong>, meaning the products are keeping on coming on a conveyer belt, imagine something like this:<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151.jpeg\" data-download-href=\"/uploads/short-url/xAMGIuXp4hw9OolOajTuach0ZCp.jpeg?dl=1\" title=\"Products on conveyer belt\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_500x500.jpeg\" alt=\"Products on conveyer belt\" data-base62-sha1=\"xAMGIuXp4hw9OolOajTuach0ZCp\" width=\"500\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_500x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_750x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_1000x1000.jpeg 2x\" data-dominant-color=\"857D74\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Products on conveyer belt</span><span class=\"informations\">1024×1024 194 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Hope that clears why it is similar to replacement,<br>\nfeel free to discuss,<br>\nThank you.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-18T14:02:39.829Z",
+        "reply_count": 2,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 29.0,
+        "yours": false,
+        "topic_id": 152559,
+        "topic_slug": "stat2-w3-graded-q8-incorrect-and-misleading-wording",
+        "display_username": "Devam Shah",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31280,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stat2-w3-graded-q8-incorrect-and-misleading-wording/152559/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "user_birthdate": "1904-02-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 543154,
+        "name": "Anirudha",
+        "username": "bunny",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png",
+        "created_at": "2024-10-18T14:10:16.965Z",
+        "cooked": "<p>Oh<br>\nok<br>\nI didn’t really think about it like that, thanks for the reply ,-,<br>\nIt took me a while to solve the question assuming without replacement, should have realized something was wrong.<br>\nThanks.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-18T14:10:16.965Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 18.2,
+        "yours": false,
+        "topic_id": 152559,
+        "topic_slug": "stat2-w3-graded-q8-incorrect-and-misleading-wording",
+        "display_username": "Anirudha",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31280,
+          "username": "devam_07",
+          "name": "Devam Shah",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36000,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stat2-w3-graded-q8-incorrect-and-misleading-wording/152559/3",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 543157,
+        "name": "Anirudha",
+        "username": "bunny",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png",
+        "created_at": "2024-10-18T14:16:19.172Z",
+        "cooked": "<p>Since you answered so quickly though, I thought I would like to ask another question, I remember encountering before joining the discourse forum</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c7ab605e24b72a2b6aa8180ba8e2552517a853d_2_690x42.png\" alt=\"image\" data-base62-sha1=\"mkhokYug0cehJNpIWNfX1L9xpmt\" width=\"690\" height=\"42\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c7ab605e24b72a2b6aa8180ba8e2552517a853d_2_690x42.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c7ab605e24b72a2b6aa8180ba8e2552517a853d_2_1035x63.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/c/9c7ab605e24b72a2b6aa8180ba8e2552517a853d.png 2x\" data-dominant-color=\"E8E6D5\"></p>\n<p>doesn’t fit this thread exactly, but since its so old I thought I would leave it here as a sidenote</p>\n<p>I remember the answer was given 65, while according to the wikipedia article for it, this shouldn’t be possible, (image below)</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-18T14:16:19.172Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 152559,
+        "topic_slug": "stat2-w3-graded-q8-incorrect-and-misleading-wording",
+        "display_username": "Anirudha",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31280,
+          "username": "devam_07",
+          "name": "Devam Shah",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36000,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stat2-w3-graded-q8-incorrect-and-misleading-wording/152559/4",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 543160,
+        "name": "Anirudha",
+        "username": "bunny",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png",
+        "created_at": "2024-10-18T14:20:31.402Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/9/f923f3029a5cbfe0f85c1f278b90cbe16e408ddd.png\" data-download-href=\"/uploads/short-url/zxZUuaaMEG6I8uyv3kroI0uvzPf.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/9/f923f3029a5cbfe0f85c1f278b90cbe16e408ddd_2_690x446.png\" alt=\"image\" data-base62-sha1=\"zxZUuaaMEG6I8uyv3kroI0uvzPf\" width=\"690\" height=\"446\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/9/f923f3029a5cbfe0f85c1f278b90cbe16e408ddd_2_690x446.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/9/f923f3029a5cbfe0f85c1f278b90cbe16e408ddd_2_1035x669.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/9/f923f3029a5cbfe0f85c1f278b90cbe16e408ddd_2_1380x892.png 2x\" data-dominant-color=\"0D0D0E\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">2171×1404 401 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\niitm doesn’t allow me to upload more images per reply but</p>\n<blockquote>\n<p>The <strong>Hoffman–Singleton theorem</strong> states that any Moore graph with girth 5 must have degree 2, 3, 7, or 57. ( Bollobás, Béla 1998, <em>Modern Graph Theory</em>, Graduate Texts in Mathematics, vol. 184.)</p>\n</blockquote>\n<p>I know this is unrelated and I don’t really expect much of an answer because this was a question from maths term 1 but I just wanted to try asking it here as well</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-18T14:20:31.402Z",
+        "reply_count": 0,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 3.0,
+        "yours": false,
+        "topic_id": 152559,
+        "topic_slug": "stat2-w3-graded-q8-incorrect-and-misleading-wording",
+        "display_username": "Anirudha",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 36000,
+          "username": "bunny",
+          "name": "Anirudha",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36000,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stat2-w3-graded-q8-incorrect-and-misleading-wording/152559/5",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      543144,
+      543151,
+      543154,
+      543157,
+      543160
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      693
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Stat2 W3 Graded Q8 Incorrect and misleading wording",
+  "id": 152559,
+  "title": "Stat2 W3 Graded Q8 Incorrect and misleading wording",
+  "posts_count": 5,
+  "created_at": "2024-10-18T13:41:56.060Z",
+  "views": 33,
+  "reply_count": 3,
+  "like_count": 2,
+  "last_posted_at": "2024-10-18T14:20:31.402Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "stat2-w3-graded-q8-incorrect-and-misleading-wording",
+  "category_id": 24,
+  "word_count": 391,
+  "deleted_at": null,
+  "user_id": 36000,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5_2_1024x329.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_152559",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 5,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 2450,
+      "height": 789,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 329,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a000dae2e2e130e7f4fb20a148f7c1dd1c88f7b5_2_1024x329.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Week 1 Tutorial 2, Q18 to Q21",
+      "id": 76614,
+      "title": "Week 1 Tutorial 2, Q18 to Q21",
+      "slug": "week-1-tutorial-2-q18-to-q21",
+      "posts_count": 8,
+      "reply_count": 3,
+      "highest_post_number": 8,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/b/5bca38e5fe6f37293d14451f8261c97db5ad1174_2_1024x898.jpeg",
+      "created_at": "2023-02-02T12:48:17.657Z",
+      "last_posted_at": "2023-02-04T04:02:32.082Z",
+      "bumped": true,
+      "bumped_at": "2023-02-04T04:02:32.082Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        },
+        {
+          "id": 30,
+          "name": "tutorials",
+          "slug": "tutorials"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 58,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14084,
+            "username": "22f2001011",
+            "name": "Devansh Jain",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001011/{size}/14462_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8258,
+            "username": "21f3001232",
+            "name": "Harsh Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001232/{size}/12735_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Probablity",
+      "id": 67193,
+      "title": "Probablity",
+      "slug": "probablity",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/d/3d169a6bc8ea298af0d15ebec744ab54eec0a37f.jpeg",
+      "created_at": "2022-10-10T06:34:46.288Z",
+      "last_posted_at": "2022-10-10T08:26:13.005Z",
+      "bumped": true,
+      "bumped_at": "2022-10-10T08:26:13.005Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 28,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8744,
+            "username": "21f3002751",
+            "name": "Subhadip Das",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002751/{size}/13359_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7007,
+            "username": "RAVIKANT_LALITKISHOR",
+            "name": "RAVIKANT LALITKISHORE JOSHI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ravikant_lalitkishor/{size}/43849_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "WEEK-3 PA Q10: Crucial info missing in the problem",
+      "id": 107405,
+      "title": "WEEK-3 PA Q10: Crucial info missing in the problem",
+      "slug": "week-3-pa-q10-crucial-info-missing-in-the-problem",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/3/f3632f862a7e470441a94eea293a423e3976b850_2_1024x281.png",
+      "created_at": "2023-10-23T12:13:39.875Z",
+      "last_posted_at": "2023-10-23T12:13:40.017Z",
+      "bumped": true,
+      "bumped_at": "2023-10-23T12:13:40.017Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 43,
+          "name": "feedback",
+          "slug": "feedback"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 11,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 19426,
+            "username": "23f1000917",
+            "name": "Person",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/58956e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Previous end term Question probability",
+      "id": 60425,
+      "title": "Previous end term Question probability",
+      "slug": "previous-end-term-question-probability",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/e/4e4e2dbe6094e83778fff6b01d1b530744cb49c3.png",
+      "created_at": "2022-08-04T23:42:34.062Z",
+      "last_posted_at": "2022-08-05T06:12:45.628Z",
+      "bumped": true,
+      "bumped_at": "2022-08-05T06:12:45.628Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 68,
+      "category_id": 28,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11095,
+            "username": "21f3002783",
+            "name": "Shahid Mohiuddin",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002783/{size}/12998_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8346,
+            "username": "LeeJohns",
+            "name": "Lee Johns Shaji",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/leejohns/{size}/692_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 13725,
+            "username": "22ds1000020",
+            "name": "Vineet",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22ds1000020/{size}/51764_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Bonus Practice Assignment (EMQ) 2 Q5",
+      "id": 53127,
+      "title": "Bonus Practice Assignment (EMQ) 2 Q5",
+      "slug": "bonus-practice-assignment-emq-2-q5",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/9/b9a3eb598297478363b9a03b907246f69b7bb2e5.png",
+      "created_at": "2022-06-12T08:57:13.516Z",
+      "last_posted_at": "2022-06-12T17:21:59.333Z",
+      "bumped": true,
+      "bumped_at": "2022-06-12T17:21:59.333Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 179,
+          "name": "bonus-marks",
+          "slug": "bonus-marks"
+        },
+        {
+          "id": 8,
+          "name": "week-6",
+          "slug": "week-6"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 29,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7221,
+            "username": "bhanubais",
+            "name": "Bhanu Bais",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhanubais/{size}/164424_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6130,
+            "username": "iishaan.t",
+            "name": "Ishaan Taneja",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iishaan.t/{size}/2123_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 543151,
+      "username": "devam_07",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+      "created_at": "2024-10-18T14:02:39.829Z",
+      "cooked": "<p>I don’t think so because it says “Suppose <strong>5 in 100 products</strong> that are <strong>coming out of <em><code>production line</code></em></strong>”</p>\n<p>So whenever you are picking, it is from the <strong>production line</strong>, meaning the products are keeping on coming on a conveyer belt, imagine something like this:<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151.jpeg\" data-download-href=\"/uploads/short-url/xAMGIuXp4hw9OolOajTuach0ZCp.jpeg?dl=1\" title=\"Products on conveyer belt\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_500x500.jpeg\" alt=\"Products on conveyer belt\" data-base62-sha1=\"xAMGIuXp4hw9OolOajTuach0ZCp\" width=\"500\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_500x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_750x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb703ead354a25af4df14b02b72b24e964e17151_2_1000x1000.jpeg 2x\" data-dominant-color=\"857D74\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Products on conveyer belt</span><span class=\"informations\">1024×1024 194 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Hope that clears why it is similar to replacement,<br>\nfeel free to discuss,<br>\nThank you.</p>",
+      "post_number": 2,
+      "topic_id": 152559,
+      "url": "/t/stat2-w3-graded-q8-incorrect-and-misleading-wording/152559/2",
+      "accepter_username": "bunny"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 36000,
+        "username": "bunny",
+        "name": "Anirudha",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 31280,
+        "username": "devam_07",
+        "name": "Devam Shah",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 36000,
+      "username": "bunny",
+      "name": "Anirudha",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png"
+    },
+    "last_poster": {
+      "id": 36000,
+      "username": "bunny",
+      "name": "Anirudha",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bunny/{size}/112416_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

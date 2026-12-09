@@ -1,0 +1,2548 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 694574,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-07T14:47:06.200Z",
+        "cooked": "<p>I have a dataset for discrete (my guess is its multinomial) and have calculated the probabilities as per the sample doc. But i am stuck how to proceed on checking if its a specific distribution. Can someone advise me with next steps or point to resources (i did see a couple here but i couldn’t gather exactly). Meaning, how do we arrive at the probabilities for the checking part?</p>\n<p><a class=\"mention\" href=\"/u/prernagupta\">@PrernaGupta</a> <a class=\"mention\" href=\"/u/mursleenk\">@MursleenK</a> kindly help.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-07T14:47:06.200Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 48,
+        "readers_count": 47,
+        "score": 14.6,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/1",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 694593,
+        "name": "Mursleen Khan",
+        "username": "MursleenK",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "created_at": "2025-11-07T15:19:59.410Z",
+        "cooked": "<p>Hello Uma,</p>\n<p>If you already have a dataset and have calculated the empirical probabilities (based on frequency counts), the next step is to <strong>verify whether your data follows a specific theoretical distribution</strong>, such as Binomial, Poisson, or Multinomial (since you mentioned yours is discrete).</p>\n<ol>\n<li>\n<p><strong>Pick a distribution:</strong> Choose Binomial, Poisson, or Multinomial based on the variable type.</p>\n</li>\n<li>\n<p><strong>Estimate parameters:</strong> Calculate parameters (like p, λ, or some other) from your data.</p>\n</li>\n<li>\n<p><strong>Find theoretical probabilities:</strong> Use the PMF of the chosen distribution.</p>\n</li>\n<li>\n<p><strong>Build a comparison table:</strong> Compare observed vs. theoretical probabilities.</p>\n</li>\n<li>\n<p><strong>Evaluate fit:</strong> Pick the distribution where the difference between theoretical and observed probabilities is smallest.</p>\n</li>\n</ol>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-07T15:19:59.410Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 45,
+        "readers_count": 44,
+        "score": 29.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Mursleen Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31125,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 694768,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-08T05:59:44.278Z",
+        "cooked": "<p>As Mursleen said build a comparison table you can also visualize it like this<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/3/63239d7b5c190a91983da6c4d94e3e77e84c6f5f.jpeg\" data-download-href=\"/uploads/short-url/e91zDbBjhz0HdyQxcisEu3ruTf1.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/3/63239d7b5c190a91983da6c4d94e3e77e84c6f5f_2_689x499.jpeg\" alt=\"image\" data-base62-sha1=\"e91zDbBjhz0HdyQxcisEu3ruTf1\" width=\"689\" height=\"499\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/3/63239d7b5c190a91983da6c4d94e3e77e84c6f5f_2_689x499.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/3/63239d7b5c190a91983da6c4d94e3e77e84c6f5f_2_1033x748.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/3/63239d7b5c190a91983da6c4d94e3e77e84c6f5f.jpeg 2x\" data-dominant-color=\"BDBDBE\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1166×846 73.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>In this picture your blue lines is the emperical distribution and and the x points are the the actual probabilities taken by poisson random variable. For instance from the   emperical distribution P(X=2) <span class=\"math\">\\approx</span> 0.15 and theoretically also P(X=2) which is calculated as <span class=\"math\">\\frac{0.83^2 e^{-0.83}}{2!}</span> where <span class=\"math\">\\lambda</span> = 0.83 you see that it is also <span class=\"math\">\\approx</span> 0.15 that means your data may be really distributed as Poisson(0.83)</p>\n<p>You will learn how to calculate the value of the parameters of your distribution from the sample data in week 9 and also you will learn a sophisticated test to check if your data is indeed distributed as poisson or not in week 11 and 12.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T06:07:29.039Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 27.2,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/3",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 694801,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-08T07:12:38.863Z",
+        "cooked": "<p>thank you for the reply.. What i dont know for calculating theoretical is how to arrive at p. In your example, you seem to have a λ = 0.83 i would like to know how to get to this value for λ</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T07:16:05.379Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 30,
+        "readers_count": 29,
+        "score": 11.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/4",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 694806,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-08T07:15:20.183Z",
+        "cooked": "<p>thank you <a class=\"mention\" href=\"/u/mursleenk\">@MursleenK</a> as I had replied earlier I do not know to get the p value for a multinomial distribution</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T07:15:20.183Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 11.2,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31125,
+          "username": "MursleenK",
+          "name": "Mursleen Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/5",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 694814,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-08T07:38:43.909Z",
+        "cooked": "<p>There are many sophisticated ways to find  the value of p or any parameter in other distributions you will learn them in week 9.</p>\n<p>there many other ways too.</p>\n<ol>\n<li>\n<p>Assumption.<br>\nfor basic distributions such as bernoulli(p) you can make an assumption. like lets say p=1/2 or p=0.8 then lets say you have 100 samples and you add all the 1s and divide by 100 and see that it is near 0.5 so may be p=0.5 is a right guess but note that this changes from sampling to sampling. As discussed by the prof in the lectures if you number of samples in large enough lets say 10000 and the addition of all the 1s / 10000 give you 0.5 then you can be very confident that 0.5 is the right p or as it is said p=0.5 is the the distribution p</p>\n</li>\n<li>\n<p>Calculate yourelf<br>\nfrom the post above I calculated <span class=\"math\">\\lambda</span> like this P(X=2) = <span class=\"math\">\\frac{e^{-\\lambda} \\lambda^2}{2!}</span> then i see which value of <span class=\"math\">\\lambda</span> will give me 0.15 as i want this value, so my equation will be <span class=\"math\">\\frac{e^{-\\lambda} \\lambda^2}{2!}=0.15</span> then i find the value of lambda from here.</p>\n</li>\n</ol>\n<p><strong>These methods are very dangerous while they may work for some examples it may not for others so we use statistically sophisticated methods as these methods will work for any sampling intsance.</strong></p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T07:43:20.344Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 30,
+        "readers_count": 29,
+        "score": 11.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/6",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 694825,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-08T07:51:10.706Z",
+        "cooked": "<p>but sir we are expected to do this now in week 7 <img src=\"https://emoji.discourse-cdn.com/google/slight_smile.png?v=15\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"> I am stuck with a multinomial. I am thinking of the following ways:</p>\n<ol>\n<li>Assuming it is a uniform (which btw my dataset is not) jus have p of each Xi as 1/i</li>\n<li>Since my no of Xi is fairly large, make it a continuous random variable by converting them to a range. That way I am not sure if its easier or tougher <img src=\"https://emoji.discourse-cdn.com/google/smiley.png?v=15\" title=\":smiley:\" class=\"emoji\" alt=\":smiley:\" loading=\"lazy\" width=\"20\" height=\"20\"></li>\n</ol>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T07:51:10.706Z",
+        "reply_count": 1,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 10.4,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/7",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 694840,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-08T08:24:50.453Z",
+        "cooked": "<p>Can you show the first 2 rows of your dataset ? are you trying to model multiple random variables  or just one?</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T08:27:38.652Z",
+        "reply_count": 1,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 10.2,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/8",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 695034,
+        "name": "Mursleen Khan",
+        "username": "MursleenK",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "created_at": "2025-11-08T16:45:15.193Z",
+        "cooked": "<p>Hi Uma,</p>\n<p>If you already have a discrete dataset and you suspect it’s multinomial, you’re basically trying to see whether your data follows a known discrete distribution (like Binomial, Poisson, or Multinomial). The instructor’s IPL example used the Binomial distribution, but the idea is the same.</p>\n<p>Here’s how to proceed:</p>\n<ol>\n<li>\n<p><strong>Define your random variable X:</strong><br>\nDecide what each observation represents. For example, “X = category of the event” or “X = number of occurrences of…”.</p>\n</li>\n<li>\n<p><strong>Decide which discrete distribution might make sense:</strong></p>\n<ul>\n<li>\n<p>If there are only two outcomes (success/failure) → <strong>Binomial</strong>.</p>\n</li>\n<li>\n<p>If you’re counting events over a fixed time or space interval → <strong>Poisson</strong>.</p>\n</li>\n<li>\n<p>If each trial can fall into more than two categories → <strong>Multinomial</strong>.</p>\n</li>\n</ul>\n</li>\n<li>\n<p><strong>Find the parameters (the theoretical p’s):</strong><br>\nFor a multinomial:<br>\np(i) = count of category(i)/total observations</p>\n<p>These are your estimated probabilities, and they define your model.</p>\n</li>\n<li>\n<p><strong>Compute the theoretical probabilities:</strong></p>\n<ul>\n<li>\n<p>For Binomial or Poisson, use their PMF formulas directly.</p>\n</li>\n<li>\n<p>Google the Multinomial PMF formula.  Just know that you don’t need to compute all those joint values. Just list the p(i) for each category, which would be enough to “model” the dataset.</p>\n</li>\n</ul>\n</li>\n<li>\n<p><strong>Verification:</strong><br>\nMake a table with Category, Observed count, Observed probability, and Theoretical probability.<br>\nIf they’re close, say the data fits the model well. You can also make a bar chart comparing observed and expected probabilities.</p>\n</li>\n</ol>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-08T16:45:15.193Z",
+        "reply_count": 2,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 29.6,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Mursleen Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31125,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/9",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 695221,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-09T07:24:03.641Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/f/1ffae87d403e85fc968ed9be3db8f7a44ee7751d.jpeg\" data-download-href=\"/uploads/short-url/4yUmVFec9hpOW5a8cwu4L2AQPKd.jpeg?dl=1\" title=\"discourse\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/f/1ffae87d403e85fc968ed9be3db8f7a44ee7751d_2_690x52.jpeg\" alt=\"discourse\" data-base62-sha1=\"4yUmVFec9hpOW5a8cwu4L2AQPKd\" width=\"690\" height=\"52\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/f/1ffae87d403e85fc968ed9be3db8f7a44ee7751d_2_690x52.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/f/1ffae87d403e85fc968ed9be3db8f7a44ee7751d_2_1035x78.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/f/1ffae87d403e85fc968ed9be3db8f7a44ee7751d_2_1380x104.jpeg 2x\" data-dominant-color=\"F4F4D2\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">discourse</span><span class=\"informations\">1788×135 51.9 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>This is my dataset and my Random variable is only Age.</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-09T07:24:03.641Z",
+        "reply_count": 0,
+        "reply_to_post_number": 8,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 4.2,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/10",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 695222,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-09T07:24:32.654Z",
+        "cooked": "<p>thank you for the detailed reply. I shall try this, really helpful.</p>\n<p>Also, my understanding to keep a random variable discrete or continuous is completely up to us to how we design the model. Because in this dataset, I can very well convert them to model as a continuous RV too, but I am choosing to keep it discrete. Hope this thinking is valid.</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-09T07:46:31.098Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 4.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31125,
+          "username": "MursleenK",
+          "name": "Mursleen Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/11",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 696768,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-12T12:09:26.730Z",
+        "cooked": "<p>I am a hitting a blocker. I see that a multinomial distribution takes observed probabilities of the existing data and can only give a single probability on similar data.</p>\n<p>So then, if I do that, I get a single multinomial probability. But how to compute individual probabilities of these categories to check against each observed probability?</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-12T12:09:26.730Z",
+        "reply_count": 2,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 14,
+        "readers_count": 13,
+        "score": 12.8,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31125,
+          "username": "MursleenK",
+          "name": "Mursleen Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/12",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 697499,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-13T05:56:24.450Z",
+        "cooked": "<p>If you are modelling age as a continuous Random variable then multinomial distribution won’t work as it only works for discreet and categorical case. May be you should model age as some different random variable i will say that continuous is the right choice so you can may be try a normal distribution plot a histogram of age to check or some other continuous distribution.</p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-13T05:56:24.450Z",
+        "reply_count": 0,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 17.6,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/13",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 697619,
+        "name": "Mursleen Khan",
+        "username": "MursleenK",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "created_at": "2025-11-13T09:50:54.457Z",
+        "cooked": "<p>Hi Uma,</p>\n<p>I agree with what Tarang said.</p>\n<p>If your random variable is <strong>Age</strong>, then this is <strong>not</strong> a Multinomial problem at all. The multinomial distribution is only applicable to <strong>categorical</strong> outcomes (A, B, C, D,…). Age is <strong>a numeric value</strong>, so you must model it using a <strong>continuous distribution</strong>, not a multinomial.</p>\n<p>That’s why you’re getting stuck. You are forcing a continuous variable into a categorical distribution.</p>\n<p>Here’s what you should do instead:</p>\n<ol>\n<li>\n<p>Take the Age column.</p>\n</li>\n<li>\n<p>Compute:<br>\n– sample mean<br>\n– sample variance</p>\n</li>\n<li>\n<p>Pick a continuous distribution that fits Age (Normal is the standard choice unless the data is weird).</p>\n</li>\n<li>\n<p>Use the sample mean and variance as the parameters of your model:<br>\n– Normal(μ = sample mean, σ² = sample variance)</p>\n</li>\n<li>\n<p>Plot the empirical histogram of Age vs. the Normal curve to “check” the fit.</p>\n</li>\n</ol>",
+        "post_number": 14,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-13T09:50:54.457Z",
+        "reply_count": 1,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 37.4,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Mursleen Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31125,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/14",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 698114,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-15T09:31:21.959Z",
+        "cooked": "<p>Thank you.. since this particular dataset showed only whole numbers (although age) i thought it maybe considered discrete as it takes only discrete values. In fact, I had created age groups as categories and tried all discrete distributions.</p>\n<p>Any guidelines /thumbrules on how to distinguish discrete and continuous in such special cases ?</p>",
+        "post_number": 15,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-15T09:31:21.959Z",
+        "reply_count": 1,
+        "reply_to_post_number": 14,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 7.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31125,
+          "username": "MursleenK",
+          "name": "Mursleen Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/15",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 698128,
+        "name": "Mursleen Khan",
+        "username": "MursleenK",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "created_at": "2025-11-15T09:45:45.979Z",
+        "cooked": "<p>Hello Uma,</p>\n<p>To be honest, even I had a lot of trouble coming to terms with the fact that, in stats, Age is a continuous random variable. Whole-number data can definitely <em>look</em> discrete, so I can understand your confusion. The usual quick rule is this:</p>\n<p><strong>Ask whether the variable is inherently measured on a scale or chosen from categories.</strong></p>\n<ul>\n<li>\n<p>If the value is <strong>counted</strong> (number of goals, number of emails, number of 4s) → discrete</p>\n</li>\n<li>\n<p>If the value is <strong>measured</strong> (age, height, weight, circumference, speed) → continuous, even if recorded as integers</p>\n</li>\n</ul>\n<p>If you think about it, Age 21 just means “somewhere between 21.0 and 21.999… years”, so it’s still continuous.</p>\n<p>Also, creating age groups like 18–20, 21–23, etc. is fine, but then your <strong>random variable becomes “Age Group”</strong>, not “Age”. And <em>that</em> new variable is truly discrete. Then a multinomial model makes sense.</p>\n<p>Hope this helps.</p>",
+        "post_number": 16,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-15T09:45:45.979Z",
+        "reply_count": 1,
+        "reply_to_post_number": 15,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 22.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Mursleen Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31125,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/16",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 698140,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-15T10:24:26.473Z",
+        "cooked": "<p>thanks for the detailed explanation. Yes, I did do the check for a multinomial model for the “Age group” and not “Age”, however i could not check and prove it was multinomial.</p>\n<p><strong>The multinomial distribution describes the probability of obtaining a specific number of counts for k different outcomes, when each outcome has a fixed probability of occurring.</strong> since there was only one single theoretical probability of multinomial whereas my dataset had very different probabilities for each of the age group/category.</p>\n<p>Very interesting learnings overall.. Thanks for the activity and the subsequent support. Thank you Stats team <img src=\"https://emoji.discourse-cdn.com/google/saluting_face.png?v=15\" title=\":saluting_face:\" class=\"emoji\" alt=\":saluting_face:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 17,
+        "post_type": 1,
+        "posts_count": 17,
+        "updated_at": "2025-11-15T11:13:58.638Z",
+        "reply_count": 0,
+        "reply_to_post_number": 16,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 17.0,
+        "yours": false,
+        "topic_id": 190936,
+        "topic_slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 3,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31125,
+          "username": "MursleenK",
+          "name": "Mursleen Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/17",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      694574,
+      694593,
+      694768,
+      694801,
+      694806,
+      694814,
+      694825,
+      694840,
+      695034,
+      695221,
+      695222,
+      696768,
+      697499,
+      697619,
+      698114,
+      698128,
+      698140
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      308
+    ],
+    [
+      3,
+      307
+    ],
+    [
+      10,
+      306
+    ],
+    [
+      12,
+      303
+    ],
+    [
+      13,
+      302
+    ],
+    [
+      15,
+      300
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Extra activity 4 - How to check / arrive with the theoretical p?",
+  "id": 190936,
+  "title": "Extra activity 4 - How to check / arrive with the theoretical p?",
+  "posts_count": 17,
+  "created_at": "2025-11-07T14:47:05.990Z",
+  "views": 93,
+  "reply_count": 14,
+  "like_count": 8,
+  "last_posted_at": "2025-11-15T10:24:26.473Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "extra-activity-4-how-to-check-arrive-with-the-theoretical-p",
+  "category_id": 24,
+  "word_count": 1616,
+  "deleted_at": null,
+  "user_id": 22453,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_190936",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 17,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Extra activity $ ( description)",
+      "id": 213536,
+      "title": "Extra activity $ ( description)",
+      "slug": "extra-activity-description",
+      "posts_count": 9,
+      "reply_count": 5,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/0/9/092d87268a7ff122336add13c8568e27588d9014_2_405x1024.png",
+      "created_at": "2026-08-21T11:54:47.234Z",
+      "last_posted_at": "2026-08-21T13:49:49.226Z",
+      "bumped": true,
+      "bumped_at": "2026-08-21T13:49:49.226Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 156,
+          "name": "extra-activity",
+          "slug": "156-tag"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 45,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 31552,
+            "username": "24f2002718",
+            "name": "Aditya Kumar jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002718/{size}/167576_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 59185,
+            "username": "Biswajeet",
+            "name": "BISWA",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/b/d9b06d/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 61127,
+            "username": "26f2200195",
+            "name": "Sumanth",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2200195/{size}/165943_2.png",
+            "flair_name": "mg-students",
+            "flair_url": "life-ring",
+            "flair_group_id": 975,
+            "primary_group_name": "mg-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 62298,
+            "username": "aayush_tomar",
+            "name": "Aayush Tomar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aayush_tomar/{size}/175159_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra Activity 5 Week 6",
+      "id": 32425,
+      "title": "Extra Activity 5 Week 6",
+      "slug": "extra-activity-5-week-6",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2022-02-05T07:37:49.730Z",
+      "last_posted_at": "2022-02-05T09:11:15.711Z",
+      "bumped": true,
+      "bumped_at": "2022-02-05T09:11:15.711Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 130,
+          "name": "extra_activity",
+          "slug": "extra-activity"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 94,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6391,
+            "username": "21f2001304",
+            "name": "Shivang Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001304/{size}/107811_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6332,
+            "username": "21f2000796",
+            "name": "Khushi Kumari ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000796/{size}/106392_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Lecture 2.4 Dataset 1 distribution",
+      "id": 67570,
+      "title": "Lecture 2.4 Dataset 1 distribution",
+      "slug": "lecture-2-4-dataset-1-distribution",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d3d7f2da1a75cd2669c253732b61b15c108fa1eb.png",
+      "created_at": "2022-10-13T13:00:51.456Z",
+      "last_posted_at": "2022-10-14T11:33:02.396Z",
+      "bumped": true,
+      "bumped_at": "2022-10-14T11:34:35.521Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 52,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6978,
+            "username": "21f2000901",
+            "name": "Msaligs",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000901/{size}/33114_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3022,
+            "username": "jaidevd",
+            "name": "Jaidev Deshpande",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/jaidevd/{size}/4849_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Ques practice",
+      "id": 105444,
+      "title": "Ques practice",
+      "slug": "ques-practice",
+      "posts_count": 9,
+      "reply_count": 5,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/2/12dfe63cb4b50ae0d620dcc211fc9377e3204de5.png",
+      "created_at": "2023-10-08T03:25:41.236Z",
+      "last_posted_at": "2023-10-10T19:25:35.573Z",
+      "bumped": true,
+      "bumped_at": "2023-10-10T19:25:35.573Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 65,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8189,
+            "username": "gNIKHIL",
+            "name": "🖥",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/gnikhil/{size}/96971_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16812,
+            "username": "23ds1000135",
+            "name": "Kalpita Tare",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000135/{size}/81723_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 348,
+            "username": "sayan",
+            "name": "Sayan Ghosh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sayan/{size}/112713_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "ds-students",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra activity 4: Conceptual doubt on fitting a distribution",
+      "id": 32090,
+      "title": "Extra activity 4: Conceptual doubt on fitting a distribution",
+      "slug": "extra-activity-4-conceptual-doubt-on-fitting-a-distribution",
+      "posts_count": 24,
+      "reply_count": 19,
+      "highest_post_number": 24,
+      "image_url": null,
+      "created_at": "2022-02-03T07:23:19.203Z",
+      "last_posted_at": "2022-02-07T04:28:22.733Z",
+      "bumped": true,
+      "bumped_at": "2022-02-07T04:28:22.733Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 17,
+      "views": 202,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 4,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 1973,
+            "username": "pranabsarma18",
+            "name": "Pranab Sarma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pranabsarma18/{size}/55297_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 14,
+            "username": "mayurg",
+            "name": "Mayur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mayurg/{size}/15_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6695,
+            "username": "Gaurangi_Dhuri",
+            "name": "Gaurangi Dhuri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/gaurangi_dhuri/{size}/44972_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 8476,
+            "username": "21f3001865",
+            "name": "G Nair",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001865/{size}/14196_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 697619,
+      "username": "MursleenK",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+      "created_at": "2025-11-13T09:50:54.457Z",
+      "cooked": "<p>Hi Uma,</p>\n<p>I agree with what Tarang said.</p>\n<p>If your random variable is <strong>Age</strong>, then this is <strong>not</strong> a Multinomial problem at all. The multinomial distribution is only applicable to <strong>categorical</strong> outcomes (A, B, C, D,…). Age is <strong>a numeric value</strong>, so you must model it using a <strong>continuous distribution</strong>, not a multinomial.</p>\n<p>That’s why you’re getting stuck. You are forcing a continuous variable into a categorical distribution.</p>\n<p>Here’s what you should do instead:</p>\n<ol>\n<li>\n<p>Take the Age column.</p>\n</li>\n<li>\n<p>Compute:<br>\n– sample mean<br>\n– sample variance</p>\n</li>\n<li>\n<p>Pick a continuous distribution that fits Age (Normal is the standard choice unless the data is weird).</p>\n</li>\n<li>\n<p>Use the sample mean and variance as the parameters of your model:<br>\n– Normal(μ = sample mean, σ² = sample variance)</p>\n</li>\n<li>\n<p>Plot the empirical histogram of Age vs. the Normal curve to “check” the fit.</p>\n</li>\n</ol>",
+      "post_number": 14,
+      "topic_id": 190936,
+      "url": "/t/extra-activity-4-how-to-check-arrive-with-the-theoretical-p/190936/14",
+      "accepter_username": "23f2003685"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 22453,
+        "username": "23f2003685",
+        "name": "Uma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "post_count": 9,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 31125,
+        "username": "MursleenK",
+        "name": "Mursleen Khan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22851,
+        "username": "23f2004661",
+        "name": "Tarang",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 22453,
+      "username": "23f2003685",
+      "name": "Uma",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+    },
+    "last_poster": {
+      "id": 22453,
+      "username": "23f2003685",
+      "name": "Uma",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

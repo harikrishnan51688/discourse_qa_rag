@@ -1,0 +1,960 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 500292,
+        "name": "Divyasree",
+        "username": "Divya1",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/divya1/{size}/67525_2.png",
+        "created_at": "2024-07-12T16:36:26.523Z",
+        "cooked": "<p>please anyone forward the statistics 2 (foundation level)  (IIT certified book) continuation book FROM WEEK 5 syllabus.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-07-12T16:36:26.523Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 66,
+        "readers_count": 65,
+        "score": 13.2,
+        "yours": false,
+        "topic_id": 139537,
+        "topic_slug": "iit-certified-book-statistics-2",
+        "display_username": "Divyasree",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 33695,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/iit-certified-book-statistics-2/139537/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-09",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 500880,
+        "name": "Kiran",
+        "username": "24f1002526",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png",
+        "created_at": "2024-07-14T09:23:54.161Z",
+        "cooked": "<p>John A rice mathematiccal statistics</p><aside class=\"onebox pdf\" data-onebox-src=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\">\n  <header class=\"source\">\n\n      <a href=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\" target=\"_blank\" rel=\"noopener nofollow ugc\">korivernon.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <a href=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"pdf-onebox-logo\"></span></a>\n\n<h3><a href=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\" target=\"_blank\" rel=\"noopener nofollow ugc\">MathematicalStatisticsandDataAnalysis3ed.pdf</a></h3>\n\n  <p class=\"filesize\">4.80 MB</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-07-14T09:23:54.161Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 53,
+        "readers_count": 52,
+        "score": 40.6,
+        "yours": false,
+        "topic_id": 139537,
+        "topic_slug": "iit-certified-book-statistics-2",
+        "display_username": "Kiran",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf",
+            "internal": false,
+            "reflection": false,
+            "clicks": 31
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30769,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/iit-certified-book-statistics-2/139537/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      500292,
+      500880
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      791
+    ],
+    [
+      2,
+      789
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 44,
+      "name": "extra-resources",
+      "slug": "extra-resources"
+    },
+    {
+      "id": 24,
+      "name": "guidelines",
+      "slug": "guidelines"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "IIT certified book ? STATISTICS 2",
+  "id": 139537,
+  "title": "IIT certified book ? STATISTICS 2",
+  "posts_count": 2,
+  "created_at": "2024-07-12T16:36:26.330Z",
+  "views": 89,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2024-07-14T09:23:54.161Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "iit-certified-book-statistics-2",
+  "category_id": 24,
+  "word_count": 28,
+  "deleted_at": null,
+  "user_id": 33695,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_139537",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Appropriate Study Material for Statistics 2",
+      "id": 135182,
+      "title": "Appropriate Study Material for Statistics 2",
+      "slug": "appropriate-study-material-for-statistics-2",
+      "posts_count": 10,
+      "reply_count": 7,
+      "highest_post_number": 10,
+      "image_url": null,
+      "created_at": "2024-06-17T10:16:31.265Z",
+      "last_posted_at": "2024-07-16T06:50:12.099Z",
+      "bumped": true,
+      "bumped_at": "2024-07-16T06:50:12.099Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 7,
+      "views": 166,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 33695,
+            "username": "Divya1",
+            "name": "Divyasree",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/divya1/{size}/67525_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 24443,
+            "username": "23f3000239",
+            "name": "OMKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000239/{size}/83780_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15764,
+            "username": "22f3000983",
+            "name": "MADHAVAN R MOHAN",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3000983/{size}/97294_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Certified book for statistics 2",
+      "id": 140174,
+      "title": "Certified book for statistics 2",
+      "slug": "certified-book-for-statistics-2",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2024-07-17T10:49:52.049Z",
+      "last_posted_at": "2024-07-24T16:41:58.935Z",
+      "bumped": true,
+      "bumped_at": "2024-07-24T16:41:58.935Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 24,
+          "name": "guidelines",
+          "slug": "guidelines"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 73,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 33695,
+            "username": "Divya1",
+            "name": "Divyasree",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/divya1/{size}/67525_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 17654,
+            "username": "23f2000345",
+            "name": "Kshitij Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000345/{size}/84315_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Book for statistics 2",
+      "id": 115528,
+      "title": "Book for statistics 2",
+      "slug": "book-for-statistics-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-01-24T19:00:38.400Z",
+      "last_posted_at": "2024-01-24T20:01:32.231Z",
+      "bumped": true,
+      "bumped_at": "2024-01-24T20:17:18.475Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 87,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 24333,
+            "username": "23f2005559",
+            "name": "Mohit Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005559/{size}/68370_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3247,
+            "username": "sourabhwarrier",
+            "name": "‎",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+            "primary_group_name": "Alumni_Students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Recommended books for stats II",
+      "id": 179952,
+      "title": "Recommended books for stats II",
+      "slug": "recommended-books-for-stats-ii",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2025-06-23T15:56:23.673Z",
+      "last_posted_at": "2025-06-23T16:38:02.562Z",
+      "bumped": true,
+      "bumped_at": "2025-06-23T16:38:02.562Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 24,
+          "name": "guidelines",
+          "slug": "guidelines"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 37,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 31763,
+            "username": "Sumith01",
+            "name": "Sumith Kumar ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sumith01/{size}/66833_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 39529,
+            "username": "Gurkirat",
+            "name": "Gurkirat Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About statistics 2 book",
+      "id": 94168,
+      "title": "About statistics 2 book",
+      "slug": "about-statistics-2-book",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-07-05T21:07:52.194Z",
+      "last_posted_at": "2023-07-06T15:47:10.429Z",
+      "bumped": true,
+      "bumped_at": "2023-07-06T15:47:10.429Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 201,
+          "name": "course-selection",
+          "slug": "course-selection"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 55,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 15852,
+            "username": "22f3003055",
+            "name": "Aman Mani Tiwari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3003055/{size}/67405_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15665,
+            "username": "Pankuz",
+            "name": "pankaj joshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pankuz/{size}/98076_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 500880,
+      "username": "24f1002526",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png",
+      "created_at": "2024-07-14T09:23:54.161Z",
+      "cooked": "<p>John A rice mathematiccal statistics</p><aside class=\"onebox pdf\" data-onebox-src=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\">\n  <header class=\"source\">\n\n      <a href=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\" target=\"_blank\" rel=\"noopener nofollow ugc\">korivernon.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <a href=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"pdf-onebox-logo\"></span></a>\n\n<h3><a href=\"https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf\" target=\"_blank\" rel=\"noopener nofollow ugc\">MathematicalStatisticsandDataAnalysis3ed.pdf</a></h3>\n\n  <p class=\"filesize\">4.80 MB</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+      "post_number": 2,
+      "topic_id": 139537,
+      "url": "/t/iit-certified-book-statistics-2/139537/2",
+      "accepter_username": "Divya1"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 30769,
+        "username": "24f1002526",
+        "name": "Kiran",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 33695,
+        "username": "Divya1",
+        "name": "Divyasree",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/divya1/{size}/67525_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 33695,
+      "username": "Divya1",
+      "name": "Divyasree",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/divya1/{size}/67525_2.png"
+    },
+    "last_poster": {
+      "id": 30769,
+      "username": "24f1002526",
+      "name": "Kiran",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png"
+    },
+    "links": [
+      {
+        "url": "https://korivernon.com/documents/MathematicalStatisticsandDataAnalysis3ed.pdf",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 31,
+        "user_id": 30769,
+        "domain": "korivernon.com",
+        "root_domain": "korivernon.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

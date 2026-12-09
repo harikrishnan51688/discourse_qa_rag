@@ -1,0 +1,1993 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 493248,
+        "name": "Bhawna sharma",
+        "username": "bhawna.sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "created_at": "2024-07-01T20:03:10.847Z",
+        "cooked": "<p>Respected sir/mam<br>\nIn grades section 80/100 score is given but in the dashboard it is showing only 44% of WEEK 1 activity. Kindly help me know which score is to be considered or is there any glitch.<br>\n<a class=\"mention\" href=\"/u/mayurg\">@mayurg</a> <a class=\"mention\" href=\"/u/nikita\">@Nikita</a></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-01T20:03:10.847Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 6.2,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Bhawna sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 26724,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/1",
+        "can_assign": false,
+        "user_cakedate": "2024-02-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 493384,
+        "name": "Nikita Kumari",
+        "username": "Nikita",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+        "created_at": "2024-07-02T06:26:22.642Z",
+        "cooked": "<p>Can you share the screenshot of the same?</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-02T06:26:22.642Z",
+        "reply_count": 2,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 15.2,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Nikita Kumari",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/2",
+        "can_assign": false,
+        "user_cakedate": "2021-04-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 493406,
+        "name": "Bhawna sharma",
+        "username": "bhawna.sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "created_at": "2024-07-02T06:43:12.300Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/7/67391d21331dba4a990d6052a5e4d21e9536d610.png\" data-download-href=\"/uploads/short-url/eJ9xNGdywVQVAZRe9IKRzAKIk24.png?dl=1\" title=\"Screenshot 2024-07-02 122534\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/7/67391d21331dba4a990d6052a5e4d21e9536d610_2_690x192.png\" alt=\"Screenshot 2024-07-02 122534\" data-base62-sha1=\"eJ9xNGdywVQVAZRe9IKRzAKIk24\" width=\"690\" height=\"192\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/7/67391d21331dba4a990d6052a5e4d21e9536d610_2_690x192.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/7/67391d21331dba4a990d6052a5e4d21e9536d610_2_1035x288.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/7/67391d21331dba4a990d6052a5e4d21e9536d610_2_1380x384.png 2x\" data-dominant-color=\"F7F7F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2024-07-02 122534</span><span class=\"informations\">1432×400 43.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-02T07:10:00.127Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 4.6,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Bhawna sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 3,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 25,
+          "username": "Nikita",
+          "name": "Nikita Kumari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 26724,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/3",
+        "can_assign": false,
+        "user_cakedate": "2024-02-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 493407,
+        "name": "Bhawna sharma",
+        "username": "bhawna.sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "created_at": "2024-07-02T06:43:43.293Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/6/f62bee941cec5deb97e681b93df73d14e3552db7.png\" data-download-href=\"/uploads/short-url/z7JA3ghUhGPyVbdJQyex8vt7FMX.png?dl=1\" title=\"Screenshot 2024-07-02 012247\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/6/f62bee941cec5deb97e681b93df73d14e3552db7.png\" alt=\"Screenshot 2024-07-02 012247\" data-base62-sha1=\"z7JA3ghUhGPyVbdJQyex8vt7FMX\" width=\"528\" height=\"500\" data-dominant-color=\"C6B9B9\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2024-07-02 012247</span><span class=\"informations\">532×503 24.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-02T07:10:08.561Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 9.2,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Bhawna sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 3,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 25,
+          "username": "Nikita",
+          "name": "Nikita Kumari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 26724,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/4",
+        "can_assign": false,
+        "user_cakedate": "2024-02-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 493476,
+        "name": "Nikita Kumari",
+        "username": "Nikita",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+        "created_at": "2024-07-02T08:21:30.507Z",
+        "cooked": "",
+        "post_number": 5,
+        "post_type": 3,
+        "posts_count": 11,
+        "updated_at": "2024-07-02T08:21:30.507Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 19,
+        "readers_count": 18,
+        "score": 3.8,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Nikita Kumari",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "action_code": "assigned",
+        "action_code_who": "Prashant2",
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/5",
+        "can_assign": false,
+        "user_cakedate": "2021-04-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 493878,
+        "name": "Bhawna sharma",
+        "username": "bhawna.sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "created_at": "2024-07-02T19:14:11.087Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a> <a class=\"mention\" href=\"/u/nikita\">@Nikita</a><br>\nPlease consider this issue.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-02T19:14:11.087Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Bhawna sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 26724,
+          "username": "bhawna.sharma",
+          "name": "Bhawna sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 26724,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/6",
+        "can_assign": false,
+        "user_cakedate": "2024-02-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 493973,
+        "name": "Prashant Sharma",
+        "username": "Prashant2",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+        "created_at": "2024-07-03T04:56:56.619Z",
+        "cooked": "<p>Hi <a class=\"mention\" href=\"/u/bhawna.sharma\">@bhawna.sharma</a>,<br>\nCan you tell me your mail id?</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-03T04:56:56.619Z",
+        "reply_count": 2,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 13.4,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Prashant Sharma",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 26724,
+          "username": "bhawna.sharma",
+          "name": "Bhawna sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "group_moderator": true,
+        "user_id": 6131,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/7",
+        "can_assign": false,
+        "user_cakedate": "2021-07-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 494011,
+        "name": "Palak Pandey",
+        "username": "24F1002229",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+        "created_at": "2024-07-03T05:47:41.137Z",
+        "cooked": "<p>Same happened with me too.</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-03T05:47:41.137Z",
+        "reply_count": 0,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 3.4,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Palak Pandey",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 6131,
+          "username": "Prashant2",
+          "name": "Prashant Sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34417,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/8",
+        "can_assign": false,
+        "user_cakedate": "2024-06-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 494087,
+        "name": "Bhawna sharma",
+        "username": "bhawna.sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "created_at": "2024-07-03T07:19:07.890Z",
+        "cooked": "<p>Here’s my mail I’d: 23f3004501@ds.study.iitm.ac.in<br>\n<a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a> sir.</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-03T07:19:07.890Z",
+        "reply_count": 1,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Bhawna sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 6131,
+          "username": "Prashant2",
+          "name": "Prashant Sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 26724,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/9",
+        "can_assign": false,
+        "user_cakedate": "2024-02-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 499811,
+        "name": "Bhawna sharma",
+        "username": "bhawna.sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "created_at": "2024-07-11T15:01:25.592Z",
+        "cooked": "<p>There is discrepancy in both activities …<br>\nThis issue is still not resolved .<br>\nPlease look after this <a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a> <a class=\"mention\" href=\"/u/nikita\">@Nikita</a></p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-11T15:01:25.592Z",
+        "reply_count": 1,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Bhawna sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 26724,
+          "username": "bhawna.sharma",
+          "name": "Bhawna sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 26724,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/10",
+        "can_assign": false,
+        "user_cakedate": "2024-02-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 499833,
+        "name": "Palak Pandey",
+        "username": "24F1002229",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+        "created_at": "2024-07-11T15:41:01.419Z",
+        "cooked": "<p>Ya this happens with me too. I also post it with tags but still it is not resolved.</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-11T15:41:01.419Z",
+        "reply_count": 0,
+        "reply_to_post_number": 10,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 18.4,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Palak Pandey",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 26724,
+          "username": "bhawna.sharma",
+          "name": "Bhawna sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34417,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/11",
+        "can_assign": false,
+        "user_cakedate": "2024-06-19",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 499901,
+        "name": "Prashant Sharma",
+        "username": "Prashant2",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+        "created_at": "2024-07-11T18:44:04.300Z",
+        "cooked": "<p>Hi <a class=\"mention\" href=\"/u/bhawna.sharma\">@bhawna.sharma</a> and <a class=\"mention\" href=\"/u/24f1002229\">@24F1002229</a>,<br>\nWe haven’t released the final marks of activity-2 till now. We will release in somedays. For activity-1, we will check. No need to worry about it.</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 11,
+        "updated_at": "2024-07-11T18:44:04.300Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 3.2,
+        "yours": false,
+        "topic_id": 137598,
+        "topic_slug": "discrepancy-in-week-1-extra-activity-score",
+        "display_username": "Prashant Sharma",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/score-mismatch-for-extra-activity/140665/3",
+            "internal": true,
+            "reflection": true,
+            "title": "Score mismatch for extra activity",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "group_moderator": true,
+        "user_id": 6131,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-week-1-extra-activity-score/137598/12",
+        "can_assign": false,
+        "user_cakedate": "2021-07-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      493248,
+      493384,
+      493406,
+      493407,
+      493476,
+      493878,
+      493973,
+      494011,
+      494087,
+      499811,
+      499833,
+      499901
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      801
+    ],
+    [
+      6,
+      800
+    ],
+    [
+      10,
+      792
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 156,
+      "name": "extra-activity",
+      "slug": "156-tag"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Discrepancy in week 1 extra activity score",
+  "id": 137598,
+  "title": "Discrepancy in week 1 extra activity score",
+  "posts_count": 11,
+  "created_at": "2024-07-01T20:03:10.699Z",
+  "views": 64,
+  "reply_count": 8,
+  "like_count": 1,
+  "last_posted_at": "2024-07-11T18:44:04.300Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "discrepancy-in-week-1-extra-activity-score",
+  "category_id": 24,
+  "word_count": 172,
+  "deleted_at": null,
+  "user_id": 26724,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_137598",
+  "draft_sequence": 0,
+  "posted": false,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 12,
+  "last_read_post_number": null,
+  "last_read_post_id": null,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 4,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Score mismatch for extra activity",
+      "id": 140665,
+      "title": "Score mismatch for extra activity",
+      "slug": "score-mismatch-for-extra-activity",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2024-07-21T14:08:05.430Z",
+      "last_posted_at": "2024-07-21T14:51:45.179Z",
+      "bumped": true,
+      "bumped_at": "2024-07-21T14:51:45.179Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 22,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 26417,
+            "username": "23f3003841",
+            "name": "Nithya ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3003841/{size}/68365_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 24517,
+            "username": "Jyoshna",
+            "name": "Jyoshna",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/jyoshna/{size}/66894_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 34417,
+            "username": "24F1002229",
+            "name": "Palak Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Wrongly calculated score for Weekly Activity 5",
+      "id": 39781,
+      "title": "Wrongly calculated score for Weekly Activity 5",
+      "slug": "wrongly-calculated-score-for-weekly-activity-5",
+      "posts_count": 7,
+      "reply_count": 4,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/2/e200f413a1fa8a85a4a30f5bcbc5be4bd7b4bec3.png",
+      "created_at": "2022-03-17T08:09:43.702Z",
+      "last_posted_at": "2022-03-19T11:46:44.581Z",
+      "bumped": true,
+      "bumped_at": "2022-03-19T11:46:44.581Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 130,
+          "name": "extra_activity",
+          "slug": "extra-activity"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 8,
+          "name": "week-6",
+          "slug": "week-6"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 62,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7278,
+            "username": "21f1005146",
+            "name": "P",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1005146/{size}/1041_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 11849,
+            "username": "21f1001805",
+            "name": "Rajat",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1001805/{size}/170119_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7374,
+            "username": "Sumit2002",
+            "name": "Sumit Kumar Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/8797f3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2439,
+            "username": "Mikasa_Red",
+            "name": "Mikasa_Red",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mikasa_red/{size}/303_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 5244,
+            "username": "21f1_002624",
+            "name": "Tanu Prasad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1_002624/{size}/476_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Discrepancy in Weekly Extra Activity Scores",
+      "id": 126885,
+      "title": "Discrepancy in Weekly Extra Activity Scores",
+      "slug": "discrepancy-in-weekly-extra-activity-scores",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/a/fa682385376334a2ca09aee8b513dbc8ffca0331.png",
+      "created_at": "2024-04-18T09:04:44.618Z",
+      "last_posted_at": "2024-04-20T05:47:02.031Z",
+      "bumped": true,
+      "bumped_at": "2024-04-20T05:47:02.031Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 46,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 19683,
+            "username": "23f2000207",
+            "name": "hfkshoignepiobuto",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000207/{size}/92569_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 23274,
+            "username": "23f3002277",
+            "name": "SARATH",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002277/{size}/135653_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Score of Weekly Extra activities",
+      "id": 23110,
+      "title": "Score of Weekly Extra activities",
+      "slug": "score-of-weekly-extra-activities",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2021-12-13T06:03:53.589Z",
+      "last_posted_at": "2021-12-13T08:04:09.481Z",
+      "bumped": true,
+      "bumped_at": "2021-12-13T08:04:09.481Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 76,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 3755,
+            "username": "Harshit09",
+            "name": "Harshit Bhardwaj",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/harshit09/{size}/25489_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 14,
+            "username": "mayurg",
+            "name": "Mayur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mayurg/{size}/15_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Discrepancy in Stats-II Extra Activity Score of Week 1 &amp; 2",
+      "id": 111978,
+      "title": "Discrepancy in Stats-II Extra Activity Score of Week 1 & 2",
+      "slug": "discrepancy-in-stats-ii-extra-activity-score-of-week-1-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-12-14T00:13:23.505Z",
+      "last_posted_at": "2023-12-14T04:22:10.496Z",
+      "bumped": true,
+      "bumped_at": "2023-12-14T04:22:10.496Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 23,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14983,
+            "username": "arvindaquarian",
+            "name": "Arvind",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/arvindaquarian/{size}/14261_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 23845,
+            "username": "23f1002560",
+            "name": "Anurag Poonia",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1002560/{size}/86845_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "assigned_to_user": {
+    "username": "Prashant2",
+    "name": "Prashant Sharma",
+    "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png"
+  },
+  "assignment_note": null,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 499901,
+      "username": "Prashant2",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+      "created_at": "2024-07-11T18:44:04.300Z",
+      "cooked": "<p>Hi <a class=\"mention\" href=\"/u/bhawna.sharma\">@bhawna.sharma</a> and <a class=\"mention\" href=\"/u/24f1002229\">@24F1002229</a>,<br>\nWe haven’t released the final marks of activity-2 till now. We will release in somedays. For activity-1, we will check. No need to worry about it.</p>",
+      "post_number": 12,
+      "topic_id": 137598,
+      "url": "/t/discrepancy-in-week-1-extra-activity-score/137598/12",
+      "accepter_username": "bhawna.sharma"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "notifications_reason_id": null,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 26724,
+        "username": "bhawna.sharma",
+        "name": "Bhawna sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png",
+        "post_count": 6,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 34417,
+        "username": "24F1002229",
+        "name": "Palak Pandey",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 6131,
+        "username": "Prashant2",
+        "name": "Prashant Sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+        "post_count": 2,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 25,
+        "username": "Nikita",
+        "name": "Nikita Kumari",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      }
+    ],
+    "created_by": {
+      "id": 26724,
+      "username": "bhawna.sharma",
+      "name": "Bhawna sharma",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhawna.sharma/{size}/81489_2.png"
+    },
+    "last_poster": {
+      "id": 6131,
+      "username": "Prashant2",
+      "name": "Prashant Sharma",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

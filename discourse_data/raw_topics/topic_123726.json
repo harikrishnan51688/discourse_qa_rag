@@ -1,0 +1,997 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 446258,
+        "name": "Santhosh Ravi",
+        "username": "22f3001724",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001724/{size}/135063_2.png",
+        "created_at": "2024-03-11T17:09:19.787Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883.jpeg\" data-download-href=\"/uploads/short-url/jWQ0QmJEx5BHENzGPHunYFtTK9B.jpeg?dl=1\" title=\"Screenshot_2024-03-11-22-34-52-659_com.android.chrome (1)\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883_2_346x500.jpeg\" alt=\"Screenshot_2024-03-11-22-34-52-659_com.android.chrome (1)\" data-base62-sha1=\"jWQ0QmJEx5BHENzGPHunYFtTK9B\" width=\"346\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883_2_346x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883_2_519x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883_2_692x1000.jpeg 2x\" data-dominant-color=\"F2F2F3\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot_2024-03-11-22-34-52-659_com.android.chrome (1)</span><span class=\"informations\">720×1039 96.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Clearly in the lecture professor stated that if n increases and their variance sort of decrease, and vice versa.<br>\nMy doubt is how to find that decreasing value and increasing value.<br>\n<a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a>  <a class=\"mention\" href=\"/u/srikanth1729\">@Srikanth1729</a></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-03-12T03:50:52.125Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 4.0,
+        "yours": false,
+        "topic_id": 123726,
+        "topic_slug": "sample-variance-and-their-distribution",
+        "display_username": "Santhosh Ravi",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "8bd000dedd1b983c8e67bab5e4c5fde63944e883.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 23694,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/sample-variance-and-their-distribution/123726/1",
+        "can_assign": false,
+        "user_cakedate": "2023-10-06",
+        "user_birthdate": "1904-09-23",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 446364,
+        "name": "Prince kurien",
+        "username": "PK1308",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pk1308/{size}/67602_2.png",
+        "created_at": "2024-03-12T05:55:35.182Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/4/849391be3ab0826f4ba3246488f774689765d51f.png\" data-download-href=\"/uploads/short-url/iUPbTBGujioXvp1Qy4i5uhRAhs3.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/4/849391be3ab0826f4ba3246488f774689765d51f.png\" alt=\"image\" data-base62-sha1=\"iUPbTBGujioXvp1Qy4i5uhRAhs3\" width=\"690\" height=\"332\" data-dominant-color=\"FCFBFB\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">695×335 14.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-03-12T05:59:00.250Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 17.6,
+        "yours": false,
+        "topic_id": 123726,
+        "topic_slug": "sample-variance-and-their-distribution",
+        "display_username": "Prince kurien",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/4/849391be3ab0826f4ba3246488f774689765d51f.png",
+            "internal": false,
+            "reflection": false,
+            "title": "849391be3ab0826f4ba3246488f774689765d51f.png",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 19640,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/sample-variance-and-their-distribution/123726/2",
+        "can_assign": false,
+        "user_cakedate": "2023-06-11",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      446258,
+      446364
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      914
+    ],
+    [
+      2,
+      913
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Sample variance and their distribution",
+  "id": 123726,
+  "title": "Sample variance and their distribution",
+  "posts_count": 2,
+  "created_at": "2024-03-11T17:09:19.600Z",
+  "views": 24,
+  "reply_count": 0,
+  "like_count": 1,
+  "last_posted_at": "2024-03-12T05:55:35.182Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "sample-variance-and-their-distribution",
+  "category_id": 24,
+  "word_count": 52,
+  "deleted_at": null,
+  "user_id": 23694,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883_2_709x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_123726",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 720,
+      "height": 1039,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 709,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bd000dedd1b983c8e67bab5e4c5fde63944e883_2_709x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Week-7 Activity 7.2, Q6",
+      "id": 33439,
+      "title": "Week-7 Activity 7.2, Q6",
+      "slug": "week-7-activity-7-2-q6",
+      "posts_count": 9,
+      "reply_count": 5,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/7/17149271178465a0f5957a2fb2898e17cc02dde7_2_607x1024.jpeg",
+      "created_at": "2022-02-10T17:36:12.256Z",
+      "last_posted_at": "2022-06-20T05:26:13.729Z",
+      "bumped": true,
+      "bumped_at": "2022-06-20T05:26:13.729Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 19,
+          "name": "stats-2",
+          "slug": "stats-2"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 9,
+          "name": "week-7",
+          "slug": "week-7"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 20,
+      "views": 177,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 3256,
+            "username": "Alisha",
+            "name": "Alisha P Shaji",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/e9c0ed/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8517,
+            "username": "21f3002898",
+            "name": "Padmaja sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002898/{size}/127314_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 3219,
+            "username": "Shubhamkumar",
+            "name": "SHUBHAM KUMAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shubhamkumar/{size}/108_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 12250,
+            "username": "Yash_Kavaiya",
+            "name": "KAVAIYA YASHKUMAR AMRUTLAL",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/yash_kavaiya/{size}/60168_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 7 AQ 7.2",
+      "id": 33296,
+      "title": "Week 7 AQ 7.2",
+      "slug": "week-7-aq-7-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2022-02-10T04:44:48.199Z",
+      "last_posted_at": "2022-02-10T05:01:21.421Z",
+      "bumped": true,
+      "bumped_at": "2022-02-10T05:01:21.421Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 83,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 5004,
+            "username": "Shashank909",
+            "name": "Shashank Akili",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shashank909/{size}/14474_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "AQ7.2: Activity Question 2 Question No. 6 and 7",
+      "id": 34159,
+      "title": "AQ7.2: Activity Question 2 Question No. 6 and 7",
+      "slug": "aq7-2-activity-question-2-question-no-6-and-7",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2022-02-15T10:44:01.391Z",
+      "last_posted_at": "2022-02-15T12:18:40.305Z",
+      "bumped": true,
+      "bumped_at": "2022-02-15T12:18:40.305Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 9,
+          "name": "week-7",
+          "slug": "week-7"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 77,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11308,
+            "username": "Rockey_Prabhakaran",
+            "name": "Prabhakaran K",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6398,
+            "username": "21f2001270",
+            "name": "N. Tamil Selvan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001270/{size}/55696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "W7 aq 7.2",
+      "id": 33293,
+      "title": "W7 aq 7.2",
+      "slug": "w7-aq-7-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-02-10T04:41:13.155Z",
+      "last_posted_at": "2022-02-10T04:47:25.375Z",
+      "bumped": true,
+      "bumped_at": "2022-02-10T04:50:10.621Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 52,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 5004,
+            "username": "Shashank909",
+            "name": "Shashank Akili",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shashank909/{size}/14474_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Bias Variance Lecture 9.4",
+      "id": 56348,
+      "title": "Bias Variance Lecture 9.4",
+      "slug": "bias-variance-lecture-9-4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/d/5d7af13aaf54bd7b57cb18eb028d0d6f6862df17.png",
+      "created_at": "2022-07-05T03:00:11.408Z",
+      "last_posted_at": "2022-07-06T08:50:40.118Z",
+      "bumped": true,
+      "bumped_at": "2022-07-06T08:50:40.118Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 11,
+          "name": "week-9",
+          "slug": "week-9"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 56,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11513,
+            "username": "21f3002975",
+            "name": "Vasu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002975/{size}/17424_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 4823,
+            "username": "Aniruddha",
+            "name": "Aniruddha Patil",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aniruddha/{size}/2478_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 446364,
+      "username": "PK1308",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pk1308/{size}/67602_2.png",
+      "created_at": "2024-03-12T05:55:35.182Z",
+      "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/4/849391be3ab0826f4ba3246488f774689765d51f.png\" data-download-href=\"/uploads/short-url/iUPbTBGujioXvp1Qy4i5uhRAhs3.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/4/849391be3ab0826f4ba3246488f774689765d51f.png\" alt=\"image\" data-base62-sha1=\"iUPbTBGujioXvp1Qy4i5uhRAhs3\" width=\"690\" height=\"332\" data-dominant-color=\"FCFBFB\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">695×335 14.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+      "post_number": 2,
+      "topic_id": 123726,
+      "url": "/t/sample-variance-and-their-distribution/123726/2",
+      "accepter_username": "22f3001724"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 23694,
+        "username": "22f3001724",
+        "name": "Santhosh Ravi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001724/{size}/135063_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 19640,
+        "username": "PK1308",
+        "name": "Prince kurien",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pk1308/{size}/67602_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 23694,
+      "username": "22f3001724",
+      "name": "Santhosh Ravi",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001724/{size}/135063_2.png"
+    },
+    "last_poster": {
+      "id": 19640,
+      "username": "PK1308",
+      "name": "Prince kurien",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pk1308/{size}/67602_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1163 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 533068,
+        "name": "Ajay Padman P ",
+        "username": "22f3002079",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002079/{size}/67139_2.png",
+        "created_at": "2024-09-30T16:13:12.273Z",
+        "cooked": "<p>(Make sure that you have applied a tag while posting. Use the below template while posting your queries in the forum. Both these actions from your end will help the course instructors and peers to address your query more effectively. <strong>You can remove this portion while posting your query</strong>)</p>\n<p>My specific doubt is on the topic: Require explanation on this geometric distribution problem.</p>\n<p>My doubt is:<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591.jpeg\" data-download-href=\"/uploads/short-url/drKhPf6Ehga9Yen5GMfGrUI1xrb.jpeg?dl=1\" title=\"WhatsApp Image 2024-09-30 at 18.46.50\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591_2_225x500.jpeg\" alt=\"WhatsApp Image 2024-09-30 at 18.46.50\" data-base62-sha1=\"drKhPf6Ehga9Yen5GMfGrUI1xrb\" width=\"225\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591_2_225x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591_2_337x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591_2_450x1000.jpeg 2x\" data-dominant-color=\"8F908F\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">WhatsApp Image 2024-09-30 at 18.46.50</span><span class=\"informations\">540×1200 29.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Kindly provide the approach used to solve this problem</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt: </p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-09-30T16:13:12.273Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 38,
+        "readers_count": 37,
+        "score": 12.6,
+        "yours": false,
+        "topic_id": 149941,
+        "topic_slug": "geometric-distribution",
+        "display_username": "Ajay Padman P ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17556,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/geometric-distribution/149941/1",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 533074,
+        "name": "Ajay",
+        "username": "ajay2",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ajay2/{size}/119894_2.png",
+        "created_at": "2024-09-30T16:49:48.266Z",
+        "cooked": "<p>If k is in the range of f(X), then X = 2k (even) or 2k-1 (odd).</p>\n<p>Now we know that the probability of a geometric distribution would be (1-p)^(x-1)p.</p>\n<p>We need to consider two cases (even and odd):<br>\nHence it would be P(X = 2k) = (1-p)^(2k-1)(p)<br>\nand for P(X=2k-1) = (1-p)^(2k-1-1)p = (1-p)^(2k-2)p.</p>\n<p>Now just add them and solve. Hope it resolves your doubt, and if you need further explanation, kindly ask.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-09-30T16:49:48.266Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 56.4,
+        "yours": false,
+        "topic_id": 149941,
+        "topic_slug": "geometric-distribution",
+        "display_username": "Ajay",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 3,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 35937,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/geometric-distribution/149941/2",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 3
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 3,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 533096,
+        "name": "Ajay Padman P ",
+        "username": "22f3002079",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002079/{size}/67139_2.png",
+        "created_at": "2024-09-30T18:01:45.714Z",
+        "cooked": "<p>Thanks for your insights… It helped a lot to understand the concept of function of one random variable.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-09-30T18:01:45.714Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 10.8,
+        "yours": false,
+        "topic_id": 149941,
+        "topic_slug": "geometric-distribution",
+        "display_username": "Ajay Padman P ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 35937,
+          "username": "ajay2",
+          "name": "Ajay",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ajay2/{size}/119894_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17556,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/geometric-distribution/149941/3",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 533154,
+        "name": "Ajay",
+        "username": "ajay2",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ajay2/{size}/119894_2.png",
+        "created_at": "2024-10-01T03:34:09.927Z",
+        "cooked": "<p>Hey! You can mark it as solution if it has solved your query.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-10-01T03:34:09.927Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 4.6,
+        "yours": false,
+        "topic_id": 149941,
+        "topic_slug": "geometric-distribution",
+        "display_username": "Ajay",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 17556,
+          "username": "22f3002079",
+          "name": "Ajay Padman P ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002079/{size}/67139_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 35937,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/geometric-distribution/149941/4",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      533068,
+      533074,
+      533096,
+      533154
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      711
+    ],
+    [
+      4,
+      710
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Geometric distribution",
+  "id": 149941,
+  "title": "Geometric distribution",
+  "posts_count": 4,
+  "created_at": "2024-09-30T16:13:12.086Z",
+  "views": 41,
+  "reply_count": 2,
+  "like_count": 3,
+  "last_posted_at": "2024-10-01T03:34:09.927Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "geometric-distribution",
+  "category_id": 24,
+  "word_count": 230,
+  "deleted_at": null,
+  "user_id": 17556,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591_2_460x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_149941",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 540,
+      "height": 1200,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 460,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/e/5e3f3330f4ba5a3a8cf61127ba1251254a9b3591_2_460x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Aq 2.4 q-4",
+      "id": 89848,
+      "title": "Aq 2.4 q-4",
+      "slug": "aq-2-4-q-4",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/3/536ef757574389983839011b6f9ce9c105293ec2_2_909x1024.png",
+      "created_at": "2023-06-11T14:01:44.228Z",
+      "last_posted_at": "2023-06-12T04:36:53.788Z",
+      "bumped": true,
+      "bumped_at": "2023-06-12T04:36:53.788Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 72,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 19251,
+            "username": "23f1001749",
+            "name": "Smita Dhadhal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001749/{size}/107968_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 16012,
+            "username": "22f3002758",
+            "name": "Tarika",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002758/{size}/109751_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "W2 aq2.4",
+      "id": 92224,
+      "title": "W2 aq2.4",
+      "slug": "w2-aq2-4",
+      "posts_count": 8,
+      "reply_count": 5,
+      "highest_post_number": 8,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/b/2b5eb00e76cfff45afc7eac4e75e57a7f672b141.png",
+      "created_at": "2023-06-19T00:35:49.178Z",
+      "last_posted_at": "2023-06-21T05:57:38.464Z",
+      "bumped": true,
+      "bumped_at": "2023-06-21T05:57:38.464Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 44,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 16125,
+            "username": "23f1000873",
+            "name": "aditya_nupani",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000873/{size}/68296_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster, Accepted Answer",
+          "user": {
+            "id": 15485,
+            "username": "Ksoham",
+            "name": "Soham Sachin Kulkarni",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ksoham/{size}/60244_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": -1,
+            "username": "system",
+            "name": "system",
+            "avatar_template": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/1X/d0988fb0a41c4d4a461fb3b436a91070f23e866e.jpeg",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 25636,
+            "username": "22f3003227",
+            "name": "Sambhav Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3003227/{size}/89167_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Please explain solution of AQ2.4: Question No 4",
+      "id": 16073,
+      "title": "Please explain solution of AQ2.4: Question No 4",
+      "slug": "please-explain-solution-of-aq2-4-question-no-4",
+      "posts_count": 5,
+      "reply_count": 1,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2021-09-19T05:03:50.455Z",
+      "last_posted_at": "2023-02-08T04:16:49.845Z",
+      "bumped": true,
+      "bumped_at": "2023-02-08T04:16:49.845Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 19,
+      "views": 292,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 1860,
+            "username": "Ops",
+            "name": "OMM PRAKASH SAHOO",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ops/{size}/4894_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 2926,
+            "username": "SJ188",
+            "name": "Shubham Johri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sj188/{size}/8433_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 730,
+            "username": "aaysha007",
+            "name": "Aaysha Mishra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aaysha007/{size}/345_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 5970,
+            "username": "zenemessis",
+            "name": "shubhra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/zenemessis/{size}/33_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in week 2 | Aq 2.4 | Q4",
+      "id": 164523,
+      "title": "Doubt in week 2 | Aq 2.4 | Q4",
+      "slug": "doubt-in-week-2-aq-2-4-q4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/9/69f5982e0e6aa26918a026484417efff76a44713.png",
+      "created_at": "2025-01-21T15:07:54.225Z",
+      "last_posted_at": "2025-01-21T20:36:52.535Z",
+      "bumped": true,
+      "bumped_at": "2025-01-21T20:36:52.535Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 31,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 32728,
+            "username": "lahar.bsdatasc",
+            "name": "Lahari Basak",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 36215,
+            "username": "S.Vignesh",
+            "name": "S.Vignesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/s.vignesh/{size}/110831_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "W2aq2.4 q4",
+      "id": 123379,
+      "title": "W2aq2.4 q4",
+      "slug": "w2aq2-4-q4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/4/f4f8414673d16dda64591a8ec04b292f3f537cf9.png",
+      "created_at": "2024-03-08T15:56:23.768Z",
+      "last_posted_at": "2024-03-08T16:27:27.002Z",
+      "bumped": true,
+      "bumped_at": "2024-03-08T16:27:27.002Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 21,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 15798,
+            "username": "22f3001902",
+            "name": "Aaron Jacob Thomas",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001902/{size}/109978_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3247,
+            "username": "sourabhwarrier",
+            "name": "‎",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+            "primary_group_name": "Alumni_Students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 533074,
+      "username": "ajay2",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ajay2/{size}/119894_2.png",
+      "created_at": "2024-09-30T16:49:48.266Z",
+      "cooked": "<p>If k is in the range of f(X), then X = 2k (even) or 2k-1 (odd).</p>\n<p>Now we know that the probability of a geometric distribution would be (1-p)^(x-1)p.</p>\n<p>We need to consider two cases (even and odd):<br>\nHence it would be P(X = 2k) = (1-p)^(2k-1)(p)<br>\nand for P(X=2k-1) = (1-p)^(2k-1-1)p = (1-p)^(2k-2)p.</p>\n<p>Now just add them and solve. Hope it resolves your doubt, and if you need further explanation, kindly ask.</p>",
+      "post_number": 2,
+      "topic_id": 149941,
+      "url": "/t/geometric-distribution/149941/2",
+      "accepter_username": "22f3002079"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 17556,
+        "username": "22f3002079",
+        "name": "Ajay Padman P ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002079/{size}/67139_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 35937,
+        "username": "ajay2",
+        "name": "Ajay",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ajay2/{size}/119894_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 17556,
+      "username": "22f3002079",
+      "name": "Ajay Padman P ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002079/{size}/67139_2.png"
+    },
+    "last_poster": {
+      "id": 35937,
+      "username": "ajay2",
+      "name": "Ajay",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ajay2/{size}/119894_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

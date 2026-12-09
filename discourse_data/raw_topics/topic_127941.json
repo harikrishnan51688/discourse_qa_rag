@@ -1,0 +1,2280 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 462968,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T06:18:20.722Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f.jpeg\" data-download-href=\"/uploads/short-url/uc3ZlMBtkTQZfuTSjPuaKjCWW07.jpeg?dl=1\" title=\"1000032917\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f_2_230x500.jpeg\" alt=\"1000032917\" data-base62-sha1=\"uc3ZlMBtkTQZfuTSjPuaKjCWW07\" width=\"230\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f_2_230x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f_2_345x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f_2_460x1000.jpeg 2x\" data-dominant-color=\"F7F7F6\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">1000032917</span><span class=\"informations\">1080×2340 216 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nHere in the following Question no 10 of the End Term exam,<br>\nThe option e has been incorrectly marked as correct.<br>\nThe output of the following ie LB will be<br>\nLB =[ [10,20,30,40,50], [20,30,40,50], [30,40,50], [40,50], [50] ]<br>\nSo last(LB) will be [50]<br>\nAnd first(last(LB)) will only be 50 i.e an integer and not a list that contains 50.</p>\n<p>Please take a look into this.</p>\n<p><a class=\"mention\" href=\"/u/sonam\">@sonam</a> <a class=\"mention-group\" href=\"/groups/21t3cs1001\">@21t3cs1001</a> <a class=\"mention\" href=\"/u/andrew\">@andrew</a> <span class=\"mention\">@anybody</span></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T06:18:20.722Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 4,
+        "reads": 56,
+        "readers_count": 55,
+        "score": 31.2,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "d39e5734b0c3544b27582b72fef5a1b1cb83699f.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": true,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/1",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 462999,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-04-30T08:36:56.463Z",
+        "cooked": "<p>Hi <a class=\"mention\" href=\"/u/23f2002017\">@23f2002017</a>.</p>\n<p>Yes, first(list) will give us the first element of the list. Ans will be 50 only. Hope you have filled out the feedback form. Option e is not correct here.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T08:36:56.463Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 12.4,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/3",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463001,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T08:41:56.643Z",
+        "cooked": "<p>Yep I did and I hope they do take a good look at this and not ignore it</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T08:41:56.643Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 12.2,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/4",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463045,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T11:52:09.311Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/sonam\">@sonam</a></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/b/eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8.jpeg\" data-download-href=\"/uploads/short-url/xATDIRBk5TrB85yhqDq28o2jPTO.jpeg?dl=1\" title=\"1000032968\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8_2_230x500.jpeg\" alt=\"1000032968\" data-base62-sha1=\"xATDIRBk5TrB85yhqDq28o2jPTO\" width=\"230\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8_2_230x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8_2_345x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/b/eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8_2_460x1000.jpeg 2x\" data-dominant-color=\"EDECF2\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">1000032968</span><span class=\"informations\">1080×2340 210 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nHey, did you just delete that reply ? I am not sure about why it’s not showing up here in the page. Took it out from the mail.</p>\n<p>But according to your explanation if LB ++ LC would have been given in the pseudocode, the output for LB would’ve been<br>\nLB = [ [10,20,30,40,50], 20,30,40,50,30,40,50,40,50,50]<br>\nCorrect me if I am wrong here !!!</p>\n<p>But since the code in the last line is LB = LB ++ [LC], LB would be<br>\nLB = [ [10,20,30,40,50], [20,30,40,50], [30,40,50], [40,50], [50] ]</p>\n<p>You know this is like say  A = [1,2]   B = [3,4]<br>\nA ++ B = [1,2,3,4]<br>\nBut A ++ [B] = [ 1,2, [3,4] ]</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T11:52:09.311Z",
+        "reply_count": 2,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 34,
+        "readers_count": 33,
+        "score": 16.8,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/b/eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "eb737d50f4e3ffadb2a607abf72ba2ec5774bdd8.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 20885,
+          "username": "23f2002017",
+          "name": "Ikram Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/5",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463048,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T11:58:03.251Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/f/5fc110a0869a9b2bb1a64664fc682bba3c343f57.jpeg\" data-download-href=\"/uploads/short-url/dF4ZXQkl5FjENprzYVAxIEeRQjR.jpeg?dl=1\" title=\"1000032969\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/f/5fc110a0869a9b2bb1a64664fc682bba3c343f57_2_690x283.jpeg\" alt=\"1000032969\" data-base62-sha1=\"dF4ZXQkl5FjENprzYVAxIEeRQjR\" width=\"690\" height=\"283\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/f/5fc110a0869a9b2bb1a64664fc682bba3c343f57_2_690x283.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/f/5fc110a0869a9b2bb1a64664fc682bba3c343f57_2_1035x424.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/f/5fc110a0869a9b2bb1a64664fc682bba3c343f57.jpeg 2x\" data-dominant-color=\"242D41\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">1000032969</span><span class=\"informations\">1080×444 40.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95fca1b13c21382ebcf2ad900051453554e80741.jpeg\" data-download-href=\"/uploads/short-url/loQp2j9750AAqOexMf8WP6if5mN.jpeg?dl=1\" title=\"1000032970\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/5/95fca1b13c21382ebcf2ad900051453554e80741_2_690x293.jpeg\" alt=\"1000032970\" data-base62-sha1=\"loQp2j9750AAqOexMf8WP6if5mN\" width=\"690\" height=\"293\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/5/95fca1b13c21382ebcf2ad900051453554e80741_2_690x293.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/5/95fca1b13c21382ebcf2ad900051453554e80741_2_1035x439.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95fca1b13c21382ebcf2ad900051453554e80741.jpeg 2x\" data-dominant-color=\"232C41\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">1000032970</span><span class=\"informations\">1080×459 37.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Sort of like this</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T11:58:03.251Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 6.4,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/f/5fc110a0869a9b2bb1a64664fc682bba3c343f57.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "5fc110a0869a9b2bb1a64664fc682bba3c343f57.jpeg",
+            "clicks": 0
+          },
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95fca1b13c21382ebcf2ad900051453554e80741.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "95fca1b13c21382ebcf2ad900051453554e80741.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 20885,
+          "username": "23f2002017",
+          "name": "Ikram Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/6",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463057,
+        "name": "Sonam",
+        "username": "sonam",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png",
+        "created_at": "2024-04-30T12:16:26.164Z",
+        "cooked": "<p>It will create a list of list LB = [[10,20,30,40,50], [[20,30,40,50],[[30,40,50]],[[40,50]],[[50]]] ,now if we try to get last then it will be [[50]] and on using first it will give [50]. Since see we use square brackets for single elements bcz it has to be list to append but here LC is already a list and again mentioning it as list [LC] will create list of list. This is as per my understanding since these questions are reviewed by professors itself. But again its upto the course team.</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T12:16:26.164Z",
+        "reply_count": 3,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 20.8,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Sonam",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 20885,
+          "username": "23f2002017",
+          "name": "Ikram Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22617,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/7",
+        "can_assign": false,
+        "user_cakedate": "2023-09-25",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463063,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T12:26:54.390Z",
+        "cooked": "<p>I disagree madam but I hope you’ll raise this issue forward.<br>\nThank you</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T12:26:54.390Z",
+        "reply_count": 0,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 30,
+        "readers_count": 29,
+        "score": 6.0,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22617,
+          "username": "sonam",
+          "name": "Sonam",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/8",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463067,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T12:35:58.646Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/sonam\">@sonam</a><br>\nAccording to me,</p>\n<p>LB = LB ++ [LC] , Here LC in square bracket only ensures that the elements of LC are appended to the list LA as an array i.e a list and not as elements individually.</p>\n<p>I have uploaded an intuition from python as an example aswell which is very similar to python.</p>\n<p>Please do share this with the professors. I am 100% sure that this option e is wrong.</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T12:35:58.646Z",
+        "reply_count": 0,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 10.8,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22617,
+          "username": "sonam",
+          "name": "Sonam",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/9",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463071,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-04-30T13:04:50.053Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/sonam\">@sonam</a>   <a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/d/4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb.jpeg\" data-download-href=\"/uploads/short-url/b0L2ll768EXzn37rRUgvn5CDy6D.jpeg?dl=1\" title=\"1000032980\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/d/4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb_2_690x318.jpeg\" alt=\"1000032980\" data-base62-sha1=\"b0L2ll768EXzn37rRUgvn5CDy6D\" width=\"690\" height=\"318\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/d/4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb_2_690x318.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/d/4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb_2_1035x477.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/d/4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb_2_1380x636.jpeg 2x\" data-dominant-color=\"D3D1DA\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">1000032980</span><span class=\"informations\">2340×1080 182 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>See this is from the Lectures<br>\nl1 ++ l2 will give elements of both list L1 and L2 appended together in a single list but,<br>\nl1 ++ [l2] would’ve given you a list like this [ 1, 13, [2, 17, 1] ]</p>\n<p>Now for God’s sake I have never argumented this much for a 6 mark question but I guess this is about having an A or an S grade.</p>\n<p>So please do a bit of research, aknowledge that there’s a mistake and put it forward to the professors and I just hope that they too don’t just reject it but see it properly.</p>\n<p>Thank you all and I don’t think that I’ll further need to prove that there is a mistake.</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T13:04:50.053Z",
+        "reply_count": 0,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 5.4,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/d/4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "4d2dde4f32ca6516e5f47a7ac45f7cec542c2beb.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22617,
+          "username": "sonam",
+          "name": "Sonam",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/10",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463078,
+        "name": "Sonam",
+        "username": "sonam",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png",
+        "created_at": "2024-04-30T13:36:45.007Z",
+        "cooked": "<p>No issue i just mentioned what i understood but <a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a> has already mentioned will give the marks so no need to worry</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T13:36:45.007Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 10.2,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Sonam",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22617,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/11",
+        "can_assign": false,
+        "user_cakedate": "2023-09-25",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463082,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-04-30T13:57:54.311Z",
+        "cooked": "<p>Yes, <strong>Option D is only correct</strong> and will be considered for final evaluation.</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-04-30T13:57:54.311Z",
+        "reply_count": 1,
+        "reply_to_post_number": 11,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 25,
+        "readers_count": 24,
+        "score": 10.0,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 22617,
+          "username": "sonam",
+          "name": "Sonam",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/12",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463885,
+        "name": "Ikram Khan",
+        "username": "23f2002017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "created_at": "2024-05-03T12:05:28.714Z",
+        "cooked": "<p>Hey<br>\nAny updates as to when they might release the corrected Answer Key ???<br>\n<a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a></p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-05-03T12:06:10.210Z",
+        "reply_count": 1,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Ikram Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 20885,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/13",
+        "can_assign": false,
+        "user_cakedate": "2023-06-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463891,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-05-03T12:38:17.635Z",
+        "cooked": "<p>We have done the reevaluation, you can check your score in the dashboard.<br>\nWe don’t release updated answer keys.</p>",
+        "post_number": 14,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-05-03T12:38:17.635Z",
+        "reply_count": 1,
+        "reply_to_post_number": 13,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 20885,
+          "username": "23f2002017",
+          "name": "Ikram Khan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/14",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463899,
+        "name": "Kiran Tikare",
+        "username": "23f3000079",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000079/{size}/95066_2.png",
+        "created_at": "2024-05-03T12:57:34.522Z",
+        "cooked": "<p>Whether the exam scores were released already?</p>",
+        "post_number": 15,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-05-03T12:57:34.522Z",
+        "reply_count": 2,
+        "reply_to_post_number": 14,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 13.2,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Kiran Tikare",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 24403,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/15",
+        "can_assign": false,
+        "user_cakedate": "2023-11-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463900,
+        "name": "Person",
+        "username": "23f1000917",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/58956e/{size}.png",
+        "created_at": "2024-05-03T13:00:15.588Z",
+        "cooked": "<p>It is not released for me. It is just an assumption, but I think Piyush sir is telling him to check the score <strong>after</strong> it is released. The scores are usually released within 2-3 days after the answer transcript has been issued (which happened today).</p>",
+        "post_number": 16,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-05-03T13:03:38.540Z",
+        "reply_count": 0,
+        "reply_to_post_number": 15,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 3.0,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Person",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 24403,
+          "username": "23f3000079",
+          "name": "Kiran Tikare",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000079/{size}/95066_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 19426,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/16",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 463901,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-05-03T13:01:13.126Z",
+        "cooked": "<p>You can check by monday. The ops team will push the scores.</p>",
+        "post_number": 17,
+        "post_type": 1,
+        "posts_count": 16,
+        "updated_at": "2024-05-03T13:01:13.126Z",
+        "reply_count": 0,
+        "reply_to_post_number": 15,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 18.0,
+        "yours": false,
+        "topic_id": 127941,
+        "topic_slug": "q10-in-end-term-exam",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 24403,
+          "username": "23f3000079",
+          "name": "Kiran Tikare",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000079/{size}/95066_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/q10-in-end-term-exam/127941/17",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      462968,
+      462999,
+      463001,
+      463045,
+      463048,
+      463057,
+      463063,
+      463067,
+      463071,
+      463078,
+      463082,
+      463885,
+      463891,
+      463899,
+      463900,
+      463901
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      953
+    ],
+    [
+      12,
+      950
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 35,
+      "name": "error",
+      "slug": "error"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Q10 in End Term Exam",
+  "id": 127941,
+  "title": "Q10 in End Term Exam",
+  "posts_count": 16,
+  "created_at": "2024-04-30T06:18:20.550Z",
+  "views": 84,
+  "reply_count": 13,
+  "like_count": 1,
+  "last_posted_at": "2024-05-03T13:01:13.126Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "q10-in-end-term-exam",
+  "category_id": 20,
+  "word_count": 791,
+  "deleted_at": null,
+  "user_id": 20885,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f_2_472x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_127941",
+  "draft_sequence": 0,
+  "posted": false,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 17,
+  "last_read_post_number": 1,
+  "last_read_post_id": 462968,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 5,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1080,
+      "height": 2340,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 472,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d39e5734b0c3544b27582b72fef5a1b1cb83699f_2_472x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in Practice Assignment week 5 Q3&amp;4",
+      "id": 139624,
+      "title": "Doubt in Practice Assignment week 5 Q3&4",
+      "slug": "doubt-in-practice-assignment-week-5-q3-4",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/c/6c9b38259617b842e441f35a47a3d7a0669e3427_2_576x1024.jpeg",
+      "created_at": "2024-07-13T14:28:32.521Z",
+      "last_posted_at": "2024-07-15T07:57:28.221Z",
+      "bumped": true,
+      "bumped_at": "2024-07-15T07:57:28.221Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 42,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 32970,
+            "username": "anushka9",
+            "name": "Anushka",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anushka9/{size}/119243_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 32821,
+            "username": "24f2001047",
+            "name": "Sumedha Ganguli",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2001047/{size}/66790_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 22224,
+            "username": "Sagan",
+            "name": "Sagandeep Kaur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Practice assignment question",
+      "id": 109650,
+      "title": "Practice assignment question",
+      "slug": "practice-assignment-question",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/b/fb7490ada43a1c75f960fbf744c99d03ac68d977_2_460x1024.jpeg",
+      "created_at": "2023-11-18T09:51:54.109Z",
+      "last_posted_at": "2023-11-24T06:51:09.767Z",
+      "bumped": true,
+      "bumped_at": "2023-11-24T06:51:09.767Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 34,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 21219,
+            "username": "23f1001615",
+            "name": "Himesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001615/{size}/68454_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 22617,
+            "username": "sonam",
+            "name": "Sonam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "CT Activity question",
+      "id": 67946,
+      "title": "CT Activity question",
+      "slug": "ct-activity-question",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-10-16T19:17:44.624Z",
+      "last_posted_at": "2022-10-17T02:40:21.678Z",
+      "bumped": true,
+      "bumped_at": "2022-10-17T02:40:21.678Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 7,
+          "name": "week-5",
+          "slug": "week-5"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 25,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14687,
+            "username": "AYUSHI_DIXIT",
+            "name": "AYUSHI DIXIT",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ayushi_dixit/{size}/13387_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Practice assignment 5 question number 3,4",
+      "id": 181484,
+      "title": "Practice assignment 5 question number 3,4",
+      "slug": "practice-assignment-5-question-number-3-4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/3/b3498003b5d7e653c9a88630b7c2ae7aca2c6e49_2_771x1024.jpeg",
+      "created_at": "2025-07-08T05:02:10.742Z",
+      "last_posted_at": "2025-07-08T09:26:42.435Z",
+      "bumped": true,
+      "bumped_at": "2025-07-08T09:26:42.435Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        },
+        {
+          "id": 340,
+          "name": "term1-2025",
+          "slug": "term1-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 19,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 48264,
+            "username": "25f2001994",
+            "name": "Kanukuntla Hari Charan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001994/{size}/122176_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 48069,
+            "username": "25f2004017",
+            "name": "Udbhas Sarkar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Aq5.2q4",
+      "id": 55666,
+      "title": "Aq5.2q4",
+      "slug": "aq5-2q4",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/2/82b63876b350be6e9081dd5e89278cc3ed278506_2_1024x768.png",
+      "created_at": "2022-06-29T19:15:18.703Z",
+      "last_posted_at": "2022-06-30T09:14:08.278Z",
+      "bumped": true,
+      "bumped_at": "2022-06-30T09:14:08.278Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11493,
+            "username": "Anubhav5",
+            "name": "Anubhav agarwal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anubhav5/{size}/17389_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 7923,
+            "username": "21f2000497",
+            "name": "Swastik Anand",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/71e660/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 463082,
+      "username": "PiyushW",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+      "created_at": "2024-04-30T13:57:54.311Z",
+      "cooked": "<p>Yes, <strong>Option D is only correct</strong> and will be considered for final evaluation.</p>",
+      "post_number": 12,
+      "topic_id": 127941,
+      "url": "/t/q10-in-end-term-exam/127941/12"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "notifications_reason_id": null,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 20885,
+        "username": "23f2002017",
+        "name": "Ikram Khan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png",
+        "post_count": 8,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 43,
+        "username": "PiyushW",
+        "name": "Piyush Wairale",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "post_count": 4,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 22617,
+        "username": "sonam",
+        "name": "Sonam",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png",
+        "post_count": 2,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      },
+      {
+        "id": 19426,
+        "username": "23f1000917",
+        "name": "Person",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/58956e/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 24403,
+        "username": "23f3000079",
+        "name": "Kiran Tikare",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000079/{size}/95066_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 20885,
+      "username": "23f2002017",
+      "name": "Ikram Khan",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002017/{size}/141932_2.png"
+    },
+    "last_poster": {
+      "id": 43,
+      "username": "PiyushW",
+      "name": "Piyush Wairale",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

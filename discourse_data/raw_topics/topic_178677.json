@@ -1,0 +1,1022 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 637397,
+        "name": "Priyanshu Raj",
+        "username": "anshupriyan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anshupriyan/{size}/133340_2.png",
+        "created_at": "2025-06-10T10:59:52.667Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55.png\" data-download-href=\"/uploads/short-url/7L0l1MTbHBt9kNmAIF150NfiDwV.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55_2_690x399.png\" alt=\"image\" data-base62-sha1=\"7L0l1MTbHBt9kNmAIF150NfiDwV\" width=\"690\" height=\"399\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55_2_690x399.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55_2_1035x598.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55_2_1380x798.png 2x\" data-dominant-color=\"F7F7F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">2154×1248 257 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nHi,<br>\nI’m working on the Graded Assignment and I found an <em>Olympics PNG file</em> in the course folder, but it only contains the first and last entry. The rest of the data seems to be missing, and it doesn’t appear to be in a usable format.</p>\n<p>Could you please clarify where I can find the complete dataset or if there’s an alternate link to it?</p>\n<p>Thanks in advance!</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-06-10T10:59:52.667Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 48,
+        "readers_count": 47,
+        "score": 14.6,
+        "yours": false,
+        "topic_id": 178677,
+        "topic_slug": "unable-to-find-olympics-dataset-for-graded-assignment-question",
+        "display_username": "Priyanshu Raj",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 47230,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/unable-to-find-olympics-dataset-for-graded-assignment-question/178677/1",
+        "can_assign": false,
+        "user_cakedate": "2025-05-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 637406,
+        "name": "Udbhas Sarkar",
+        "username": "25f2004017",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png",
+        "created_at": "2025-06-10T11:15:10.054Z",
+        "cooked": "<p>It is true that it is not there, but I don’t think you need the actual dataset to solve the questions regarding the “Olympics” dataset, assuming both of us are answering the same questions. However, you should wait for any official response.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-06-10T11:15:10.054Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 40,
+        "readers_count": 39,
+        "score": 28.0,
+        "yours": false,
+        "topic_id": 178677,
+        "topic_slug": "unable-to-find-olympics-dataset-for-graded-assignment-question",
+        "display_username": "Udbhas Sarkar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 48069,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/unable-to-find-olympics-dataset-for-graded-assignment-question/178677/2",
+        "can_assign": false,
+        "user_cakedate": "2025-06-02",
+        "user_birthdate": "1904-02-04",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 637480,
+        "name": "Subhradeep Bhowmik",
+        "username": "23f3002696",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002696/{size}/82832_2.png",
+        "created_at": "2025-06-10T13:47:10.369Z",
+        "cooked": "<p>From those two samples (SeqNo 0 and 49) in the “olympic.png”, you’ll get an idea about the attributes/fields present in the dataset and the possible datatypes of those attributes. To solve questions where you’d be needing Olympics dataset, I think  those two rows are enough.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-06-10T13:47:10.369Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 35,
+        "readers_count": 34,
+        "score": 22.0,
+        "yours": false,
+        "topic_id": 178677,
+        "topic_slug": "unable-to-find-olympics-dataset-for-graded-assignment-question",
+        "display_username": "Subhradeep Bhowmik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 48069,
+          "username": "25f2004017",
+          "name": "Udbhas Sarkar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 23320,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/unable-to-find-olympics-dataset-for-graded-assignment-question/178677/3",
+        "can_assign": false,
+        "user_cakedate": "2023-10-04",
+        "user_birthdate": "1904-10-30",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      637397,
+      637406,
+      637480
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      547
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 340,
+      "name": "term1-2025",
+      "slug": "term1-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Unable to Find Olympics Dataset for Graded Assignment Question",
+  "id": 178677,
+  "title": "Unable to Find Olympics Dataset for Graded Assignment Question",
+  "posts_count": 3,
+  "created_at": "2025-06-10T10:59:52.451Z",
+  "views": 56,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2025-06-10T13:47:10.369Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "unable-to-find-olympics-dataset-for-graded-assignment-question",
+  "category_id": 20,
+  "word_count": 168,
+  "deleted_at": null,
+  "user_id": 47230,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55_2_1024x593.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_178677",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 2154,
+      "height": 1248,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 593,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/6/365f79c84c027483002aa6d7d3a75c70a3da0a55_2_1024x593.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Olympic dataset",
+      "id": 17281,
+      "title": "Olympic dataset",
+      "slug": "olympic-dataset",
+      "posts_count": 2,
+      "reply_count": 1,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2021-10-01T15:19:04.475Z",
+      "last_posted_at": "2021-10-02T01:18:28.645Z",
+      "bumped": true,
+      "bumped_at": "2022-03-23T15:13:40.257Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 46,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7620,
+            "username": "21f2001379",
+            "name": "soumya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001379/{size}/12589_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6161,
+            "username": "21f3000274",
+            "name": "Aditya Ambati",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000274/{size}/7172_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week-1 Graded assignment",
+      "id": 88639,
+      "title": "Week-1 Graded assignment",
+      "slug": "week-1-graded-assignment",
+      "posts_count": 10,
+      "reply_count": 4,
+      "highest_post_number": 10,
+      "image_url": null,
+      "created_at": "2023-06-06T13:21:35.385Z",
+      "last_posted_at": "2023-06-08T05:53:18.631Z",
+      "bumped": true,
+      "bumped_at": "2023-06-08T05:53:18.631Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 12,
+      "views": 207,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 17979,
+            "username": "VMH",
+            "name": "V Joshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vmh/{size}/67267_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 11428,
+            "username": "22f1000218",
+            "name": "Rishita Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1000218/{size}/13796_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 15475,
+            "username": "22f3002293",
+            "name": "Rajat Goel",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 18805,
+            "username": "Azeem",
+            "name": "Abdul Azeem Ansari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/azeem/{size}/67265_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 18200,
+            "username": "PujithramV",
+            "name": "VEMANA VENKATA PUJITHRAM",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pujithramv/{size}/67005_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Where is olympics data set for download?",
+      "id": 94903,
+      "title": "Where is olympics data set for download?",
+      "slug": "where-is-olympics-data-set-for-download",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2023-07-12T07:33:17.128Z",
+      "last_posted_at": "2023-07-17T07:01:35.825Z",
+      "bumped": true,
+      "bumped_at": "2023-07-17T07:01:35.825Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 31,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 20479,
+            "username": "23f2002179",
+            "name": "P.V.S Niteesha Yadav",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002179/{size}/67542_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 11428,
+            "username": "22f1000218",
+            "name": "Rishita Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1000218/{size}/13796_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 17532,
+            "username": "23f2000493",
+            "name": "Rohith R",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000493/{size}/68127_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 15475,
+            "username": "22f3002293",
+            "name": "Rajat Goel",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": -1,
+            "username": "system",
+            "name": "system",
+            "avatar_template": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/1X/d0988fb0a41c4d4a461fb3b436a91070f23e866e.jpeg",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Cannot find the olympic data",
+      "id": 218810,
+      "title": "Cannot find the olympic data",
+      "slug": "cannot-find-the-olympic-data",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-10-31T16:17:19.132Z",
+      "last_posted_at": "2026-11-02T15:34:13.458Z",
+      "bumped": true,
+      "bumped_at": "2026-11-02T15:34:13.458Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 365,
+          "name": "term1-2026",
+          "slug": "term1-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 29,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 65522,
+            "username": "suryanshchauhan",
+            "name": "Suryansh Chauhan",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/9dc877/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 52790,
+            "username": "25f2007684",
+            "name": "Navya R",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007684/{size}/121920_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Library and olympic datasets",
+      "id": 135820,
+      "title": "Library and olympic datasets",
+      "slug": "library-and-olympic-datasets",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-06-23T00:11:14.947Z",
+      "last_posted_at": "2024-06-23T06:00:42.945Z",
+      "bumped": true,
+      "bumped_at": "2024-06-23T06:00:42.945Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 27,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 24943,
+            "username": "23f3004195",
+            "name": "V V V Narasimham ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004195/{size}/68111_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 26202,
+            "username": "24dp1000006",
+            "name": "Chelluri Bharathi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24dp1000006/{size}/79922_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 637480,
+      "username": "23f3002696",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002696/{size}/82832_2.png",
+      "created_at": "2025-06-10T13:47:10.369Z",
+      "cooked": "<p>From those two samples (SeqNo 0 and 49) in the “olympic.png”, you’ll get an idea about the attributes/fields present in the dataset and the possible datatypes of those attributes. To solve questions where you’d be needing Olympics dataset, I think  those two rows are enough.</p>",
+      "post_number": 3,
+      "topic_id": 178677,
+      "url": "/t/unable-to-find-olympics-dataset-for-graded-assignment-question/178677/3"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 47230,
+        "username": "anshupriyan",
+        "name": "Priyanshu Raj",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anshupriyan/{size}/133340_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 23320,
+        "username": "23f3002696",
+        "name": "Subhradeep Bhowmik",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002696/{size}/82832_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 48069,
+        "username": "25f2004017",
+        "name": "Udbhas Sarkar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 47230,
+      "username": "anshupriyan",
+      "name": "Priyanshu Raj",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anshupriyan/{size}/133340_2.png"
+    },
+    "last_poster": {
+      "id": 23320,
+      "username": "23f3002696",
+      "name": "Subhradeep Bhowmik",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002696/{size}/82832_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

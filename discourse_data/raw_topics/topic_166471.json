@@ -1,0 +1,1338 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 591512,
+        "name": "Akshita",
+        "username": "25f1000873",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/{size}/123017_2.png",
+        "created_at": "2025-02-07T07:14:06.120Z",
+        "cooked": "<p>From the attached picture, it says option 3 and 4 are correct. No issues with 3. But with fourth one, the if condition is completely opposite of what asked in the question. (i.e. In question, marks greater than 75. But, in option it says less than 75 And the value is intialised 0 , but there is not any code for maximum marks).</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc.jpeg\" data-download-href=\"/uploads/short-url/eYnWn8CN3hDwUOyeAXBh56Z5vbK.jpeg?dl=1\" title=\"Screenshot_2025-02-07-12-22-04-500\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc_2_312x500.jpeg\" alt=\"Screenshot_2025-02-07-12-22-04-500\" data-base62-sha1=\"eYnWn8CN3hDwUOyeAXBh56Z5vbK\" width=\"312\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc_2_312x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc_2_468x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc_2_624x1000.jpeg 2x\" data-dominant-color=\"F9F8F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot_2025-02-07-12-22-04-500</span><span class=\"informations\">800×1280 90 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-02-07T07:16:25.973Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 2.6,
+        "yours": false,
+        "topic_id": 166471,
+        "topic_slug": "query-in-pyq",
+        "display_username": "Akshita",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42624,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/query-in-pyq/166471/1",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 591513,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-02-07T07:22:34.352Z",
+        "cooked": "<p>Consider these two cards A and B<br>\nA is male and 78 marks in chem. B is also male and 85 marks in chem. So we know that we should count both of these.<br>\nSO you are clear about option C.<br>\nIn option D B is 1. SO if you come across any male whose score is less than 75 it will simply make B as 0. But if card’s marks is more than 75 then if condition of line 5 will be false so B will be 1 in that case. SO it is working.<br>\nIt would be better to take examples while solving multi-correct ques. Sometimes it might look wrong while directly looking at the code, but actually it may work if you try using some examples.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-02-07T07:27:25.962Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 12.0,
+        "yours": false,
+        "topic_id": 166471,
+        "topic_slug": "query-in-pyq",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/query-in-pyq/166471/2",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 591515,
+        "name": "Akshita",
+        "username": "25f1000873",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/{size}/123017_2.png",
+        "created_at": "2025-02-07T07:30:24.695Z",
+        "cooked": "<p>For the option D,<br>\nBut there is not any kind of code which says greater than 75 count increment.<br>\nSo, Isn’t incomplete ?</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-02-07T07:30:24.695Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 7,
+        "readers_count": 6,
+        "score": 6.4,
+        "yours": false,
+        "topic_id": 166471,
+        "topic_slug": "query-in-pyq",
+        "display_username": "Akshita",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39529,
+          "username": "Gurkirat",
+          "name": "Gurkirat Singh",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42624,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/query-in-pyq/166471/3",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 591518,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-02-07T07:35:11.743Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"25f1000873\" data-post=\"3\" data-topic=\"166471\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/48/123017_2.png\" class=\"avatar\"> 25f1000873:</div>\n<blockquote>\n<p>But there is not any kind of code which says greater than 75 count increment.</p>\n</blockquote>\n</aside>\n<p>Lets say we have to separate boys and girls in a class.<br>\nNow tell me if i say all boys move outside the class. Now boys and girls are separated.<br>\nBut what if i say all girls move outside the class. In this way also i can separate both right?<br>\nPoint is , we can get required output by different ways. Thats why it is multi-correct question. It is showing different approaches for the same output.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-02-07T07:35:11.743Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 5,
+        "readers_count": 4,
+        "score": 6.0,
+        "yours": false,
+        "topic_id": 166471,
+        "topic_slug": "query-in-pyq",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/query-in-pyq/166471/4",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 591529,
+        "name": "Akshita",
+        "username": "25f1000873",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/{size}/123017_2.png",
+        "created_at": "2025-02-07T07:54:52.907Z",
+        "cooked": "<p>You are correct.<br>\nBut, to get the value asked in question we can’t subtract like total - lesser value. That’s not appropriate method to get this…</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-02-07T07:54:52.907Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 4,
+        "readers_count": 3,
+        "score": 5.8,
+        "yours": false,
+        "topic_id": 166471,
+        "topic_slug": "query-in-pyq",
+        "display_username": "Akshita",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39529,
+          "username": "Gurkirat",
+          "name": "Gurkirat Singh",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42624,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/query-in-pyq/166471/5",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 591532,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-02-07T07:59:57.163Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"25f1000873\" data-post=\"5\" data-topic=\"166471\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/48/123017_2.png\" class=\"avatar\"> 25f1000873:</div>\n<blockquote>\n<p>But, to get the value asked in question we can’t subtract like total - lesser value</p>\n</blockquote>\n</aside>\n<p>Ques is asking for code. Ques is saying which code is counting male stud whose marks are &gt;=75. Ques is not asking what is the value of count.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-02-07T07:59:57.163Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 4,
+        "readers_count": 3,
+        "score": 0.8,
+        "yours": false,
+        "topic_id": 166471,
+        "topic_slug": "query-in-pyq",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/query-in-pyq/166471/6",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      591512,
+      591513,
+      591515,
+      591518,
+      591529,
+      591532
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      670
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Query in PYQ",
+  "id": 166471,
+  "title": "Query in PYQ",
+  "posts_count": 6,
+  "created_at": "2025-02-07T07:14:05.915Z",
+  "views": 17,
+  "reply_count": 4,
+  "like_count": 0,
+  "last_posted_at": "2025-02-07T07:59:57.163Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "query-in-pyq",
+  "category_id": 20,
+  "word_count": 405,
+  "deleted_at": null,
+  "user_id": 42624,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc_2_640x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_166471",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 800,
+      "height": 1280,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 640,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68f1e85674899e00d75277e0a0fc4b76aba7fdfc_2_640x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Answer for the CT GA 8",
+      "id": 65352,
+      "title": "Answer for the CT GA 8",
+      "slug": "answer-for-the-ct-ga-8",
+      "posts_count": 7,
+      "reply_count": 4,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/9/99ae9eaef8551559bdc724653b445c61cc732440.jpeg",
+      "created_at": "2022-09-22T03:50:15.573Z",
+      "last_posted_at": "2022-09-23T04:30:49.952Z",
+      "bumped": true,
+      "bumped_at": "2022-09-23T04:30:49.952Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        },
+        {
+          "id": 28,
+          "name": "graded-question",
+          "slug": "graded-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 45,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14769,
+            "username": "Selvakarthikeyan",
+            "name": "Selvakarthikeyan",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/5f9b8f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 45,
+            "username": "rahul_gupta",
+            "name": "RAHUL GUPTA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rahul_gupta/{size}/18087_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Error in GA-2 Question 7?",
+      "id": 28043,
+      "title": "Error in GA-2 Question 7?",
+      "slug": "error-in-ga-2-question-7",
+      "posts_count": 6,
+      "reply_count": 0,
+      "highest_post_number": 6,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/6/e63b1cf03bab479b047cdd98353a2da6d848d401_2_985x1024.jpeg",
+      "created_at": "2022-01-13T12:39:42.852Z",
+      "last_posted_at": "2022-03-23T15:00:44.551Z",
+      "bumped": true,
+      "bumped_at": "2022-03-23T15:00:44.551Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 38,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8604,
+            "username": "Nikhil11",
+            "name": "NIKHIL SHAMRA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikhil11/{size}/14068_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7782,
+            "username": "21f3000430",
+            "name": "BALIRAM R BAWANKULE",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000430/{size}/67200_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7943,
+            "username": "UtkarshJM",
+            "name": "Utkarsh  Mishra",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/u/6de8d8/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2247,
+            "username": "bigb",
+            "name": "NAMAN MISHRA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bigb/{size}/406_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 483,
+            "username": "Mehak",
+            "name": "Mehak",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mehak/{size}/634_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Activity question 3.2 week 3",
+      "id": 118770,
+      "title": "Activity question 3.2 week 3",
+      "slug": "activity-question-3-2-week-3",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/b/6be4fe1b2c010f343a7b263ddb04444991b2ff79_2_1024x547.png",
+      "created_at": "2024-02-09T16:49:57.475Z",
+      "last_posted_at": "2024-02-10T02:16:24.720Z",
+      "bumped": true,
+      "bumped_at": "2024-02-10T02:16:24.720Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 23,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 13347,
+            "username": "Sonugond",
+            "name": "Sonu Gond",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonugond/{size}/13822_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23715,
+            "username": "23f3001021",
+            "name": "disharani",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3001021/{size}/68126_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 26101,
+            "username": "Rudra7",
+            "name": "Rudra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rudra7/{size}/113091_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Ambiguity in Graded Assignment week 1, question 1",
+      "id": 132867,
+      "title": "Ambiguity in Graded Assignment week 1, question 1",
+      "slug": "ambiguity-in-graded-assignment-week-1-question-1",
+      "posts_count": 9,
+      "reply_count": 5,
+      "highest_post_number": 9,
+      "image_url": null,
+      "created_at": "2024-06-07T15:50:03.423Z",
+      "last_posted_at": "2024-06-12T12:26:57.945Z",
+      "bumped": true,
+      "bumped_at": "2024-06-12T12:26:57.945Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 164,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25917,
+            "username": "24f1000832",
+            "name": "Bhavani Oruganti",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1000832/{size}/68850_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 32993,
+            "username": "24F2000013_MANTHA_VE",
+            "name": "24F2000013 MANTHA VEDA SURYA GAYATHRI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000013_mantha_ve/{size}/67626_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 43,
+            "username": "PiyushW",
+            "name": "Piyush Wairale",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 30546,
+            "username": "theKaushaki",
+            "name": "Aditya Hrudaya Sahoo",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/thekaushaki/{size}/133336_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 31552,
+            "username": "24f2002718",
+            "name": "Aditya Kumar jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002718/{size}/167576_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Graded Assignment Week 2 Doubt (Maybe error)",
+      "id": 92676,
+      "title": "Graded Assignment Week 2 Doubt (Maybe error)",
+      "slug": "graded-assignment-week-2-doubt-maybe-error",
+      "posts_count": 11,
+      "reply_count": 4,
+      "highest_post_number": 11,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/2/6/26ddacf6af266aced9d4d8c5760e08dd88995d8a_2_923x1024.jpeg",
+      "created_at": "2023-06-22T02:32:07.051Z",
+      "last_posted_at": "2023-06-22T12:11:18.084Z",
+      "bumped": true,
+      "bumped_at": "2023-06-22T12:11:18.084Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        },
+        {
+          "id": 233,
+          "name": "term1-2023",
+          "slug": "term1-2023"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 71,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 18736,
+            "username": "23f2002818",
+            "name": "Soumyadip Das",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002818/{size}/66764_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster, Accepted Answer",
+          "user": {
+            "id": 18699,
+            "username": "23f2001614",
+            "name": "Harsh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001614/{size}/69494_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 19149,
+            "username": "Vedanshi",
+            "name": "Vedanshi Vaghela",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vedanshi/{size}/73787_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": -1,
+            "username": "system",
+            "name": "system",
+            "avatar_template": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/1X/d0988fb0a41c4d4a461fb3b436a91070f23e866e.jpeg",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 17532,
+            "username": "23f2000493",
+            "name": "Rohith R",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000493/{size}/68127_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 591518,
+      "username": "Gurkirat",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+      "created_at": "2025-02-07T07:35:11.743Z",
+      "cooked": "<aside class=\"quote group-ds-students\" data-username=\"25f1000873\" data-post=\"3\" data-topic=\"166471\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/48/123017_2.png\" class=\"avatar\"> 25f1000873:</div>\n<blockquote>\n<p>But there is not any kind of code which says greater than 75 count increment.</p>\n</blockquote>\n</aside>\n<p>Lets say we have to separate boys and girls in a class.<br>\nNow tell me if i say all boys move outside the class. Now boys and girls are separated.<br>\nBut what if i say all girls move outside the class. In this way also i can separate both right?<br>\nPoint is , we can get required output by different ways. Thats why it is multi-correct question. It is showing different approaches for the same output.</p>",
+      "post_number": 4,
+      "topic_id": 166471,
+      "url": "/t/query-in-pyq/166471/4"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 42624,
+        "username": "25f1000873",
+        "name": "Akshita",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/{size}/123017_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 39529,
+        "username": "Gurkirat",
+        "name": "Gurkirat Singh",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 42624,
+      "username": "25f1000873",
+      "name": "Akshita",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000873/{size}/123017_2.png"
+    },
+    "last_poster": {
+      "id": 39529,
+      "username": "Gurkirat",
+      "name": "Gurkirat Singh",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

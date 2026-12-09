@@ -1,0 +1,927 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 500162,
+        "name": "Bireswar Sett",
+        "username": "Bireswar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bireswar/{size}/185358_2.png",
+        "created_at": "2024-07-12T10:59:37.416Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2.jpeg\" data-download-href=\"/uploads/short-url/y7nb39vh3cZcasLHq76zJfc9a8O.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2_2_611x500.jpeg\" alt=\"image\" data-base62-sha1=\"y7nb39vh3cZcasLHq76zJfc9a8O\" width=\"611\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2_2_611x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2.jpeg 2x\" data-dominant-color=\"F1F1F1\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">889×727 97.8 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/1/810465d51a6f66ed2ef15d3863f1c7f12958d8cf.png\" data-download-href=\"/uploads/short-url/ipl0Z65z1HO3VGiKbo0UuIKTeXB.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/1/810465d51a6f66ed2ef15d3863f1c7f12958d8cf_2_690x125.png\" alt=\"image\" data-base62-sha1=\"ipl0Z65z1HO3VGiKbo0UuIKTeXB\" width=\"690\" height=\"125\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/1/810465d51a6f66ed2ef15d3863f1c7f12958d8cf_2_690x125.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/1/810465d51a6f66ed2ef15d3863f1c7f12958d8cf_2_1035x187.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/1/810465d51a6f66ed2ef15d3863f1c7f12958d8cf.png 2x\" data-dominant-color=\"F7F6F6\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1141×208 58.8 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Why is this answer marked incorrect? It is literally the same line as mentioned in the question, how can this option be wrong?<br>\nCan someone please explain it to me why is this option wrong.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-07-12T10:59:37.416Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 30,
+        "readers_count": 29,
+        "score": 6.0,
+        "yours": false,
+        "topic_id": 139500,
+        "topic_slug": "doubt-in-quiz-1-question",
+        "display_username": "Bireswar Sett",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31353,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-quiz-1-question/139500/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "user_birthdate": "1904-11-13",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 500163,
+        "name": "Devam Shah",
+        "username": "devam_07",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+        "created_at": "2024-07-12T11:04:50.149Z",
+        "cooked": "<p>Everyone was given marks for this, in actual none of the options is correct.</p>\n<p>It is discussed here, read the whole thread:</p><aside class=\"quote quote-modified\" data-post=\"18\" data-topic=\"139071\">\n  <div class=\"title\">\n    <div class=\"quote-controls\"></div>\n    <img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/48/7225_2.png\" class=\"avatar\">\n    <a href=\"https://discourse.onlinedegree.iitm.ac.in/t/all-options-seem-incorrect/139071/18\">All options seem incorrect</a> <a class=\"badge-category__wrapper \" href=\"/c/courses/ct-kb/20\"><span data-category-id=\"20\" style=\"--category-badge-color: #0088CC; --category-badge-text-color: #FFFFFF; --parent-category-badge-color: #3AB54A;\" data-parent-category-id=\"9\" data-drop-close=\"true\" class=\"badge-category --has-parent\" title=\"This category is created to address subject-specific queries related to Computational Thinking for Data Science\"><span class=\"badge-category__name\">Computational Thinking</span></span></a>\n  </div>\n  <blockquote>\n    In the case of \n\nthis will not give correct and, but for other cases it will work. \nSo, we have decided to give marks to this question\n  </blockquote>\n</aside>\n\n<p>Hope it helps,<br>\nThank you.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-07-12T11:04:50.149Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 9.4,
+        "yours": false,
+        "topic_id": 139500,
+        "topic_slug": "doubt-in-quiz-1-question",
+        "display_username": "Devam Shah",
+        "primary_group_name": "ds-students",
+        "flair_name": "moderator_CourseTA",
+        "flair_url": "handshake-angle",
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 232,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/all-options-seem-incorrect/139071/18",
+            "internal": true,
+            "reflection": false,
+            "title": "All options seem incorrect",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31280,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-quiz-1-question/139500/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "user_birthdate": "1904-02-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 500165,
+        "name": "Bireswar Sett",
+        "username": "Bireswar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bireswar/{size}/185358_2.png",
+        "created_at": "2024-07-12T11:10:44.544Z",
+        "cooked": "<p>My bad, I over looked “But not both”, yeah so all of them are incorrect technically. Thanks <img src=\"https://emoji.discourse-cdn.com/google/slight_smile.png?v=12\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-07-12T11:10:44.544Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 19.0,
+        "yours": false,
+        "topic_id": 139500,
+        "topic_slug": "doubt-in-quiz-1-question",
+        "display_username": "Bireswar Sett",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31280,
+          "username": "devam_07",
+          "name": "Devam Shah",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31353,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-quiz-1-question/139500/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "user_birthdate": "1904-11-13",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      500162,
+      500163,
+      500165
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      880
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in Quiz 1 question",
+  "id": 139500,
+  "title": "Doubt in Quiz 1 question",
+  "posts_count": 3,
+  "created_at": "2024-07-12T10:59:37.263Z",
+  "views": 30,
+  "reply_count": 1,
+  "like_count": 1,
+  "last_posted_at": "2024-07-12T11:10:44.544Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-quiz-1-question",
+  "category_id": 20,
+  "word_count": 102,
+  "deleted_at": null,
+  "user_id": 31353,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_139500",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 889,
+      "height": 727,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/f/ef1f4d24555a18928ef6f241c5dde45f9971afa2.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt regarding CT Quiz 1 question",
+      "id": 139297,
+      "title": "Doubt regarding CT Quiz 1 question",
+      "slug": "doubt-regarding-ct-quiz-1-question",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e16bb65a2bdf7972254f35600760183681d66b6c_2_1024x858.jpeg",
+      "created_at": "2024-07-10T17:53:10.389Z",
+      "last_posted_at": "2024-07-11T05:26:02.656Z",
+      "bumped": true,
+      "bumped_at": "2024-07-11T05:26:02.656Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 54,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 31371,
+            "username": "azmi_nabeel",
+            "name": "Azmi Nabeel",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/azmi_nabeel/{size}/66858_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 43,
+            "username": "PiyushW",
+            "name": "Piyush Wairale",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Computational thinking GA",
+      "id": 41782,
+      "title": "Computational thinking GA",
+      "slug": "computational-thinking-ga",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/6/86efea1e954c025334997be6c22af4686e5883b0_2_460x1024.jpeg",
+      "created_at": "2022-03-25T02:06:30.826Z",
+      "last_posted_at": "2022-03-25T05:34:25.348Z",
+      "bumped": true,
+      "bumped_at": "2022-03-25T05:34:25.348Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 20,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8127,
+            "username": "21f3003030",
+            "name": "Arun",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3003030/{size}/14038_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 45,
+            "username": "rahul_gupta",
+            "name": "RAHUL GUPTA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rahul_gupta/{size}/18087_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in Comp Thinking Quiz2, Ques 12",
+      "id": 98575,
+      "title": "Doubt in Comp Thinking Quiz2, Ques 12",
+      "slug": "doubt-in-comp-thinking-quiz2-ques-12",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/d/9df13370268ff6fb9b77b27b340e52220e3a3c63_2_1024x738.jpeg",
+      "created_at": "2023-08-10T16:22:58.067Z",
+      "last_posted_at": "2023-08-10T16:36:37.592Z",
+      "bumped": true,
+      "bumped_at": "2023-08-10T16:36:37.592Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 34,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 19086,
+            "username": "ekanika",
+            "name": "Ekanika",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ekanika/{size}/72890_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18578,
+            "username": "Manaswi",
+            "name": "Siripurapu Manaswi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manaswi/{size}/66738_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Error in quiz 2",
+      "id": 98250,
+      "title": "Error in quiz 2",
+      "slug": "error-in-quiz-2",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/e/8e7663f65e7a344e00b3d3ea1a164a62509f6c19.jpeg",
+      "created_at": "2023-08-07T08:46:19.869Z",
+      "last_posted_at": "2023-08-07T08:46:20.028Z",
+      "bumped": true,
+      "bumped_at": "2023-08-07T08:46:20.028Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        },
+        {
+          "id": 103,
+          "name": "quiz-2",
+          "slug": "quiz-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 59,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 21048,
+            "username": "23f2001584",
+            "name": "Guhan Kannan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001584/{size}/67652_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Issue in quiz -2 , set (QPB1) question no -220",
+      "id": 41183,
+      "title": "Issue in quiz -2 , set (QPB1) question no -220",
+      "slug": "issue-in-quiz-2-set-qpb1-question-no-220",
+      "posts_count": 7,
+      "reply_count": 3,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/d/ddb04b2529a5df53d16fae12854f342d422c47ed_2_1024x768.jpeg",
+      "created_at": "2022-03-22T18:10:50.819Z",
+      "last_posted_at": "2022-03-23T15:26:43.345Z",
+      "bumped": true,
+      "bumped_at": "2022-03-23T15:26:43.345Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 41,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8880,
+            "username": "22dp1000047",
+            "name": "Pragya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22dp1000047/{size}/14247_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 30,
+            "username": "Omkar_Joshi",
+            "name": "Omkar Joshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/omkar_joshi/{size}/1245_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8127,
+            "username": "21f3003030",
+            "name": "Arun",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3003030/{size}/14038_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 483,
+            "username": "Mehak",
+            "name": "Mehak",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mehak/{size}/634_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 500163,
+      "username": "devam_07",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+      "created_at": "2024-07-12T11:04:50.149Z",
+      "cooked": "<p>Everyone was given marks for this, in actual none of the options is correct.</p>\n<p>It is discussed here, read the whole thread:</p><aside class=\"quote quote-modified\" data-post=\"18\" data-topic=\"139071\">\n  <div class=\"title\">\n    <div class=\"quote-controls\"></div>\n    <img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/48/7225_2.png\" class=\"avatar\">\n    <a href=\"https://discourse.onlinedegree.iitm.ac.in/t/all-options-seem-incorrect/139071/18\">All options seem incorrect</a> <a class=\"badge-category__wrapper \" href=\"/c/courses/ct-kb/20\"><span data-category-id=\"20\" style=\"--category-badge-color: #0088CC; --category-badge-text-color: #FFFFFF; --parent-category-badge-color: #3AB54A;\" data-parent-category-id=\"9\" data-drop-close=\"true\" class=\"badge-category --has-parent\" title=\"This category is created to address subject-specific queries related to Computational Thinking for Data Science\"><span class=\"badge-category__name\">Computational Thinking</span></span></a>\n  </div>\n  <blockquote>\n    In the case of \n\nthis will not give correct and, but for other cases it will work. \nSo, we have decided to give marks to this question\n  </blockquote>\n</aside>\n\n<p>Hope it helps,<br>\nThank you.</p>",
+      "post_number": 2,
+      "topic_id": 139500,
+      "url": "/t/doubt-in-quiz-1-question/139500/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 31353,
+        "username": "Bireswar",
+        "name": "Bireswar Sett",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bireswar/{size}/185358_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 31280,
+        "username": "devam_07",
+        "name": "Devam Shah",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "moderator_CourseTA",
+        "flair_url": "handshake-angle",
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 232,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 31353,
+      "username": "Bireswar",
+      "name": "Bireswar Sett",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bireswar/{size}/185358_2.png"
+    },
+    "last_poster": {
+      "id": 31353,
+      "username": "Bireswar",
+      "name": "Bireswar Sett",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bireswar/{size}/185358_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

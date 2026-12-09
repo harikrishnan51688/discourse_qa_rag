@@ -1,0 +1,976 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 455551,
+        "name": "Gaurav Jha ",
+        "username": "gaurav.iitm",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/gaurav.iitm/{size}/173155_2.png",
+        "created_at": "2024-04-05T16:21:00.778Z",
+        "cooked": "<p>My specific doubt is on the topic: </p>\n<p>My doubt is: &lt;If I have 100 marks in all the 5 extra activities then is it necessary to do extar activity 6 for full bonus marks or i can skip that ???&gt;</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt: </p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-04-05T16:21:00.778Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 43,
+        "readers_count": 42,
+        "score": 8.6,
+        "yours": false,
+        "topic_id": 126070,
+        "topic_slug": "extra-activity-6-bonus-marks",
+        "display_username": "Gaurav Jha ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 19419,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-6-bonus-marks/126070/1",
+        "can_assign": false,
+        "user_cakedate": "2023-06-09",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 456219,
+        "name": "SARATH",
+        "username": "23f3002277",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002277/{size}/135653_2.png",
+        "created_at": "2024-04-07T12:38:00.465Z",
+        "cooked": "<p>Greetings Student !!<br>\nSo, If you skip the extra activity 6, then according to the student handbook,<br>\nyou will be rewarded with a percentage of (5/6)*100 == 83.33% i.e, 84% from E.A’s</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-04-07T12:38:08.874Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 29.4,
+        "yours": false,
+        "topic_id": 126070,
+        "topic_slug": "extra-activity-6-bonus-marks",
+        "display_username": "SARATH",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 23274,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/extra-activity-6-bonus-marks/126070/2",
+        "can_assign": false,
+        "user_cakedate": "2023-10-04",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      455551,
+      456219
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      889
+    ],
+    [
+      2,
+      887
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Extra activity 6 bonus marks",
+  "id": 126070,
+  "title": "Extra activity 6 bonus marks",
+  "posts_count": 2,
+  "created_at": "2024-04-05T16:21:00.617Z",
+  "views": 53,
+  "reply_count": 0,
+  "like_count": 1,
+  "last_posted_at": "2024-04-07T12:38:00.465Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "extra-activity-6-bonus-marks",
+  "category_id": 24,
+  "word_count": 97,
+  "deleted_at": null,
+  "user_id": 19419,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_126070",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Bonus marks for extra activity",
+      "id": 39502,
+      "title": "Bonus marks for extra activity",
+      "slug": "bonus-marks-for-extra-activity",
+      "posts_count": 15,
+      "reply_count": 9,
+      "highest_post_number": 15,
+      "image_url": null,
+      "created_at": "2022-03-15T13:43:53.915Z",
+      "last_posted_at": "2022-03-21T14:15:41.929Z",
+      "bumped": true,
+      "bumped_at": "2022-03-21T14:15:41.929Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 130,
+          "name": "extra_activity",
+          "slug": "extra-activity"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 183,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7413,
+            "username": "21f2000800",
+            "name": "Kirti Jadhav",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000800/{size}/695_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6398,
+            "username": "21f2001270",
+            "name": "N. Tamil Selvan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001270/{size}/55696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8776,
+            "username": "Indraneel",
+            "name": "Indraneel Dey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/indraneel/{size}/30803_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8988,
+            "username": "akanshaa",
+            "name": "Akansha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/akanshaa/{size}/14204_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 2228,
+            "username": "MusicViking",
+            "name": "🎶",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/m/aeb1de/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra activity help",
+      "id": 124005,
+      "title": "Extra activity help",
+      "slug": "extra-activity-help",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 8,
+      "image_url": null,
+      "created_at": "2024-03-15T05:19:33.983Z",
+      "last_posted_at": "2024-03-16T03:36:03.287Z",
+      "bumped": true,
+      "bumped_at": "2024-03-16T03:36:03.287Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 52,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 19201,
+            "username": "23f1001297",
+            "name": "Radha N",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001297/{size}/67202_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 17066,
+            "username": "23f1000966",
+            "name": "Aryan Thakur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000966/{size}/67154_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra activity marks calculation",
+      "id": 84730,
+      "title": "Extra activity marks calculation",
+      "slug": "extra-activity-marks-calculation",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2023-04-23T10:21:48.468Z",
+      "last_posted_at": "2023-04-23T10:21:48.684Z",
+      "bumped": true,
+      "bumped_at": "2023-04-23T10:21:48.684Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 179,
+          "name": "bonus-marks",
+          "slug": "bonus-marks"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 51,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 15742,
+            "username": "mediitm",
+            "name": "Medhavi Tripathi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mediitm/{size}/66871_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra activity final mark clarification",
+      "id": 35716,
+      "title": "Extra activity final mark clarification",
+      "slug": "extra-activity-final-mark-clarification",
+      "posts_count": 9,
+      "reply_count": 7,
+      "highest_post_number": 9,
+      "image_url": null,
+      "created_at": "2022-02-22T15:42:49.427Z",
+      "last_posted_at": "2022-02-24T03:38:40.183Z",
+      "bumped": true,
+      "bumped_at": "2022-02-24T03:38:40.183Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 78,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6398,
+            "username": "21f2001270",
+            "name": "N. Tamil Selvan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001270/{size}/55696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 976,
+            "username": "nikunj_rabadiya",
+            "name": "Rabadiya Nikunj Vinodbhai",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikunj_rabadiya/{size}/23292_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 1308,
+            "username": "anuragsingh",
+            "name": "Anurag singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anuragsingh/{size}/295_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 807,
+            "username": "Souhardya",
+            "name": "Souhardya Ranjan Swain",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/souhardya/{size}/78533_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Bonus marks from extra activity",
+      "id": 142169,
+      "title": "Bonus marks from extra activity",
+      "slug": "bonus-marks-from-extra-activity",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2024-08-04T14:42:46.016Z",
+      "last_posted_at": "2024-08-05T10:32:04.493Z",
+      "bumped": true,
+      "bumped_at": "2024-08-05T10:32:04.493Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 79,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 24810,
+            "username": "Siddhant_G",
+            "name": "Siddhant Gupta",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/ed655f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 34417,
+            "username": "24F1002229",
+            "name": "Palak Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 22136,
+            "username": "23f2003848",
+            "name": "Sandeep Ekka",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003848/{size}/78010_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 20825,
+            "username": "23f2001849",
+            "name": "Krishna J ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/59ef9b/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 456219,
+      "username": "23f3002277",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002277/{size}/135653_2.png",
+      "created_at": "2024-04-07T12:38:00.465Z",
+      "cooked": "<p>Greetings Student !!<br>\nSo, If you skip the extra activity 6, then according to the student handbook,<br>\nyou will be rewarded with a percentage of (5/6)*100 == 83.33% i.e, 84% from E.A’s</p>",
+      "post_number": 2,
+      "topic_id": 126070,
+      "url": "/t/extra-activity-6-bonus-marks/126070/2",
+      "accepter_username": "gaurav.iitm"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 23274,
+        "username": "23f3002277",
+        "name": "SARATH",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002277/{size}/135653_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 19419,
+        "username": "gaurav.iitm",
+        "name": "Gaurav Jha ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/gaurav.iitm/{size}/173155_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 19419,
+      "username": "gaurav.iitm",
+      "name": "Gaurav Jha ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/gaurav.iitm/{size}/173155_2.png"
+    },
+    "last_poster": {
+      "id": 23274,
+      "username": "23f3002277",
+      "name": "SARATH",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002277/{size}/135653_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

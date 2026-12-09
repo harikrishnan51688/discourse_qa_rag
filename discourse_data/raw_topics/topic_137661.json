@@ -1,0 +1,1184 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 493462,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-07-02T07:55:48.000Z",
+        "cooked": "<p>Hello,<br>\nCan someone please help and explain how to solve this Question of AQ4.7 of CT 1.</p>\n<p>Thank You <img src=\"https://emoji.discourse-cdn.com/google/slight_smile.png?v=12\" title=\":slight_smile:\" class=\"emoji\" alt=\":slight_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/e/6ed93f94718562b5000845eacda182987e428d60.jpeg\" data-download-href=\"/uploads/short-url/fOBYoRSIPujYYEHoJaPy3wyEjyU.jpeg?dl=1\" title=\"D\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/e/6ed93f94718562b5000845eacda182987e428d60_2_690x323.jpeg\" alt=\"D\" data-base62-sha1=\"fOBYoRSIPujYYEHoJaPy3wyEjyU\" width=\"690\" height=\"323\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/e/6ed93f94718562b5000845eacda182987e428d60_2_690x323.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/e/6ed93f94718562b5000845eacda182987e428d60.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/e/6ed93f94718562b5000845eacda182987e428d60.jpeg 2x\" data-dominant-color=\"FAF9FA\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">D</span><span class=\"informations\">1010×474 29.4 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-07-02T07:55:48.000Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 5.4,
+        "yours": false,
+        "topic_id": 137661,
+        "topic_slug": "ct-1-week-4-aq4-7",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/ct-1-week-4-aq4-7/137661/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 496328,
+        "name": "Sagandeep Kaur",
+        "username": "Sagan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+        "created_at": "2024-07-05T06:23:02.199Z",
+        "cooked": "<p>the dataset does not let us know if 'he ’ refers to Swaminathan or his professor or someone else</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-07-05T06:23:02.199Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 38.4,
+        "yours": false,
+        "topic_id": 137661,
+        "topic_slug": "ct-1-week-4-aq4-7",
+        "display_username": "Sagandeep Kaur",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22224,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/ct-1-week-4-aq4-7/137661/2",
+        "can_assign": false,
+        "user_cakedate": "2023-09-19",
+        "user_birthdate": "1904-12-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 496377,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-07-05T07:16:11.322Z",
+        "cooked": "<p>Hello Mam,</p>\n<p>But it fails only in once case provided in the lecture.<br>\nFor rest all cases, it is working<br>\nSo could you please tell why can’t we say it provides information most of the time?</p>\n<p>Also in question it is not asked if it always satisfy as the word \"always \" is not there?</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-07-05T07:16:11.322Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 137661,
+        "topic_slug": "ct-1-week-4-aq4-7",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22224,
+          "username": "Sagan",
+          "name": "Sagandeep Kaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/ct-1-week-4-aq4-7/137661/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 496647,
+        "name": "Harsh Dhiman",
+        "username": "harshdhiman",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/47e85d/{size}.png",
+        "created_at": "2024-07-05T13:34:39.659Z",
+        "cooked": "<p>No, the professors have <strong>guessed</strong> it by using common sense.<br>\nProfessor have guessed that pronoun must be liked with the most recent personal noun before that (which wasn’t working every time as you may have seen in the lecture).</p>\n<p>But the question is asking if the <strong>“DATASET”</strong> is providing you that detail?</p>\n<p>i.e.<br>\nIs the <strong>dataset</strong> is providing you data that which “He” or “She” is liked to which person??<br>\nNo. Right?</p>\n<p>I hope it helped.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-07-05T13:39:59.519Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 23.0,
+        "yours": false,
+        "topic_id": 137661,
+        "topic_slug": "ct-1-week-4-aq4-7",
+        "display_username": "Harsh Dhiman",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 34764,
+          "username": "24f2004399",
+          "name": "Shreeya Tapaswi ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31226,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/ct-1-week-4-aq4-7/137661/4",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "user_birthdate": "1904-10-19",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 496654,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-07-05T13:49:32.386Z",
+        "cooked": "<p>Yes I got it Thank You!</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-07-05T13:49:32.386Z",
+        "reply_count": 0,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 17.4,
+        "yours": false,
+        "topic_id": 137661,
+        "topic_slug": "ct-1-week-4-aq4-7",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 31226,
+          "username": "harshdhiman",
+          "name": "Harsh Dhiman",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/47e85d/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/ct-1-week-4-aq4-7/137661/5",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      493462,
+      496328,
+      496377,
+      496647,
+      496654
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      890
+    ],
+    [
+      2,
+      887
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Ct 1, week 4 : aq4.7",
+  "id": 137661,
+  "title": "Ct 1, week 4 : aq4.7",
+  "posts_count": 5,
+  "created_at": "2024-07-02T07:55:47.845Z",
+  "views": 39,
+  "reply_count": 3,
+  "like_count": 4,
+  "last_posted_at": "2024-07-05T13:49:32.386Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "ct-1-week-4-aq4-7",
+  "category_id": 20,
+  "word_count": 183,
+  "deleted_at": null,
+  "user_id": 34764,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/e/6ed93f94718562b5000845eacda182987e428d60.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_137661",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 5,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1010,
+      "height": 474,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/e/6ed93f94718562b5000845eacda182987e428d60.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in assignment 8.2",
+      "id": 141227,
+      "title": "Doubt in assignment 8.2",
+      "slug": "doubt-in-assignment-8-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/f/4f15c08d3a65740a023572ac1b3dcc6134b67297.png",
+      "created_at": "2024-07-27T16:14:51.002Z",
+      "last_posted_at": "2024-07-27T16:53:15.314Z",
+      "bumped": true,
+      "bumped_at": "2024-07-27T16:53:15.314Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 29,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 32728,
+            "username": "lahar.bsdatasc",
+            "name": "Lahari Basak",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 33679,
+            "username": "palashshimpi",
+            "name": "Palash Tushar Shimpi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/palashshimpi/{size}/104678_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Please solve this",
+      "id": 152925,
+      "title": "Please solve this",
+      "slug": "please-solve-this",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-10-20T16:42:20.874Z",
+      "last_posted_at": "2024-10-21T05:15:25.364Z",
+      "bumped": true,
+      "bumped_at": "2024-10-21T05:15:25.364Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 40457,
+            "username": "24f3002089",
+            "name": "Leela Bhuvana Valli ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3002089/{size}/118151_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 30846,
+            "username": "24f2002843",
+            "name": "Loading... ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47774/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Aq 8.2 q2",
+      "id": 98835,
+      "title": "Aq 8.2 q2",
+      "slug": "aq-8-2-q2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/3/937ea7cf213281874ec693280e3375d1da6f62d8.png",
+      "created_at": "2023-08-13T13:42:12.611Z",
+      "last_posted_at": "2023-08-13T14:46:01.919Z",
+      "bumped": true,
+      "bumped_at": "2023-08-13T14:46:01.919Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 10,
+          "name": "week-8",
+          "slug": "week-8"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 18,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 18597,
+            "username": "23f2001150",
+            "name": "Anwar Hossain ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001150/{size}/66809_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18977,
+            "username": "23f2000206",
+            "name": "Diya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000206/{size}/67290_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week-4 Graded-Question - Answers coded incorrectly",
+      "id": 153513,
+      "title": "Week-4 Graded-Question - Answers coded incorrectly",
+      "slug": "week-4-graded-question-answers-coded-incorrectly",
+      "posts_count": 37,
+      "reply_count": 23,
+      "highest_post_number": 37,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/8/58c11a386f7ba3f783af2bef9ce963421d5f666b.png",
+      "created_at": "2024-10-23T19:23:50.717Z",
+      "last_posted_at": "2024-10-26T13:45:53.838Z",
+      "bumped": true,
+      "bumped_at": "2024-10-26T13:45:53.838Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        },
+        {
+          "id": 28,
+          "name": "graded-question",
+          "slug": "graded-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 14,
+      "views": 134,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 3,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 40873,
+            "username": "Hari2024",
+            "name": "Hari Raghavendar R",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/87869e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 40221,
+            "username": "24f2007059",
+            "name": "Ramesh Swaminathan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2007059/{size}/111045_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 16417,
+            "username": "Archit_Samvart",
+            "name": "Archit Samvart",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/archit_samvart/{size}/66772_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39791,
+            "username": "karthik.b",
+            "name": "Karthik Basu",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/c57346/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 38208,
+            "username": "24f3002449",
+            "name": "Dhriti Jindal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3002449/{size}/111723_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "CT - Graded As. 3, Q7 - doubt in the options",
+      "id": 93348,
+      "title": "CT - Graded As. 3, Q7 - doubt in the options",
+      "slug": "ct-graded-as-3-q7-doubt-in-the-options",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-06-27T16:30:45.346Z",
+      "last_posted_at": "2023-06-27T18:40:51.281Z",
+      "bumped": true,
+      "bumped_at": "2023-06-27T18:40:51.281Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 37,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 13350,
+            "username": "iamsumitd",
+            "name": "Sumit Dubey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iamsumitd/{size}/13454_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18799,
+            "username": "27.manishsm",
+            "name": "MANISH S M",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/27.manishsm/{size}/67775_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": -1,
+            "username": "system",
+            "name": "system",
+            "avatar_template": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/1X/d0988fb0a41c4d4a461fb3b436a91070f23e866e.jpeg",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 496328,
+      "username": "Sagan",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+      "created_at": "2024-07-05T06:23:02.199Z",
+      "cooked": "<p>the dataset does not let us know if 'he ’ refers to Swaminathan or his professor or someone else</p>",
+      "post_number": 2,
+      "topic_id": 137661,
+      "url": "/t/ct-1-week-4-aq4-7/137661/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 34764,
+        "username": "24f2004399",
+        "name": "Shreeya Tapaswi ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22224,
+        "username": "Sagan",
+        "name": "Sagandeep Kaur",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 31226,
+        "username": "harshdhiman",
+        "name": "Harsh Dhiman",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/47e85d/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 34764,
+      "username": "24f2004399",
+      "name": "Shreeya Tapaswi ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+    },
+    "last_poster": {
+      "id": 34764,
+      "username": "24f2004399",
+      "name": "Shreeya Tapaswi ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

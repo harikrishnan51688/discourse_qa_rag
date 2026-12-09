@@ -1,0 +1,1830 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 700128,
+        "name": "Rahul",
+        "username": "rawfiul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "created_at": "2025-11-20T09:02:25.254Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/mursleenk\">@mursleenk</a> <a class=\"mention\" href=\"/u/23f2004661\">@23f2004661</a></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175.jpeg\" data-download-href=\"/uploads/short-url/mien8oJHbxKrfbjoYhMzYHMTjMx.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175_2_404x500.jpeg\" alt=\"image\" data-base62-sha1=\"mien8oJHbxKrfbjoYhMzYHMTjMx\" width=\"404\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175_2_404x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175_2_606x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175_2_808x1000.jpeg 2x\" data-dominant-color=\"C2C3C3\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">982×1215 92.2 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>conceptually the normalization is must, but what are students expected to do for quiz questions ?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T09:02:25.254Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 5.8,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Rahul",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30734,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 700149,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-20T10:00:57.314Z",
+        "cooked": "<p>tagging a related discussion for context: <a href=\"https://discourse.onlinedegree.iitm.ac.in/t/is-normalizing-an-invalid-pdf-a-part-of-this-course-week5-has-a-few-questions-with-invalid-pdfs/191320\" class=\"inline-onebox\">Is normalizing an invalid PDF a part of this course? (Week5 has a few questions with invalid PDFs)</a></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T10:00:57.314Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 9.2,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/is-normalizing-an-invalid-pdf-a-part-of-this-course-week5-has-a-few-questions-with-invalid-pdfs/191320",
+            "internal": true,
+            "reflection": false,
+            "title": "Is normalizing an invalid PDF a part of this course? (Week5 has a few questions with invalid PDFs)",
+            "clicks": 6
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/2",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700151,
+        "name": "Rahul",
+        "username": "rawfiul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "created_at": "2025-11-20T10:16:34.893Z",
+        "cooked": "<p>yeah that discussion was also started by me. I got the real (unrelated to academia) answer there. Here i made a fresh clean post for the TAs and <a class=\"mention\" href=\"/u/swathy\">@swathy</a>  to comment on.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T10:16:34.893Z",
+        "reply_count": 2,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 44.0,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Rahul",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22453,
+          "username": "23f2003685",
+          "name": "Uma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30734,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700167,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-20T11:27:58.961Z",
+        "cooked": "<p>Can you elaborate on what do mean by normalization here ?</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T11:27:58.961Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 18,
+        "readers_count": 17,
+        "score": 8.6,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 30734,
+          "username": "rawfiul",
+          "name": "Rahul",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/4",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700171,
+        "name": "Rahul",
+        "username": "rawfiul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "created_at": "2025-11-20T11:42:19.132Z",
+        "cooked": "<p>normalization: making the pdf area/volume sum to 1.</p>\n<p>In some of questions(like above and below) the pdfs dont sum to 1 and we are asked questions based on that “incorrect“ pdf. Which results in “incorrect/scaled” answers. And the accepted answers in the assignments are “incorrectly scaled”</p>\n<p>this is conceptually wrong and im wondering what to do in case i face this situation in quiz/ET</p>\n<p>heres one more example:</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/7/97d3f4c77e3132924939b1f2e002acf7c7aa313b.png\" data-download-href=\"/uploads/short-url/lF8d9410Ezw7Ge2ANqPudGWYEAz.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/7/97d3f4c77e3132924939b1f2e002acf7c7aa313b_2_690x146.png\" alt=\"image\" data-base62-sha1=\"lF8d9410Ezw7Ge2ANqPudGWYEAz\" width=\"690\" height=\"146\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/7/97d3f4c77e3132924939b1f2e002acf7c7aa313b_2_690x146.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/7/97d3f4c77e3132924939b1f2e002acf7c7aa313b_2_1035x219.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/7/97d3f4c77e3132924939b1f2e002acf7c7aa313b_2_1380x292.png 2x\" data-dominant-color=\"1F2021\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1728×366 30.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T11:42:19.132Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Rahul",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30734,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/5",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700183,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-20T12:27:04.612Z",
+        "cooked": "<p>Okay I get your concern, In the questions that you will get in your quizzes the questions would be normalized if they are not you can mark them for review but still solve the answer for it and then you can come and post about it on discourse and we will take it into account, and for the other questions that you find that our not normalized post it on discourse we will flag that question.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T12:27:04.612Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 30734,
+          "username": "rawfiul",
+          "name": "Rahul",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/6",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700184,
+        "name": "Rahul",
+        "username": "rawfiul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "created_at": "2025-11-20T12:32:02.157Z",
+        "cooked": "<p>I made this effort (before the quiz) just so that both parties, the students and the faculty, stay on the same page and minimize nuisance later. If you could refer/tag an instructor, it might help.</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T12:32:02.157Z",
+        "reply_count": 2,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 28.0,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Rahul",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30734,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/7",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700186,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2025-11-20T12:34:18.506Z",
+        "cooked": "<p>Yeah and also in an exam don’t normailize it just find the answer to the question as it is and then let us know after the exam.</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T12:36:12.155Z",
+        "reply_count": 1,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 53.0,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 30734,
+          "username": "rawfiul",
+          "name": "Rahul",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 3,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/8",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 2
+          },
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 3,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700201,
+        "name": "Uma",
+        "username": "23f2003685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "created_at": "2025-11-20T13:05:11.748Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"23f2004661\" data-post=\"8\" data-topic=\"191837\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/48/78579_2.png\" class=\"avatar\"> 23f2004661:</div>\n<blockquote>\n<p>so in an exam don’t normailize it just find the answer to the question as it is and then let us know after the ex</p>\n</blockquote>\n</aside>\n<p>thank you.. appreciate your effort <a class=\"mention\" href=\"/u/rawfiul\">@rawfiul</a></p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-20T13:05:45.435Z",
+        "reply_count": 0,
+        "reply_to_post_number": 7,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 3.0,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Uma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30734,
+          "username": "rawfiul",
+          "name": "Rahul",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22453,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/9",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 700482,
+        "name": "Swathy",
+        "username": "swathy",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+        "created_at": "2025-11-21T10:35:41.080Z",
+        "cooked": "<p>Thanks for pointing it out. It’s a wrong PDF. Don’t worry, in the exam it will be a correct pdf whose sum will be equal to 1.</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2025-11-21T10:35:41.080Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 2.4,
+        "yours": false,
+        "topic_id": 191837,
+        "topic_slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+        "display_username": "Swathy",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 30734,
+          "username": "rawfiul",
+          "name": "Rahul",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 35761,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/10",
+        "can_assign": false,
+        "user_cakedate": "2024-09-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      700128,
+      700149,
+      700151,
+      700167,
+      700171,
+      700183,
+      700184,
+      700186,
+      700201,
+      700482
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      295
+    ],
+    [
+      10,
+      294
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "For probabilities and expected values of un-normalized pdfs, do we normalize the pdf first ? (for exam perspective)",
+  "id": 191837,
+  "title": "For probabilities and expected values of un-normalized pdfs, do we normalize the pdf first ? (for exam perspective)",
+  "posts_count": 10,
+  "created_at": "2025-11-20T09:02:25.041Z",
+  "views": 45,
+  "reply_count": 8,
+  "like_count": 5,
+  "last_posted_at": "2025-11-21T10:35:41.080Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective",
+  "category_id": 24,
+  "word_count": 383,
+  "deleted_at": null,
+  "user_id": 30734,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175_2_827x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_191837",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 10,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 4,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 982,
+      "height": 1215,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 827,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/c/9c3f6cd6cc4f28e91d9ccdd998b7cbd72e92a175_2_827x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Is normalizing an invalid PDF a part of this course? (Week5 has a few questions with invalid PDFs)",
+      "id": 191320,
+      "title": "Is normalizing an invalid PDF a part of this course? (Week5 has a few questions with invalid PDFs)",
+      "slug": "is-normalizing-an-invalid-pdf-a-part-of-this-course-week5-has-a-few-questions-with-invalid-pdfs",
+      "posts_count": 16,
+      "reply_count": 13,
+      "highest_post_number": 16,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/7/97d3f4c77e3132924939b1f2e002acf7c7aa313b_2_1024x216.png",
+      "created_at": "2025-11-12T15:11:47.474Z",
+      "last_posted_at": "2025-11-20T09:15:23.371Z",
+      "bumped": true,
+      "bumped_at": "2025-11-20T09:15:23.371Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 14,
+      "views": 67,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 30734,
+            "username": "rawfiul",
+            "name": "Rahul",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 37539,
+            "username": "Baskaran_Nadar",
+            "name": "Baskaran Nadar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 50735,
+            "username": "Hx_xA",
+            "name": "Hiba Sineen",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hx_xa/{size}/143092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 36907,
+            "username": "Praveen1",
+            "name": "Praveen Mishra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/praveen1/{size}/165469_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Normal Distribution PDF for Quiz 1",
+      "id": 107820,
+      "title": "Normal Distribution PDF for Quiz 1",
+      "slug": "normal-distribution-pdf-for-quiz-1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-10-27T08:57:12.379Z",
+      "last_posted_at": "2023-10-27T12:54:05.700Z",
+      "bumped": true,
+      "bumped_at": "2023-10-27T12:54:05.700Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 24,
+          "name": "guidelines",
+          "slug": "guidelines"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 36,
+      "category_id": 32,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 2200,
+            "username": "Nimish",
+            "name": "Nimish Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nimish/{size}/14723_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in Q2 of Week0",
+      "id": 84323,
+      "title": "Doubt in Q2 of Week0",
+      "slug": "doubt-in-q2-of-week0",
+      "posts_count": 11,
+      "reply_count": 9,
+      "highest_post_number": 11,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/e/2e9766ab1755430819292fdbf5656d485f87ec19.png",
+      "created_at": "2023-04-17T21:50:32.742Z",
+      "last_posted_at": "2023-04-25T13:04:21.445Z",
+      "bumped": true,
+      "bumped_at": "2023-04-25T13:04:21.445Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 109,
+      "category_id": 28,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 1998,
+            "username": "Preetam",
+            "name": "Preetam Mukherjee",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/preetam/{size}/57403_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 5 Tutorial 2 Question 7",
+      "id": 94138,
+      "title": "Week 5 Tutorial 2 Question 7",
+      "slug": "week-5-tutorial-2-question-7",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/e/2e265cd41c78c0c8c03663db2df4929e64da2411.png",
+      "created_at": "2023-07-05T14:16:12.395Z",
+      "last_posted_at": "2023-07-08T08:44:49.555Z",
+      "bumped": true,
+      "bumped_at": "2023-07-08T08:44:49.555Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 22,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 5035,
+            "username": "Shyamiit",
+            "name": "Shyam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shyamiit/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16029,
+            "username": "aradhana",
+            "name": "Aradhana",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week5- Marginal probability density function",
+      "id": 56091,
+      "title": "Week5- Marginal probability density function",
+      "slug": "week5-marginal-probability-density-function",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/6/a6a75722a9fc0d1526348b86f3a0f3bc2320b429_2_1024x767.jpeg",
+      "created_at": "2022-07-03T06:50:23.228Z",
+      "last_posted_at": "2022-07-03T15:29:52.703Z",
+      "bumped": true,
+      "bumped_at": "2022-07-03T15:29:52.703Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 125,
+          "name": "statistics2-feedback",
+          "slug": "statistics2-feedback"
+        },
+        {
+          "id": 7,
+          "name": "week-5",
+          "slug": "week-5"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 39,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 7735,
+            "username": "21f2001074",
+            "name": "Punith Kumar TS",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001074/{size}/123_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14,
+            "username": "mayurg",
+            "name": "Mayur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mayurg/{size}/15_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 700482,
+      "username": "swathy",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+      "created_at": "2025-11-21T10:35:41.080Z",
+      "cooked": "<p>Thanks for pointing it out. It’s a wrong PDF. Don’t worry, in the exam it will be a correct pdf whose sum will be equal to 1.</p>",
+      "post_number": 10,
+      "topic_id": 191837,
+      "url": "/t/for-probabilities-and-expected-values-of-un-normalized-pdfs-do-we-normalize-the-pdf-first-for-exam-perspective/191837/10",
+      "accepter_username": "rawfiul"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 30734,
+        "username": "rawfiul",
+        "name": "Rahul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22851,
+        "username": "23f2004661",
+        "name": "Tarang",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22453,
+        "username": "23f2003685",
+        "name": "Uma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 35761,
+        "username": "swathy",
+        "name": "Swathy",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      }
+    ],
+    "created_by": {
+      "id": 30734,
+      "username": "rawfiul",
+      "name": "Rahul",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+    },
+    "last_poster": {
+      "id": 35761,
+      "username": "swathy",
+      "name": "Swathy",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png"
+    },
+    "links": [
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/is-normalizing-an-invalid-pdf-a-part-of-this-course-week5-has-a-few-questions-with-invalid-pdfs/191320",
+        "title": "Is normalizing an invalid PDF a part of this course? (Week5 has a few questions with invalid PDFs)",
+        "internal": true,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 6,
+        "user_id": 22453,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

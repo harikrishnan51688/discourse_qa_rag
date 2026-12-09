@@ -1,0 +1,1186 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 646761,
+        "name": "Kunal Gupta",
+        "username": "Kunal-Gupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kunal-gupta/{size}/144916_2.png",
+        "created_at": "2025-07-03T05:53:49.322Z",
+        "cooked": "<p>Hello,<br>\nIn the graded assignment of Week-4 of Stats-2, the last two questions changed after submission. Question no. 9 and 10 were different when I submitted the answers, and now when I open the GA page to check the graded assignment, I saw that the last two questions have been totally changed, and I haven’t answered them either.<br>\nIn the days between my submission and today, I haven’t opened the portal because for the past few days I have been suffering from high fever, but when I opened it today, the questions had changed.<br>\nThat is not fair at any point, I guess. Fortunately, I solved all the questions on OneNote, so I have screenshots of the questions as proof in those notes. I am attaching those screenshots as well for proof.<br>\nI hope a solution in my favour will be given.<br>\nI really don’t know whom to tag for this post. I am tagging Stats-2 instructor <a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a> sir — please look into this matter.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375.png\" data-download-href=\"/uploads/short-url/7v6I6KBEDADLSo5tfPKtXQDPtyJ.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375_2_690x398.png\" alt=\"image\" data-base62-sha1=\"7v6I6KBEDADLSo5tfPKtXQDPtyJ\" width=\"690\" height=\"398\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375_2_690x398.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375_2_1035x597.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375_2_1380x796.png 2x\" data-dominant-color=\"FCFDFD\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1422×821 36.8 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-07-03T06:06:31.080Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 15.8,
+        "yours": false,
+        "topic_id": 180973,
+        "topic_slug": "change-in-graded-assignment-questions-week-4-stats-2",
+        "display_username": "Kunal Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36254,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/change-in-graded-assignment-questions-week-4-stats-2/180973/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 646763,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-07-03T05:56:06.052Z",
+        "cooked": "<p>Did you checked your scores?<br>\nSomeone also made same post and later updated that they gave scores for this.<br>\nHere’s that <a href=\"https://discourse.onlinedegree.iitm.ac.in/t/updated-answers-erased-in-wk04-ga4-q9-q10-due-to-technical-issue/180939\">post</a>.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-07-03T05:56:06.052Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 39.2,
+        "yours": false,
+        "topic_id": 180973,
+        "topic_slug": "change-in-graded-assignment-questions-week-4-stats-2",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/updated-answers-erased-in-wk04-ga4-q9-q10-due-to-technical-issue/180939",
+            "internal": true,
+            "reflection": false,
+            "title": "Updated answers erased in WK04/GA4/Q9 & Q10 due to technical issue",
+            "clicks": 2
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/change-in-graded-assignment-questions-week-4-stats-2/180973/2",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 646768,
+        "name": "Kunal Gupta",
+        "username": "Kunal-Gupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kunal-gupta/{size}/144916_2.png",
+        "created_at": "2025-07-03T06:05:00.533Z",
+        "cooked": "<p>Yes, the scorecard shows 100.<br>\nThank you for informing me! For a moment, I was really confused — like “What just happened?” <img src=\"https://emoji.discourse-cdn.com/google/sweat_smile.png?v=14\" title=\":sweat_smile:\" class=\"emoji\" alt=\":sweat_smile:\" loading=\"lazy\" width=\"20\" height=\"20\"> That’s why I didn’t check for any related post earlier.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-07-03T06:05:00.533Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 19,
+        "readers_count": 18,
+        "score": 3.8,
+        "yours": false,
+        "topic_id": 180973,
+        "topic_slug": "change-in-graded-assignment-questions-week-4-stats-2",
+        "display_username": "Kunal Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39529,
+          "username": "Gurkirat",
+          "name": "Gurkirat Singh",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36254,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/change-in-graded-assignment-questions-week-4-stats-2/180973/3",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      646761,
+      646763,
+      646768
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      435
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 146,
+      "name": "miscellaneous",
+      "slug": "miscellaneous"
+    },
+    {
+      "id": 341,
+      "name": "term2-2025",
+      "slug": "term2-2025"
+    },
+    {
+      "id": 37,
+      "name": "operational",
+      "slug": "operational"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Change in Graded Assignment Questions (Week-4 Stats-2)",
+  "id": 180973,
+  "title": "Change in Graded Assignment Questions (Week-4 Stats-2)",
+  "posts_count": 3,
+  "created_at": "2025-07-03T05:53:49.118Z",
+  "views": 30,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2025-07-03T06:05:00.533Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "change-in-graded-assignment-questions-week-4-stats-2",
+  "category_id": 24,
+  "word_count": 253,
+  "deleted_at": null,
+  "user_id": 36254,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375_2_1024x591.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_180973",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1422,
+      "height": 821,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 591,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34936ff34338c5c48aef136de657380c9ce75375_2_1024x591.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Course page problem for graded assignment week 5",
+      "id": 79827,
+      "title": "Course page problem for graded assignment week 5",
+      "slug": "course-page-problem-for-graded-assignment-week-5",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2023-03-03T03:34:27.708Z",
+      "last_posted_at": "2023-03-03T06:37:12.818Z",
+      "bumped": true,
+      "bumped_at": "2023-03-03T06:37:12.818Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 28,
+          "name": "graded-question",
+          "slug": "graded-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 34,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 13696,
+            "username": "22f1001957",
+            "name": "NEELANJAN MAZUMDER",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1001957/{size}/14944_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 15853,
+            "username": "somsubhra",
+            "name": "Somsubhra/সোমশুভ্র",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/c2a13f/{size}.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8258,
+            "username": "21f3001232",
+            "name": "Harsh Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001232/{size}/12735_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Query regarding the discrepancy in Statistics marking week - 4 Graded assignment",
+      "id": 210688,
+      "title": "Query regarding the discrepancy in Statistics marking week - 4 Graded assignment",
+      "slug": "query-regarding-the-discrepancy-in-statistics-marking-week-4-graded-assignment",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/1/713d0ff9a0f02ee39307902b0fe95e63eaf32b34_2_1024x647.png",
+      "created_at": "2026-07-24T04:29:43.864Z",
+      "last_posted_at": "2026-07-26T17:06:31.920Z",
+      "bumped": true,
+      "bumped_at": "2026-07-26T17:06:31.920Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 40,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 60374,
+            "username": "26f2000052",
+            "name": "C. V. Harshita",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2000052/{size}/177970_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 60026,
+            "username": "26f2000160",
+            "name": "Anshul Chandore",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2000160/{size}/119283_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 31552,
+            "username": "24f2002718",
+            "name": "Aditya Kumar jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002718/{size}/167576_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Score updation in week 7 statistics 2",
+      "id": 142393,
+      "title": "Score updation in week 7 statistics 2",
+      "slug": "score-updation-in-week-7-statistics-2",
+      "posts_count": 18,
+      "reply_count": 17,
+      "highest_post_number": 19,
+      "image_url": null,
+      "created_at": "2024-08-07T13:39:40.015Z",
+      "last_posted_at": "2024-09-02T17:44:10.495Z",
+      "bumped": true,
+      "bumped_at": "2024-09-08T08:39:58.717Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 96,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 18566,
+            "username": "23f2002361",
+            "name": ". ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002361/{size}/68728_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 34417,
+            "username": "24F1002229",
+            "name": "Palak Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 9 Assignment Marks Problem",
+      "id": 184809,
+      "title": "Week 9 Assignment Marks Problem",
+      "slug": "week-9-assignment-marks-problem",
+      "posts_count": 9,
+      "reply_count": 6,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/7/77b6624f29a9222a66586dd09f9cfe9c4a7add88_2_561x1024.png",
+      "created_at": "2025-08-13T13:41:07.355Z",
+      "last_posted_at": "2025-08-15T11:09:52.459Z",
+      "bumped": true,
+      "bumped_at": "2025-08-15T11:09:52.459Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 53,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 44769,
+            "username": "engrjahangiralam",
+            "name": "Engr Md Jahangir Alam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/engrjahangiralam/{size}/124629_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster, Accepted Answer",
+          "user": {
+            "id": 35761,
+            "username": "swathy",
+            "name": "Swathy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 49533,
+            "username": "25f2002901",
+            "name": "Piyush Kumar",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/8491ac/{size}.png",
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 34486,
+            "username": "hardik0",
+            "name": "Hardik  Saini",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hardik0/{size}/66917_2.png",
+            "flair_name": "25t2_ma1002",
+            "flair_group_id": 593,
+            "primary_group_name": "25t2_ma1002",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 48533,
+            "username": "25f2003081",
+            "name": "Aarambh Arun",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2003081/{size}/120606_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Wrongly graded week 9 assignment",
+      "id": 184452,
+      "title": "Wrongly graded week 9 assignment",
+      "slug": "wrongly-graded-week-9-assignment",
+      "posts_count": 17,
+      "reply_count": 11,
+      "highest_post_number": 17,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/3/531da7a8a7fb9307d365b0fce770311528779a30_2_798x1024.jpeg",
+      "created_at": "2025-08-08T19:01:08.138Z",
+      "last_posted_at": "2025-08-15T08:41:37.165Z",
+      "bumped": true,
+      "bumped_at": "2025-08-15T08:41:37.165Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 340,
+          "name": "term1-2025",
+          "slug": "term1-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 111,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 49533,
+            "username": "25f2002901",
+            "name": "Piyush Kumar",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/8491ac/{size}.png",
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster, Accepted Answer",
+          "user": {
+            "id": 35761,
+            "username": "swathy",
+            "name": "Swathy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 49410,
+            "username": "25f2005664",
+            "name": "Abishek",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2005664/{size}/119894_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 48069,
+            "username": "25f2004017",
+            "name": "Udbhas Sarkar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 34486,
+            "username": "hardik0",
+            "name": "Hardik  Saini",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hardik0/{size}/66917_2.png",
+            "flair_name": "25t2_ma1002",
+            "flair_group_id": 593,
+            "primary_group_name": "25t2_ma1002",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 646763,
+      "username": "Gurkirat",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+      "created_at": "2025-07-03T05:56:06.052Z",
+      "cooked": "<p>Did you checked your scores?<br>\nSomeone also made same post and later updated that they gave scores for this.<br>\nHere’s that <a href=\"https://discourse.onlinedegree.iitm.ac.in/t/updated-answers-erased-in-wk04-ga4-q9-q10-due-to-technical-issue/180939\">post</a>.</p>",
+      "post_number": 2,
+      "topic_id": 180973,
+      "url": "/t/change-in-graded-assignment-questions-week-4-stats-2/180973/2",
+      "accepter_username": "Hermione_V"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 36254,
+        "username": "Kunal-Gupta",
+        "name": "Kunal Gupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kunal-gupta/{size}/144916_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 39529,
+        "username": "Gurkirat",
+        "name": "Gurkirat Singh",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 36254,
+      "username": "Kunal-Gupta",
+      "name": "Kunal Gupta",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kunal-gupta/{size}/144916_2.png"
+    },
+    "last_poster": {
+      "id": 36254,
+      "username": "Kunal-Gupta",
+      "name": "Kunal Gupta",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kunal-gupta/{size}/144916_2.png"
+    },
+    "links": [
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/updated-answers-erased-in-wk04-ga4-q9-q10-due-to-technical-issue/180939",
+        "title": "Updated answers erased in WK04/GA4/Q9 & Q10 due to technical issue",
+        "internal": true,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 2,
+        "user_id": 39529,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

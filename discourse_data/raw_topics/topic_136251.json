@@ -1,0 +1,1093 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 488385,
+        "name": "Balusu Sri Koushik Chowdhary",
+        "username": "Koushik_24f2001929",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png",
+        "created_at": "2024-06-24T10:17:35.352Z",
+        "cooked": "<p>My specific doubt is on the topic: pseudocode given in the problem<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/4/540a800891693ff4b45fc7212723077b2361903a.jpeg\" data-download-href=\"/uploads/short-url/bZsBryMy4f9nXL7LxlWXO1YUjFw.jpeg?dl=1\" title=\"IMG_1088\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/4/540a800891693ff4b45fc7212723077b2361903a_2_415x499.jpeg\" alt=\"IMG_1088\" data-base62-sha1=\"bZsBryMy4f9nXL7LxlWXO1YUjFw\" width=\"415\" height=\"499\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/4/540a800891693ff4b45fc7212723077b2361903a_2_415x499.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/4/540a800891693ff4b45fc7212723077b2361903a_2_622x748.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/4/540a800891693ff4b45fc7212723077b2361903a_2_830x998.jpeg 2x\" data-dominant-color=\"F6F6F6\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">IMG_1088</span><span class=\"informations\">1499×1803 199 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>My doubt is: the value of B(either true or false ) is finally depending on Chemistry marks</p>\n<ol>\n<li>For suppose we think the given code is correct(except in line 3 it  should be none)<br>\nFor some student (female)who had got x,y,z marks in m,p,c respectively<br>\nIf z&gt;C then B= true(and C&gt;M,y&gt;P) here z,y,z none of these is less than avg but B is coming true(so given code is incorrect)</li>\n</ol>\n<p>2.we modified that by changing  lines 7and 13 to B=true<br>\nBut now also it is finally depending on chemistry marks<br>\nFor suppose x and y are less than avg but z is greater than avg then z is finally coming false<br>\nThis is also wrong</p>\n<p>So I think there should be another 2 variables C and D<br>\nAnd in line 3 they all should be assigned none<br>\nIn line 7 B=true<br>\nIn line 10 C= true<br>\nIn line 13 D= true<br>\nAnd finally in line 16 if(B or C or D){</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-24T10:18:13.346Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 4,
+        "reads": 40,
+        "readers_count": 39,
+        "score": 28.0,
+        "yours": false,
+        "topic_id": 136251,
+        "topic_slug": "doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question",
+        "display_username": "Balusu Sri Koushik Chowdhary",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30284,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question/136251/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-04-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 488398,
+        "name": "Rajat Goel",
+        "username": "22f3002293",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+        "created_at": "2024-06-24T10:40:47.081Z",
+        "cooked": "<p>According to me Line 3,Line 7 and line 13 are wrong<br>\nLine 3 should be B=False<br>\nLine 7 should be B=True<br>\nLine 13 should be B=True</p>\n<p>Now if any one of the condition in Line number 6,9,12 turn out to be true that means the marks in any one of the subject is less than the average then the value of B will become False, and if all the conditions are not fulfilled then the value of B will be True</p>\n<p>Now if the value of B is true after the first 3 conditions then value of A will be incremented by 1, and thats what we are looking for find the number of students who are female and whose marks are more than average.</p>\n<p>Hope you get what i am trying to say, if you still have any issue, do ask i will explain more</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-24T10:40:47.081Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 11.6,
+        "yours": false,
+        "topic_id": 136251,
+        "topic_slug": "doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question",
+        "display_username": "Rajat Goel",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 15475,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question/136251/2",
+        "can_assign": false,
+        "user_cakedate": "2023-01-23",
+        "user_birthdate": "1904-05-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 488400,
+        "name": "Balusu Sri Koushik Chowdhary",
+        "username": "Koushik_24f2001929",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png",
+        "created_at": "2024-06-24T10:45:18.921Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"22f3002293\" data-post=\"2\" data-topic=\"136251\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/48/92210_2.png\" class=\"avatar\"> 22f3002293:</div>\n<blockquote>\n<p>Now if any one of the condition in Line number 6,9,12 turn out to be true that means the marks in any one of the subject is less than the average then the value of B will become False, and if all the conditions are not fulfilled then the value of B will be True</p>\n</blockquote>\n</aside>\n<p>I didn’t understand  this<br>\nI mean there is no (or condition) between the (if conditions )</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-24T10:46:35.884Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 10.8,
+        "yours": false,
+        "topic_id": 136251,
+        "topic_slug": "doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question",
+        "display_username": "Balusu Sri Koushik Chowdhary",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30284,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question/136251/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-04-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 488406,
+        "name": "Rajat Goel",
+        "username": "22f3002293",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+        "created_at": "2024-06-24T10:59:45.672Z",
+        "cooked": "<p>Ok let me take an example</p>\n<p>Let M=50,P=40 and C=70</p>\n<p>If a girl scores 20,45,75</p>\n<p>then what will happen<br>\nFirst condition at line number 6 becomes true (X.Mathematics &lt; M) ad 20&lt;50 so Value of B becomes False</p>\n<p>Second condition is not met at line number 9 (X.Physics&lt;P) as 45&gt;40 so value of B remains false</p>\n<p>Third condition is again not met at line number 12 (X.Chemistry&lt; C) as 75&gt;70 so value of B remains False</p>\n<p>Now since B is False Value of A is not incremented and remains 0</p>\n<p>Now consider another girl, and she scored 90,90,90</p>\n<p>Now<br>\nfirst condition at line number 6 is not full-filled as 90&gt;50 so B is True<br>\nsecond condition at line number 9 is not full-filled as 90&gt;45 so B is True<br>\nthird condition at line number 12 is not full-filled as 90&gt;70 so B is True</p>\n<p>Now since B is true so Value of A will increment by 1 in line number 17</p>\n<p>Hope i am making sense now. Do tell me if you have any confusion</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-24T10:59:45.672Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 20.4,
+        "yours": false,
+        "topic_id": 136251,
+        "topic_slug": "doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question",
+        "display_username": "Rajat Goel",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "reply_to_user": {
+          "id": 30284,
+          "username": "Koushik_24f2001929",
+          "name": "Balusu Sri Koushik Chowdhary",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 15475,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question/136251/4",
+        "can_assign": false,
+        "user_cakedate": "2023-01-23",
+        "user_birthdate": "1904-05-17",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      488385,
+      488398,
+      488400,
+      488406
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      898
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 35,
+      "name": "error",
+      "slug": "error"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in gradedassignment week 3 CT (I don’t want answer and also explanation) But I want clarification in question",
+  "id": 136251,
+  "title": "Doubt in gradedassignment week 3 CT (I don’t want answer and also explanation) But I want clarification in question",
+  "posts_count": 4,
+  "created_at": "2024-06-24T10:17:35.185Z",
+  "views": 49,
+  "reply_count": 2,
+  "like_count": 1,
+  "last_posted_at": "2024-06-24T10:59:45.672Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question",
+  "category_id": 20,
+  "word_count": 622,
+  "deleted_at": null,
+  "user_id": 30284,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/4/540a800891693ff4b45fc7212723077b2361903a_2_851x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_136251",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1499,
+      "height": 1803,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/4/540a800891693ff4b45fc7212723077b2361903a.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 851,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/4/540a800891693ff4b45fc7212723077b2361903a_2_851x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Week 3 graded assignment doubt question 5",
+      "id": 119675,
+      "title": "Week 3 graded assignment doubt question 5",
+      "slug": "week-3-graded-assignment-doubt-question-5",
+      "posts_count": 6,
+      "reply_count": 1,
+      "highest_post_number": 6,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/2/f/2ff2de772467f4b3655b9538e37bea1a3a661fdd_2_1024x441.png",
+      "created_at": "2024-02-19T02:08:40.599Z",
+      "last_posted_at": "2024-02-19T06:26:45.021Z",
+      "bumped": true,
+      "bumped_at": "2024-02-19T06:26:45.021Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 163,
+          "name": "course",
+          "slug": "course"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 33,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25262,
+            "username": "23f2002952",
+            "name": "Thejas ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/74df32/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 21369,
+            "username": "Manidipa2001",
+            "name": "Manidipa Bhattacharjee",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manidipa2001/{size}/109828_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 22822,
+            "username": "madhurthareja",
+            "name": "Madhur Thareja",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/madhurthareja/{size}/171494_2.png",
+            "flair_name": "es-students",
+            "flair_url": "bolt",
+            "flair_group_id": 293,
+            "primary_group_name": "es-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 26201,
+            "username": "23f3003012",
+            "name": "Amit Malgaonkar",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/a4c791/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in pseudocode",
+      "id": 151905,
+      "title": "Doubt in pseudocode",
+      "slug": "doubt-in-pseudocode",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-10-11T06:15:23.423Z",
+      "last_posted_at": "2024-10-11T06:18:14.699Z",
+      "bumped": true,
+      "bumped_at": "2024-10-11T06:18:14.699Z",
+      "archetype": "regular",
+      "unseen": false,
+      "last_read_post_number": null,
+      "unread": 0,
+      "new_posts": 0,
+      "unread_posts": 0,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "notification_level": 1,
+      "bookmarked": false,
+      "liked": false,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 20,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 30846,
+            "username": "24f2002843",
+            "name": "Loading... ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47774/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in week 3 GA",
+      "id": 137625,
+      "title": "Doubt in week 3 GA",
+      "slug": "doubt-in-week-3-ga",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/7/17cf6000eb4d0b969774cdcd9c1a9d99b7dc47fb.png",
+      "created_at": "2024-07-02T03:39:44.767Z",
+      "last_posted_at": "2024-07-02T05:37:38.670Z",
+      "bumped": true,
+      "bumped_at": "2024-07-02T05:37:38.670Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 21,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 31778,
+            "username": "Moneshwer",
+            "name": "S Moneshwer",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/moneshwer/{size}/67327_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 34764,
+            "username": "24f2004399",
+            "name": "Shreeya Tapaswi ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in Foundation Level Computational Thinking",
+      "id": 218637,
+      "title": "Doubt in Foundation Level Computational Thinking",
+      "slug": "doubt-in-foundation-level-computational-thinking",
+      "posts_count": 8,
+      "reply_count": 4,
+      "highest_post_number": 8,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/b/4b44e4a6e1c96d5d79f849aa82111a4b2da902d1.png",
+      "created_at": "2026-10-28T11:43:43.952Z",
+      "last_posted_at": "2026-10-31T07:47:16.841Z",
+      "bumped": true,
+      "bumped_at": "2026-10-31T07:47:16.841Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 65,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 62119,
+            "username": "26f2002213",
+            "name": "Murthy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2002213/{size}/182388_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 58176,
+            "username": "26f1001262",
+            "name": "GHANSHYAM",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001262/{size}/152169_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 65395,
+            "username": "Atharv_Chounde",
+            "name": "Atharv Chounde",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/dec6dc/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 65321,
+            "username": "26F2003844_Yashasvisahi",
+            "name": "Yashasvi Sahi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2003844_yashasvisahi/{size}/180423_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Possibly incorrect answer given for Q5 in CT week-4 GA",
+      "id": 107667,
+      "title": "Possibly incorrect answer given for Q5 in CT week-4 GA",
+      "slug": "possibly-incorrect-answer-given-for-q5-in-ct-week-4-ga",
+      "posts_count": 6,
+      "reply_count": 4,
+      "highest_post_number": 6,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/7/5744f4e09f71b907aaaba30ecd4d292ac3a50da1_2_1024x727.png",
+      "created_at": "2023-10-26T06:17:36.325Z",
+      "last_posted_at": "2023-10-26T09:29:52.423Z",
+      "bumped": true,
+      "bumped_at": "2023-10-26T09:29:52.423Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 7,
+      "views": 39,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 23071,
+            "username": "Adwitiya_Chauhan",
+            "name": "Adwitiya Chauhan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/adwitiya_chauhan/{size}/79315_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23200,
+            "username": "23f3000130",
+            "name": "Bhoomi Awasthi",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/8491ac/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 23317,
+            "username": "23f3002391",
+            "name": "Aryan Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002391/{size}/79446_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 488406,
+      "username": "22f3002293",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+      "created_at": "2024-06-24T10:59:45.672Z",
+      "cooked": "<p>Ok let me take an example</p>\n<p>Let M=50,P=40 and C=70</p>\n<p>If a girl scores 20,45,75</p>\n<p>then what will happen<br>\nFirst condition at line number 6 becomes true (X.Mathematics &lt; M) ad 20&lt;50 so Value of B becomes False</p>\n<p>Second condition is not met at line number 9 (X.Physics&lt;P) as 45&gt;40 so value of B remains false</p>\n<p>Third condition is again not met at line number 12 (X.Chemistry&lt; C) as 75&gt;70 so value of B remains False</p>\n<p>Now since B is False Value of A is not incremented and remains 0</p>\n<p>Now consider another girl, and she scored 90,90,90</p>\n<p>Now<br>\nfirst condition at line number 6 is not full-filled as 90&gt;50 so B is True<br>\nsecond condition at line number 9 is not full-filled as 90&gt;45 so B is True<br>\nthird condition at line number 12 is not full-filled as 90&gt;70 so B is True</p>\n<p>Now since B is true so Value of A will increment by 1 in line number 17</p>\n<p>Hope i am making sense now. Do tell me if you have any confusion</p>",
+      "post_number": 4,
+      "topic_id": 136251,
+      "url": "/t/doubt-in-gradedassignment-week-3-ct-i-don-t-want-answer-and-also-explanation-but-i-want-clarification-in-question/136251/4"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 30284,
+        "username": "Koushik_24f2001929",
+        "name": "Balusu Sri Koushik Chowdhary",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 15475,
+        "username": "22f3002293",
+        "name": "Rajat Goel",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 30284,
+      "username": "Koushik_24f2001929",
+      "name": "Balusu Sri Koushik Chowdhary",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png"
+    },
+    "last_poster": {
+      "id": 15475,
+      "username": "22f3002293",
+      "name": "Rajat Goel",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1562 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 801941,
+        "name": "Sahil kumar",
+        "username": "24f3004601",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png",
+        "created_at": "2026-07-17T14:21:16.473Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43.png\" data-download-href=\"/uploads/short-url/jVfmo6lBsQ6boyzC0NS9hWrA4tt.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43_2_690x352.png\" alt=\"image\" data-base62-sha1=\"jVfmo6lBsQ6boyzC0NS9hWrA4tt\" width=\"690\" height=\"352\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43_2_690x352.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43.png 2x\" data-dominant-color=\"F9F9FA\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">913×467 19.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div>practice assignment q no -9</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T14:21:16.473Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 44,
+        "readers_count": 43,
+        "score": 8.8,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Sahil kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42447,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/1",
+        "can_assign": false,
+        "user_cakedate": "2025-01-10",
+        "user_birthdate": "1904-06-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 801947,
+        "name": "Baskaran Nadar",
+        "username": "Baskaran_Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "created_at": "2026-07-17T14:29:21.847Z",
+        "cooked": "<p>Share me  your calculation. I will try debug it; so that next problem will be easy for you</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T14:29:21.847Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 35,
+        "readers_count": 34,
+        "score": 42.0,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Baskaran Nadar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 37539,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/2",
+        "can_assign": false,
+        "user_cakedate": "2024-09-22",
+        "user_birthdate": "1904-04-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 801955,
+        "name": "Sahil kumar",
+        "username": "24f3004601",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png",
+        "created_at": "2026-07-17T14:38:34.047Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/e/4edea615ae57b69bf91f356427bda0dd9e49f294.jpeg\" data-download-href=\"/uploads/short-url/bfIgsvAOwloGyWVQsYX6u6fSspm.jpeg?dl=1\" title=\"17842990114867463267110721361018\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/e/4edea615ae57b69bf91f356427bda0dd9e49f294_2_375x500.jpeg\" alt=\"17842990114867463267110721361018\" data-base62-sha1=\"bfIgsvAOwloGyWVQsYX6u6fSspm\" width=\"375\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/e/4edea615ae57b69bf91f356427bda0dd9e49f294_2_375x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/e/4edea615ae57b69bf91f356427bda0dd9e49f294_2_562x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/e/4edea615ae57b69bf91f356427bda0dd9e49f294_2_750x1000.jpeg 2x\" data-dominant-color=\"96948E\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">17842990114867463267110721361018</span><span class=\"informations\">1920×2560 469 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>It’s a bit messy, I have arrived at answer but still lacking the confidence. Sorry if i disturbed but i was just looking for a better explanation from someone who have mastered it so that i can optimize my thinking process for such questions, i did it but it almost took me 12-15 mins.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T14:44:55.484Z",
+        "reply_count": 2,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 16.4,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Sahil kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 37539,
+          "username": "Baskaran_Nadar",
+          "name": "Baskaran Nadar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42447,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/3",
+        "can_assign": false,
+        "user_cakedate": "2025-01-10",
+        "user_birthdate": "1904-06-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 801988,
+        "name": "Baskaran Nadar",
+        "username": "Baskaran_Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "created_at": "2026-07-17T15:40:16.416Z",
+        "cooked": "<p>Good. In just 15 minutes you got the answer.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T15:41:27.326Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 28,
+        "readers_count": 27,
+        "score": 10.6,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Baskaran Nadar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 42447,
+          "username": "24f3004601",
+          "name": "Sahil kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 37539,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/4",
+        "can_assign": false,
+        "user_cakedate": "2024-09-22",
+        "user_birthdate": "1904-04-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 801989,
+        "name": "Ananya",
+        "username": "24f3001402",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3001402/{size}/167434_2.png",
+        "created_at": "2026-07-17T15:42:46.929Z",
+        "cooked": "<h2><a name=\"p-801989-solution-1\" class=\"anchor\" href=\"#p-801989-solution-1\" aria-label=\"Heading link\"></a>Solution</h2>\n<p>Let’s solve this question step by step.</p>\n<p>First, a fair coin is tossed.</p>\n<ul>\n<li>If the coin lands <strong>Heads</strong>, the die is rolled <strong>50 times</strong>.</li>\n<li>If the coin lands <strong>Tails</strong>, the die is rolled <strong>51 times</strong>.</li>\n</ul>\n<p>Let:</p>\n<ul>\n<li><span class=\"math\">X=1</span> if the coin lands Heads.</li>\n<li><span class=\"math\">X=0</span> if the coin lands Tails.</li>\n<li><span class=\"math\">Y</span> be the number of times the die shows <strong>5</strong>.</li>\n</ul>\n<p>We are given that <span class=\"math\">Y=10</span>, i.e., exactly <strong>10 fives</strong> were obtained.</p>\n<p>We need to find</p>\n<div class=\"math\">\nP(X=1\\mid Y=10).\n</div>\n<p>Since we know the outcome (<span class=\"math\">Y=10</span>) and want to find the probability that the coin landed Heads, we use <strong>Bayes’ Theorem</strong>.</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac{P(Y=10\\mid X=1)\\,P(X=1)}\n{P(Y=10)}.\n</div>\n<p>Since the coin is fair,</p>\n<div class=\"math\">\nP(X=1)=P(X=0)=\\frac12.\n</div>\n<p>Now, the event <span class=\"math\">Y=10</span> can happen in two ways:</p>\n<ol>\n<li>The coin landed <strong>Heads</strong> and exactly 10 fives were obtained in 50 rolls.</li>\n<li>The coin landed <strong>Tails</strong> and exactly 10 fives were obtained in 51 rolls.</li>\n</ol>\n<p>Therefore,</p>\n<div class=\"math\">\nP(Y=10)\n=\nP(Y=10\\mid X=1)P(X=1)\n+\nP(Y=10\\mid X=0)P(X=0).\n</div>\n<p>Substituting this into Bayes’ theorem,</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac{P(Y=10\\mid X=1)\\times\\frac12}\n{P(Y=10\\mid X=1)\\times\\frac12+P(Y=10\\mid X=0)\\times\\frac12}.\n</div>\n<p>Since <span class=\"math\">\\frac12</span> is common in both the numerator and denominator, it cancels out.</p>\n<p>Hence,</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac{P(Y=10\\mid X=1)}\n{P(Y=10\\mid X=1)+P(Y=10\\mid X=0)}.\n</div>\n<h3><a name=\"p-801989-step-1-find-py10mid-x1-2\" class=\"anchor\" href=\"#p-801989-step-1-find-py10mid-x1-2\" aria-label=\"Heading link\"></a>Step 1: Find <span class=\"math\">P(Y=10\\mid X=1)</span></h3>\n<p>Suppose the coin landed <strong>Heads</strong>.</p>\n<p>Then the die is rolled <strong>50 times</strong>.</p>\n<p>For each roll,</p>\n<ul>\n<li>Probability of getting a 5 is <span class=\"math\">\\frac16</span>.</li>\n<li>Probability of not getting a 5 is <span class=\"math\">\\frac56</span>.</li>\n</ul>\n<p>Since we want <strong>exactly 10 fives</strong> in 50 rolls, we use the <strong>Binomial distribution</strong>.</p>\n<div class=\"math\">\nP(Y=10\\mid X=1)\n=\n\\binom{50}{10}\n\\left(\\frac16\\right)^{10}\n\\left(\\frac56\\right)^{40}.\n</div>\n<h3><a name=\"p-801989-step-2-find-py10mid-x0-3\" class=\"anchor\" href=\"#p-801989-step-2-find-py10mid-x0-3\" aria-label=\"Heading link\"></a>Step 2: Find <span class=\"math\">P(Y=10\\mid X=0)</span></h3>\n<p>Now suppose the coin landed <strong>Tails</strong>.</p>\n<p>Then the die is rolled <strong>51 times</strong>.</p>\n<p>Again,</p>\n<ul>\n<li>Probability of getting a 5 is <span class=\"math\">\\frac16</span>.</li>\n<li>Probability of not getting a 5 is <span class=\"math\">\\frac56</span>.</li>\n</ul>\n<p>Therefore,</p>\n<div class=\"math\">\nP(Y=10\\mid X=0)\n=\n\\binom{51}{10}\n\\left(\\frac16\\right)^{10}\n\\left(\\frac56\\right)^{41}.\n</div>\n<h3><a name=\"p-801989-step-3-substitute-into-bayes-theorem-4\" class=\"anchor\" href=\"#p-801989-step-3-substitute-into-bayes-theorem-4\" aria-label=\"Heading link\"></a>Step 3: Substitute into Bayes’ theorem</h3>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac{\n\\binom{50}{10}\\left(\\frac16\\right)^{10}\\left(\\frac56\\right)^{40}\n}{\n\\binom{50}{10}\\left(\\frac16\\right)^{10}\\left(\\frac56\\right)^{40}\n+\n\\binom{51}{10}\\left(\\frac16\\right)^{10}\\left(\\frac56\\right)^{41}\n}.\n</div>\n<p>Notice that both the numerator and denominator contain the common factor</p>\n<div class=\"math\">\n\\left(\\frac16\\right)^{10}\\left(\\frac56\\right)^{40},\n</div>\n<p>so we cancel it.</p>\n<p>This gives</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac{\\binom{50}{10}}\n{\\binom{50}{10}+\\binom{51}{10}\\cdot\\frac56}.\n</div>\n<p>Now use the identity</p>\n<div class=\"math\">\n\\binom{n+1}{r}\n=\n\\frac{n+1}{n+1-r}\\binom{n}{r}.\n</div>\n<p>Putting <span class=\"math\">n=50</span> and <span class=\"math\">r=10</span>,</p>\n<div class=\"math\">\n\\binom{51}{10}\n=\n\\frac{51}{41}\\binom{50}{10}.\n</div>\n<p>Substituting,</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac{\\binom{50}{10}}\n{\\binom{50}{10}+\\frac{51}{41}\\binom{50}{10}\\cdot\\frac56}.\n</div>\n<p>Again, <span class=\"math\">\\binom{50}{10}</span> is common in both the numerator and denominator, so it also cancels.</p>\n<p>Hence,</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac1{1+\\frac{51}{41}\\cdot\\frac56}.\n</div>\n<p>Now,</p>\n<div class=\"math\">\n\\frac{51}{41}\\times\\frac56\n=\n\\frac{255}{246}\n=\n\\frac{85}{82}.\n</div>\n<p>Therefore,</p>\n<div class=\"math\">\nP(X=1\\mid Y=10)\n=\n\\frac1{1+\\frac{85}{82}}\n=\n\\frac1{\\frac{167}{82}}\n=\n\\frac{82}{167}.\n</div>\n<h2><a name=\"p-801989-final-answer-5\" class=\"anchor\" href=\"#p-801989-final-answer-5\" aria-label=\"Heading link\"></a>Final Answer</h2>\n<div class=\"math\">\n\\boxed{P(X=1\\mid Y=10)=\\frac{82}{167}}\n</div>\n<p>Hence, the correct option is <strong>B</strong>.</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T15:42:46.929Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 20.8,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Ananya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "reply_to_user": {
+          "id": 42447,
+          "username": "24f3004601",
+          "name": "Sahil kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "group_moderator": true,
+        "user_id": 38058,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/5",
+        "can_assign": false,
+        "user_cakedate": "2024-09-25",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 801990,
+        "name": "Sahil kumar",
+        "username": "24f3004601",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png",
+        "created_at": "2026-07-17T15:45:07.403Z",
+        "cooked": "<p>But sir my concern is if exams contains 2-3 questions like this, it will be tough for me to solve all questions on time.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T15:45:07.403Z",
+        "reply_count": 2,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 15.4,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Sahil kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 37539,
+          "username": "Baskaran_Nadar",
+          "name": "Baskaran Nadar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 42447,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/6",
+        "can_assign": false,
+        "user_cakedate": "2025-01-10",
+        "user_birthdate": "1904-06-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 801992,
+        "name": "Ananya",
+        "username": "24f3001402",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3001402/{size}/167434_2.png",
+        "created_at": "2026-07-17T15:48:06.984Z",
+        "cooked": "<p>you will get questions according to the time given.</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T15:48:06.984Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 20.4,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Ananya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "reply_to_user": {
+          "id": 42447,
+          "username": "24f3004601",
+          "name": "Sahil kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "group_moderator": true,
+        "user_id": 38058,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/7",
+        "can_assign": false,
+        "user_cakedate": "2024-09-25",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 802000,
+        "name": "Baskaran Nadar",
+        "username": "Baskaran_Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "created_at": "2026-07-17T15:58:28.672Z",
+        "cooked": "<h2><a name=\"p-802000-a-shorter-approach-compare-likelihoods-directly-1\" class=\"anchor\" href=\"#p-802000-a-shorter-approach-compare-likelihoods-directly-1\" aria-label=\"Heading link\"></a>A shorter approach: compare likelihoods directly</h2>\n<p>There’s a much shorter way to solve this. The trick is to <strong>compare the two likelihoods</strong> rather than compute them completely.</p>\n<p>Suppose you are told <strong>exactly 10 fives were observed</strong>. The only difference between the two hypotheses is the <strong>51st throw</strong>.</p>\n<ul>\n<li>Under <strong>50 throws</strong>, all 10 fives must occur in the first 50 throws.</li>\n<li>Under <strong>51 throws</strong>, there are two possibilities:\n<ol>\n<li>The extra (51st) throw is <strong>not</strong> a 5 (probability <span class=\"math\">5/6</span>), and the first 50 throws contain all 10 fives.</li>\n<li>The extra throw <strong>is</strong> a 5 (probability <span class=\"math\">1/6</span>), and the first 50 throws contain only 9 fives.</li>\n</ol>\n</li>\n</ul>\n<h3><a name=\"p-802000-setting-up-the-comparison-2\" class=\"anchor\" href=\"#p-802000-setting-up-the-comparison-2\" aria-label=\"Heading link\"></a>Setting up the comparison</h3>\n<p><strong>Case 1</strong> contributes:</p>\n<div class=\"math\">\n\\frac{5}{6} \\cdot P_{50}(10)\n</div>\n<p>where <span class=\"math\">P_{50}(10)</span> is the probability of getting 10 fives in 50 throws.</p>\n<p><strong>Case 2</strong> contributes:</p>\n<div class=\"math\">\n\\frac{1}{6} \\cdot P_{50}(9)\n</div>\n<h3><a name=\"p-802000-the-key-ratio-3\" class=\"anchor\" href=\"#p-802000-the-key-ratio-3\" aria-label=\"Heading link\"></a>The key ratio</h3>\n<p>Now notice:</p>\n<div class=\"math\">\n\\frac{P_{50}(9)}{P_{50}(10)} = \\frac{\\binom{50}{9}}{\\binom{50}{10}} \\cdot \\frac{(1/6)^9 (5/6)^{41}}{(1/6)^{10} (5/6)^{40}} = \\frac{10}{41} \\times 5 = \\frac{50}{41}\n</div>\n<h3><a name=\"p-802000-putting-it-together-4\" class=\"anchor\" href=\"#p-802000-putting-it-together-4\" aria-label=\"Heading link\"></a>Putting it together</h3>\n<p>Therefore:</p>\n<div class=\"math\">\nP_{51}(10) = P_{50}(10)\\left(\\frac{5}{6} + \\frac{1}{6}\\cdot\\frac{50}{41}\\right) = P_{50}(10)\\cdot\\frac{85}{82}\n</div>\n<p>So the likelihood ratio is immediately:</p>\n<div class=\"math\">\nP_{50}(10) : P_{51}(10) = 82 : 85\n</div>\n<h3><a name=\"p-802000-final-answer-5\" class=\"anchor\" href=\"#p-802000-final-answer-5\" aria-label=\"Heading link\"></a>Final answer</h3>\n<p>Since the prior probabilities are equal (fair coin):</p>\n<div class=\"math\">\nP(\\text{50 throws} \\mid Y=10) = \\frac{82}{82+85} = \\boxed{\\dfrac{82}{167}}\n</div>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 8,
+        "updated_at": "2026-07-17T15:58:28.672Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 21.2,
+        "yours": false,
+        "topic_id": 209928,
+        "topic_slug": "kindly-solve-this-question",
+        "display_username": "Baskaran Nadar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 42447,
+          "username": "24f3004601",
+          "name": "Sahil kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 37539,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/kindly-solve-this-question/209928/8",
+        "can_assign": false,
+        "user_cakedate": "2024-09-22",
+        "user_birthdate": "1904-04-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      801941,
+      801947,
+      801955,
+      801988,
+      801989,
+      801990,
+      801992,
+      802000
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      56
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 366,
+      "name": "term2-2026",
+      "slug": "term2-2026"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Kindly solve this question",
+  "id": 209928,
+  "title": "Kindly solve this question",
+  "posts_count": 8,
+  "created_at": "2026-07-17T14:21:16.299Z",
+  "views": 64,
+  "reply_count": 6,
+  "like_count": 5,
+  "last_posted_at": "2026-07-17T15:58:28.672Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "kindly-solve-this-question",
+  "category_id": 24,
+  "word_count": 1008,
+  "deleted_at": null,
+  "user_id": 42447,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_209928",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 8,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 913,
+      "height": 467,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/b/8ba1f52a2111ec18c24cc260097cbc5560b06c43.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Practice Que Week 1 Q9",
+      "id": 17055,
+      "title": "Practice Que Week 1 Q9",
+      "slug": "practice-que-week-1-q9",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2021-09-29T12:46:42.522Z",
+      "last_posted_at": "2021-10-03T19:05:32.653Z",
+      "bumped": true,
+      "bumped_at": "2021-10-03T19:08:38.594Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        },
+        {
+          "id": 29,
+          "name": "practice-question",
+          "slug": "practice-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 8,
+      "views": 50,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 730,
+            "username": "aaysha007",
+            "name": "Aaysha Mishra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aaysha007/{size}/345_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 2926,
+            "username": "SJ188",
+            "name": "Shubham Johri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sj188/{size}/8433_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 228,
+            "username": "VISWADEEP_V",
+            "name": "VISWADEEP V",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/viswadeep_v/{size}/57_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "How to do",
+      "id": 133914,
+      "title": "How to do",
+      "slug": "how-to-do",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-06-11T06:35:47.410Z",
+      "last_posted_at": "2024-06-12T11:45:56.228Z",
+      "bumped": true,
+      "bumped_at": "2024-06-12T11:45:56.228Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        },
+        {
+          "id": 269,
+          "name": "practice-assignment",
+          "slug": "practice-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 56,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 27493,
+            "username": "24f1000306",
+            "name": "Umesh Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1000306/{size}/90015_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 17654,
+            "username": "23f2000345",
+            "name": "Kshitij Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000345/{size}/84315_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Can you help me to solve this question from practice assignment?",
+      "id": 129336,
+      "title": "Can you help me to solve this question from practice assignment?",
+      "slug": "can-you-help-me-to-solve-this-question-from-practice-assignment",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-06-02T07:57:16.565Z",
+      "last_posted_at": "2024-06-02T10:00:24.850Z",
+      "bumped": true,
+      "bumped_at": "2024-06-02T10:22:19.460Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 246,
+          "name": "diploma-level",
+          "slug": "diploma-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 43,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 18833,
+            "username": "23ds2000001",
+            "name": "Prateek Sahu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds2000001/{size}/67084_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 12704,
+            "username": "22f1001128",
+            "name": "AARUSHI SINGH AHLAWAT",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1001128/{size}/143945_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Practice ass 1 q6",
+      "id": 30525,
+      "title": "Practice ass 1 q6",
+      "slug": "practice-ass-1-q6",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-01-25T18:27:24.942Z",
+      "last_posted_at": "2022-01-25T18:29:40.266Z",
+      "bumped": true,
+      "bumped_at": "2022-01-25T18:29:40.266Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 29,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7177,
+            "username": "21f2000508",
+            "name": "Bhavyasree",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000508/{size}/667_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Pa week 1",
+      "id": 67029,
+      "title": "Pa week 1",
+      "slug": "pa-week-1",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2022-10-09T03:04:32.336Z",
+      "last_posted_at": "2022-10-10T10:19:04.597Z",
+      "bumped": true,
+      "bumped_at": "2022-10-10T10:19:04.597Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        },
+        {
+          "id": 29,
+          "name": "practice-question",
+          "slug": "practice-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 58,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8840,
+            "username": "21f3003160",
+            "name": "Vikash Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3003160/{size}/83542_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 7007,
+            "username": "RAVIKANT_LALITKISHOR",
+            "name": "RAVIKANT LALITKISHORE JOSHI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ravikant_lalitkishor/{size}/43849_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 14663,
+            "username": "22ds3000116",
+            "name": "Prateeksha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22ds3000116/{size}/13064_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 802000,
+      "username": "Baskaran_Nadar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+      "created_at": "2026-07-17T15:58:28.672Z",
+      "cooked": "<h2><a name=\"p-802000-a-shorter-approach-compare-likelihoods-directly-1\" class=\"anchor\" href=\"#p-802000-a-shorter-approach-compare-likelihoods-directly-1\" aria-label=\"Heading link\"></a>A shorter approach: compare likelihoods directly</h2>\n<p>There’s a much shorter way to solve this. The trick is to <strong>compare the two likelihoods</strong> rather than compute them completely.</p>\n<p>Suppose you are told <strong>exactly 10 fives were observed</strong>. The only difference between the two hypotheses is the <strong>51st throw</strong>.</p>\n<ul>\n<li>Under <strong>50 throws</strong>, all 10 fives must occur in the first 50 throws.</li>\n<li>Under <strong>51 throws</strong>, there are two possibilities:\n<ol>\n<li>The extra (51st) throw is <strong>not</strong> a 5 (probability <span class=\"math\">5/6</span>), and the first 50 throws contain all 10 fives.</li>\n<li>The extra throw <strong>is</strong> a 5 (probability <span class=\"math\">1/6</span>), and the first 50 throws contain only 9 fives.</li>\n</ol>\n</li>\n</ul>\n<h3><a name=\"p-802000-setting-up-the-comparison-2\" class=\"anchor\" href=\"#p-802000-setting-up-the-comparison-2\" aria-label=\"Heading link\"></a>Setting up the comparison</h3>\n<p><strong>Case 1</strong> contributes:</p>\n<div class=\"math\">\n\\frac{5}{6} \\cdot P_{50}(10)\n</div>\n<p>where <span class=\"math\">P_{50}(10)</span> is the probability of getting 10 fives in 50 throws.</p>\n<p><strong>Case 2</strong> contributes:</p>\n<div class=\"math\">\n\\frac{1}{6} \\cdot P_{50}(9)\n</div>\n<h3><a name=\"p-802000-the-key-ratio-3\" class=\"anchor\" href=\"#p-802000-the-key-ratio-3\" aria-label=\"Heading link\"></a>The key ratio</h3>\n<p>Now notice:</p>\n<div class=\"math\">\n\\frac{P_{50}(9)}{P_{50}(10)} = \\frac{\\binom{50}{9}}{\\binom{50}{10}} \\cdot \\frac{(1/6)^9 (5/6)^{41}}{(1/6)^{10} (5/6)^{40}} = \\frac{10}{41} \\times 5 = \\frac{50}{41}\n</div>\n<h3><a name=\"p-802000-putting-it-together-4\" class=\"anchor\" href=\"#p-802000-putting-it-together-4\" aria-label=\"Heading link\"></a>Putting it together</h3>\n<p>Therefore:</p>\n<div class=\"math\">\nP_{51}(10) = P_{50}(10)\\left(\\frac{5}{6} + \\frac{1}{6}\\cdot\\frac{50}{41}\\right) = P_{50}(10)\\cdot\\frac{85}{82}\n</div>\n<p>So the likelihood ratio is immediately:</p>\n<div class=\"math\">\nP_{50}(10) : P_{51}(10) = 82 : 85\n</div>\n<h3><a name=\"p-802000-final-answer-5\" class=\"anchor\" href=\"#p-802000-final-answer-5\" aria-label=\"Heading link\"></a>Final answer</h3>\n<p>Since the prior probabilities are equal (fair coin):</p>\n<div class=\"math\">\nP(\\text{50 throws} \\mid Y=10) = \\frac{82}{82+85} = \\boxed{\\dfrac{82}{167}}\n</div>",
+      "post_number": 8,
+      "topic_id": 209928,
+      "url": "/t/kindly-solve-this-question/209928/8",
+      "accepter_username": "24f3004601"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 42447,
+        "username": "24f3004601",
+        "name": "Sahil kumar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 37539,
+        "username": "Baskaran_Nadar",
+        "name": "Baskaran Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      },
+      {
+        "id": 38058,
+        "username": "24f3001402",
+        "name": "Ananya",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3001402/{size}/167434_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 42447,
+      "username": "24f3004601",
+      "name": "Sahil kumar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004601/{size}/142989_2.png"
+    },
+    "last_poster": {
+      "id": 37539,
+      "username": "Baskaran_Nadar",
+      "name": "Baskaran Nadar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

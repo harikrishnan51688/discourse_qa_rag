@@ -1,0 +1,1361 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 810452,
+        "name": "Raj Mahto",
+        "username": "26f2002513",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f1d935/{size}.png",
+        "created_at": "2026-07-30T11:01:31.076Z",
+        "cooked": "<p>In the recent Week 6 Graded Assignment of “Computational Thinking”, there are some discrepancies in the answer key, specifically for Question Numbers 3 and 4.</p>\n<p>In Question Number 3, there is no error in Line-2, yet it is marked as an expected option.</p>\n<p>The Line-2 is a basic operation of appending an element to the list with explicit conversion of the single element to a list by enclosing it with square brackets. I have attached snapshots of the aforementioned.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1.png\" data-download-href=\"/uploads/short-url/tCubj3dPqG2ArswSuIvCchgqDpn.png?dl=1\" title=\"GA_6_CT_Q3\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1_2_690x388.png\" alt=\"GA_6_CT_Q3\" data-base62-sha1=\"tCubj3dPqG2ArswSuIvCchgqDpn\" width=\"690\" height=\"388\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1_2_690x388.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1_2_1035x582.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1_2_1380x776.png 2x\" data-dominant-color=\"F5F5F5\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">GA_6_CT_Q3</span><span class=\"informations\">1920×1080 247 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/7/47e525822e137ce1b34e10de9cb7509947855645.png\" data-download-href=\"/uploads/short-url/ag0QmsjTygNAiUtDSX7NObgzFpb.png?dl=1\" title=\"GA_6_CT_A3\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/7/47e525822e137ce1b34e10de9cb7509947855645_2_690x388.png\" alt=\"GA_6_CT_A3\" data-base62-sha1=\"ag0QmsjTygNAiUtDSX7NObgzFpb\" width=\"690\" height=\"388\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/7/47e525822e137ce1b34e10de9cb7509947855645_2_690x388.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/7/47e525822e137ce1b34e10de9cb7509947855645_2_1035x582.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/7/47e525822e137ce1b34e10de9cb7509947855645_2_1380x776.png 2x\" data-dominant-color=\"F6F6F5\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">GA_6_CT_A3</span><span class=\"informations\">1920×1080 218 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>In Question Number 4, there is no error in the provided pseudo-code of the test. In the answer key provided, lines 2, 7 and 16 are marked as mistakes in the code, but they are actually error-free.</p>\n<p>In Line-2, list ‘S’ is initialised correctly.</p>\n<p>In Line-7, the element ‘X.CustomerName’ is appended after being enclosed with square brackets with correct notations.</p>\n<p>In Line-16, ‘present’ is a search flag with correct boolean value of False.</p>\n<p>I have attached snapshots of the same.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/8/78b8727f60790ba28dd40bfa829416cf78702b62.png\" data-download-href=\"/uploads/short-url/hdWtjJY27rE6U68oKDrx9mRF9dg.png?dl=1\" title=\"GA_6_CT_Q4\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/8/78b8727f60790ba28dd40bfa829416cf78702b62_2_690x388.png\" alt=\"GA_6_CT_Q4\" data-base62-sha1=\"hdWtjJY27rE6U68oKDrx9mRF9dg\" width=\"690\" height=\"388\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/8/78b8727f60790ba28dd40bfa829416cf78702b62_2_690x388.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/8/78b8727f60790ba28dd40bfa829416cf78702b62_2_1035x582.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/8/78b8727f60790ba28dd40bfa829416cf78702b62_2_1380x776.png 2x\" data-dominant-color=\"F2F3F6\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">GA_6_CT_Q4</span><span class=\"informations\">1920×1080 262 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/0/904c11d543d61596436b6279bc715d6ba17ce022.png\" data-download-href=\"/uploads/short-url/kAvJwq3Fk4yKGmCUXwE9vuet32y.png?dl=1\" title=\"GA_6_CT_A4\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/0/904c11d543d61596436b6279bc715d6ba17ce022_2_690x388.png\" alt=\"GA_6_CT_A4\" data-base62-sha1=\"kAvJwq3Fk4yKGmCUXwE9vuet32y\" width=\"690\" height=\"388\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/0/904c11d543d61596436b6279bc715d6ba17ce022_2_690x388.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/0/904c11d543d61596436b6279bc715d6ba17ce022_2_1035x582.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/0/904c11d543d61596436b6279bc715d6ba17ce022_2_1380x776.png 2x\" data-dominant-color=\"F7F5F3\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">GA_6_CT_A4</span><span class=\"informations\">1920×1080 225 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Given these points, I kindly request that the answer key be reviewed and updated accordingly.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2026-07-30T11:01:31.076Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 34,
+        "readers_count": 33,
+        "score": 31.8,
+        "yours": false,
+        "topic_id": 211459,
+        "topic_slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+        "display_username": "Raj Mahto",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 63087,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/1",
+        "can_assign": false,
+        "user_cakedate": "2026-07-30",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 810523,
+        "name": "Krishna Agarwal",
+        "username": "Krishna_Agarwal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/krishna_agarwal/{size}/121461_2.png",
+        "created_at": "2026-07-30T13:53:34.544Z",
+        "cooked": "<p>I also have doubt in the same question.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2026-07-30T13:53:34.544Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 25.4,
+        "yours": false,
+        "topic_id": 211459,
+        "topic_slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+        "display_username": "Krishna Agarwal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60540,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/2",
+        "can_assign": false,
+        "user_cakedate": "2026-06-17",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 810966,
+        "name": "Ripan Das",
+        "username": "Ripan2007",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/a5b964/{size}.png",
+        "created_at": "2026-07-31T13:54:48.521Z",
+        "cooked": "<p>please take a look <a class=\"mention\" href=\"/u/manidipa2001\">@Manidipa2001</a> <a class=\"mention\" href=\"/u/pravins\">@pravins</a></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2026-07-31T13:54:48.521Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 14.6,
+        "yours": false,
+        "topic_id": 211459,
+        "topic_slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+        "display_username": "Ripan Das",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 60540,
+          "username": "Krishna_Agarwal",
+          "name": "Krishna Agarwal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/krishna_agarwal/{size}/121461_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62729,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/3",
+        "can_assign": false,
+        "user_cakedate": "2026-07-05",
+        "user_birthdate": "1904-07-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 810969,
+        "name": "Ripan Das",
+        "username": "Ripan2007",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/a5b964/{size}.png",
+        "created_at": "2026-07-31T13:56:05.353Z",
+        "cooked": "<p>Please take a look <a class=\"mention\" href=\"/u/23f2004399\">@23f2004399</a> <a class=\"mention\" href=\"/u/23f3004305\">@23f3004305</a></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2026-07-31T13:56:05.353Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 4.6,
+        "yours": false,
+        "topic_id": 211459,
+        "topic_slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+        "display_username": "Ripan Das",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62729,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/4",
+        "can_assign": false,
+        "user_cakedate": "2026-07-05",
+        "user_birthdate": "1904-07-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 811255,
+        "name": "Pravin",
+        "username": "pravins",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pravins/{size}/120348_2.png",
+        "created_at": "2026-08-01T07:58:00.909Z",
+        "cooked": "<p>Hi <a class=\"mention\" href=\"/u/ripan2007\">@Ripan2007</a></p>\n<p>Evaluation will be done as per code given in the site. We will update the GA scores accordingly to everyone</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2026-08-01T07:58:00.909Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 19.2,
+        "yours": false,
+        "topic_id": 211459,
+        "topic_slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+        "display_username": "Pravin",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 62729,
+          "username": "Ripan2007",
+          "name": "Ripan Das",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/a5b964/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 55719,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/5",
+        "can_assign": false,
+        "user_cakedate": "2025-09-27",
+        "user_birthdate": "1904-04-23",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 811476,
+        "name": "Ananya Sudarsan",
+        "username": "26f2002537",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f05b48/{size}.png",
+        "created_at": "2026-08-01T14:09:08.831Z",
+        "cooked": "<p>I checked the PDF version of the questions, and Q3 and Q4 are given differently there compared to the portal. The answers on the portal match the PDF but not the questions on screen, I think that’s where the discrepancy is</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2026-08-01T14:09:08.831Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 18.4,
+        "yours": false,
+        "topic_id": 211459,
+        "topic_slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+        "display_username": "Ananya Sudarsan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62096,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/6",
+        "can_assign": false,
+        "user_cakedate": "2026-06-24",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      810452,
+      810523,
+      810966,
+      810969,
+      811255,
+      811476
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      132
+    ],
+    [
+      3,
+      131
+    ],
+    [
+      5,
+      130
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 366,
+      "name": "term2-2026",
+      "slug": "term2-2026"
+    },
+    {
+      "id": 270,
+      "name": "graded-assignment",
+      "slug": "graded-assignment"
+    },
+    {
+      "id": 8,
+      "name": "week-6",
+      "slug": "week-6"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Discrepancy in the answer key of ga-6 ct",
+  "id": 211459,
+  "title": "Discrepancy in the answer key of ga-6 ct",
+  "posts_count": 6,
+  "created_at": "2026-07-30T11:01:30.857Z",
+  "views": 78,
+  "reply_count": 2,
+  "like_count": 4,
+  "last_posted_at": "2026-08-01T14:09:08.831Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "discrepancy-in-the-answer-key-of-ga-6-ct",
+  "category_id": 20,
+  "word_count": 286,
+  "deleted_at": null,
+  "user_id": 63087,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1_2_1024x576.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_211459",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 5,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1920,
+      "height": 1080,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 576,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf98c9a246bd22615f7b8fcb8e88b79ed63aced1_2_1024x576.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Discrepancies in Week 7 GA evaluation question no. 3 &amp; 4",
+      "id": 212291,
+      "title": "Discrepancies in Week 7 GA evaluation question no. 3 & 4",
+      "slug": "discrepancies-in-week-7-ga-evaluation-question-no-3-4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/e/4e3792175896901090292e71200e69a20885d31f_2_460x1024.jpeg",
+      "created_at": "2026-08-06T09:29:11.461Z",
+      "last_posted_at": "2026-08-06T10:40:25.069Z",
+      "bumped": true,
+      "bumped_at": "2026-08-06T10:40:25.069Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 25,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 62729,
+            "username": "Ripan2007",
+            "name": "Ripan Das",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/a5b964/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 55719,
+            "username": "pravins",
+            "name": "Pravin",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pravins/{size}/120348_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 4 GA Q7",
+      "id": 121682,
+      "title": "Week 4 GA Q7",
+      "slug": "week-4-ga-q7",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/0/60125aa00aa380429388d452b90c1093eb136b5c_2_1024x506.png",
+      "created_at": "2024-02-23T04:23:00.016Z",
+      "last_posted_at": "2024-02-24T03:24:01.341Z",
+      "bumped": true,
+      "bumped_at": "2024-02-24T03:24:01.341Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        },
+        {
+          "id": 28,
+          "name": "graded-question",
+          "slug": "graded-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 46,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 16384,
+            "username": "Bhagyesh",
+            "name": "Bhagyesh Bhardwaj",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhagyesh/{size}/56390_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 22617,
+            "username": "sonam",
+            "name": "Sonam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Error in question CT graded assignment",
+      "id": 153555,
+      "title": "Error in question CT graded assignment",
+      "slug": "error-in-question-ct-graded-assignment",
+      "posts_count": 5,
+      "reply_count": 0,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/8/88bff44e1d6b0e31c3c8b84f1a1790c288288eef_2_460x1024.jpeg",
+      "created_at": "2024-10-24T06:33:46.153Z",
+      "last_posted_at": "2024-10-24T07:28:10.702Z",
+      "bumped": true,
+      "bumped_at": "2024-10-24T07:28:10.702Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 33143,
+            "username": "Div",
+            "name": "Divyansh Singh ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/div/{size}/110645_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 16417,
+            "username": "Archit_Samvart",
+            "name": "Archit Samvart",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/archit_samvart/{size}/66772_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 30846,
+            "username": "24f2002843",
+            "name": "Loading... ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47774/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "WEEK 6 GA different questions",
+      "id": 210753,
+      "title": "WEEK 6 GA different questions",
+      "slug": "week-6-ga-different-questions",
+      "posts_count": 8,
+      "reply_count": 2,
+      "highest_post_number": 9,
+      "image_url": null,
+      "created_at": "2026-07-24T13:36:23.902Z",
+      "last_posted_at": "2026-07-27T16:57:32.054Z",
+      "bumped": true,
+      "bumped_at": "2026-07-27T16:57:32.054Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 89,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 60547,
+            "username": "26f2002681",
+            "name": "Apurva Sathish",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2002681/{size}/167940_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 60368,
+            "username": "26f2200027",
+            "name": "Pihu Srivastava",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2200027/{size}/122467_2.png",
+            "flair_name": "mg-students",
+            "flair_url": "life-ring",
+            "flair_group_id": 975,
+            "primary_group_name": "mg-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 55719,
+            "username": "pravins",
+            "name": "Pravin",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pravins/{size}/120348_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 62729,
+            "username": "Ripan2007",
+            "name": "Ripan Das",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/a5b964/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 8 graded assignment, question 4 incorrectly marked",
+      "id": 212917,
+      "title": "Week 8 graded assignment, question 4 incorrectly marked",
+      "slug": "week-8-graded-assignment-question-4-incorrectly-marked",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/0/e032c39ee1b6764a18fb7f94396b34182ecad43e.png",
+      "created_at": "2026-08-13T15:08:47.052Z",
+      "last_posted_at": "2026-08-14T11:59:19.695Z",
+      "bumped": true,
+      "bumped_at": "2026-08-14T11:59:19.695Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 53,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 3,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 60320,
+            "username": "26f2000926",
+            "name": "Elan",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/ce73a5/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 55719,
+            "username": "pravins",
+            "name": "Pravin",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pravins/{size}/120348_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 811255,
+      "username": "pravins",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pravins/{size}/120348_2.png",
+      "created_at": "2026-08-01T07:58:00.909Z",
+      "cooked": "<p>Hi <a class=\"mention\" href=\"/u/ripan2007\">@Ripan2007</a></p>\n<p>Evaluation will be done as per code given in the site. We will update the GA scores accordingly to everyone</p>",
+      "post_number": 5,
+      "topic_id": 211459,
+      "url": "/t/discrepancy-in-the-answer-key-of-ga-6-ct/211459/5"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 6,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 62729,
+        "username": "Ripan2007",
+        "name": "Ripan Das",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/a5b964/{size}.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 60540,
+        "username": "Krishna_Agarwal",
+        "name": "Krishna Agarwal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/krishna_agarwal/{size}/121461_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 62096,
+        "username": "26f2002537",
+        "name": "Ananya Sudarsan",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f05b48/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 63087,
+        "username": "26f2002513",
+        "name": "Raj Mahto",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f1d935/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 55719,
+        "username": "pravins",
+        "name": "Pravin",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pravins/{size}/120348_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      }
+    ],
+    "created_by": {
+      "id": 63087,
+      "username": "26f2002513",
+      "name": "Raj Mahto",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f1d935/{size}.png"
+    },
+    "last_poster": {
+      "id": 62096,
+      "username": "26f2002537",
+      "name": "Ananya Sudarsan",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f05b48/{size}.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1046 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 769797,
+        "name": "Ashutosh Raj",
+        "username": "25f2002636",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2002636/{size}/120226_2.png",
+        "created_at": "2026-05-12T17:24:45.957Z",
+        "cooked": "<p>My specific doubt is on the topic: Question Number : 3 Question Id : 6406532124673 , having problem in processing options correctly , Have a quick look to it .</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29.png\" data-download-href=\"/uploads/short-url/loXfVUPT6frJtt6SV9kr0abAZi9.png?dl=1\" title=\"Screenshot 2026-05-12 222116\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29_2_633x500.png\" alt=\"Screenshot 2026-05-12 222116\" data-base62-sha1=\"loXfVUPT6frJtt6SV9kr0abAZi9\" width=\"633\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29_2_633x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29.png 2x\" data-dominant-color=\"F0F1F1\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2026-05-12 222116</span><span class=\"informations\">763×602 93 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>My doubt is:</p>\n<p>I wanted clarification on the wording of the options rather than challenging the official answer.</p>\n<p>From the code, the dictionary structure is essentially:</p>\n<p>Dict = {City : {“Name”: …, “Total”: …}}</p>\n<p>and the update condition ensures that the stored entry corresponds to the minimum total for that city.</p>\n<p>My confusion arose because of the wording of the options:</p>\n<ul>\n<li>\n<p>One option stated that “each city maps to the lowest total marks scored and the corresponding student’s name.”</p>\n</li>\n<li>\n<p>Another option explicitly used the phrase “lowest total marks recorded in that city.”</p>\n</li>\n<li>\n<p>There was also a “None of these” option present.</p>\n</li>\n</ul>\n<blockquote>\n<p>My interpretation was that, in pseudocode/data-structure terminology, <strong>a key can technically map to any value unless the scope is explicitly stated</strong>. Therefore, I felt that the phrase “in that city” was important for precision, especially since another option explicitly included it.</p>\n</blockquote>\n<p>At the same time, I also noticed that the option mentioning “in that city” did not explicitly mention the student name, even though the dictionary stores both “Name” and “Total”.</p>\n<p>Because of these two factors together, I became unsure about which level of precision the question intended in interpreting the options.</p>\n<p>Could you please clarify how such options should generally be interpreted in these MCQs:</p>\n<ul>\n<li>\n<p>whether “city maps to lowest total” is automatically understood as “within that city,”</p>\n</li>\n<li>\n<p>and whether omission of some stored fields (like Name) still allows an option to be considered correct if it captures the primary property of the dictionary.</p>\n</li>\n</ul>\n<p>I am asking mainly to better understand the expected interpretation style for future questions.</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt:</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-05-12T17:30:08.391Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 13,
+        "reads": 42,
+        "readers_count": 41,
+        "score": 73.4,
+        "yours": false,
+        "topic_id": 204132,
+        "topic_slug": "end-term-an-question-3-struggling-in-option-understanding",
+        "display_username": "Ashutosh Raj",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 47874,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-an-question-3-struggling-in-option-understanding/204132/1",
+        "can_assign": false,
+        "user_cakedate": "2025-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 770032,
+        "name": "Sreejak Bhattacharjee",
+        "username": "23f3004305",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004305/{size}/152494_2.png",
+        "created_at": "2026-05-13T11:08:56.828Z",
+        "cooked": "<p>For this question option 1 is considered the correct option because it explicitly mentions that each key maps to the lowest marks obtained as well as the name of the student who has obtained it. And in option 3 the name is not mentioned.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-05-13T11:09:20.100Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 23.2,
+        "yours": false,
+        "topic_id": 204132,
+        "topic_slug": "end-term-an-question-3-struggling-in-option-understanding",
+        "display_username": "Sreejak Bhattacharjee",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25342,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-an-question-3-struggling-in-option-understanding/204132/2",
+        "can_assign": false,
+        "user_cakedate": "2024-01-19",
+        "user_birthdate": "1904-03-20",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 770050,
+        "name": "Ashutosh Raj",
+        "username": "25f2002636",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2002636/{size}/120226_2.png",
+        "created_at": "2026-05-13T11:44:15.755Z",
+        "cooked": "<p>But Sir <a class=\"mention\" href=\"/u/23f3004305\">@23f3004305</a>  , How it is understood that each city as a key storing or mapping to lowest marks in data set or  lowest mark in that city . We can store lowest score from dataset to every each key as city or town , which is not intended here but have a possibility , isn’t it? ( And I am not challenging the Answer but try to understand ).</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-05-13T11:44:53.160Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 204132,
+        "topic_slug": "end-term-an-question-3-struggling-in-option-understanding",
+        "display_username": "Ashutosh Raj",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 25342,
+          "username": "23f3004305",
+          "name": "Sreejak Bhattacharjee",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004305/{size}/152494_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 47874,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-an-question-3-struggling-in-option-understanding/204132/3",
+        "can_assign": false,
+        "user_cakedate": "2025-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 770063,
+        "name": "Sreejak Bhattacharjee",
+        "username": "23f3004305",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004305/{size}/152494_2.png",
+        "created_at": "2026-05-13T12:49:52.341Z",
+        "cooked": "<p>Yeah i am understanding your question,  but try to understand why option 3 would not be an appropritate answer at all, because the options says that the key maps to the lowest marks from that city right, so by this statement the dictionary should look something like this:<br>\n{‘Chennai’ : X} here X is just an integer which corresponds to the lowest marks obtained in that city.</p>\n<p>This beats the purpose of explaining that we are dealing with a dictionary of dictionary.</p>\n<p>And the first option is more appropriate because it explicitly mentions that we are storing the name of the student who has got that lowest marks, and the fact that we are storing the lowest marks for each city seems trivial from the statement that “Each city maps to the lowest total marks” .</p>\n<p>I completely understand your confusion but here the most important reason why option 3 is not an appropriate answer is just because of the fact that from option 3’s statement it is not clear that we are storing a dictionary of dictionary, and it seems like we are just storing the lowest total marks integer mapped to the key of each city.  And the second biggest reason is that it does not mention that we are also storing the name of the student who has obtained that lowest marks.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-05-13T12:49:52.341Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 17.6,
+        "yours": false,
+        "topic_id": 204132,
+        "topic_slug": "end-term-an-question-3-struggling-in-option-understanding",
+        "display_username": "Sreejak Bhattacharjee",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 47874,
+          "username": "25f2002636",
+          "name": "Ashutosh Raj",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2002636/{size}/120226_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25342,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-an-question-3-struggling-in-option-understanding/204132/4",
+        "can_assign": false,
+        "user_cakedate": "2024-01-19",
+        "user_birthdate": "1904-03-20",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      769797,
+      770032,
+      770050,
+      770063
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      211
+    ],
+    [
+      2,
+      210
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    },
+    {
+      "id": 122,
+      "name": "end-term-exam",
+      "slug": "end-term-exam"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "End-Term AN Question 3 , Struggling in option Understanding",
+  "id": 204132,
+  "title": "End-Term AN Question 3 , Struggling in option Understanding",
+  "posts_count": 4,
+  "created_at": "2026-05-12T17:24:45.747Z",
+  "views": 55,
+  "reply_count": 2,
+  "like_count": 2,
+  "last_posted_at": "2026-05-13T12:49:52.341Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "end-term-an-question-3-struggling-in-option-understanding",
+  "category_id": 20,
+  "word_count": 641,
+  "deleted_at": null,
+  "user_id": 47874,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_204132",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 763,
+      "height": 602,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/95ffd48f03b3ceff4fce9c8514aaffed95d62b29.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Need explanation regarding question from CT End-Term Examination",
+      "id": 172790,
+      "title": "Need explanation regarding question from CT End-Term Examination",
+      "slug": "need-explanation-regarding-question-from-ct-end-term-examination",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/4/1464ffdb0898540959d696052d7ccf2669b21371_2_1024x926.jpeg",
+      "created_at": "2025-04-16T11:23:56.634Z",
+      "last_posted_at": "2025-04-16T16:13:38.568Z",
+      "bumped": true,
+      "bumped_at": "2025-04-16T16:26:53.341Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 122,
+          "name": "end-term-exam",
+          "slug": "end-term-exam"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 46,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42583,
+            "username": "25f1000847",
+            "name": "Harshit Jain",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1000847/{size}/112311_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16417,
+            "username": "Archit_Samvart",
+            "name": "Archit Samvart",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/archit_samvart/{size}/66772_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23318,
+            "username": "23f2001123",
+            "name": "Anshu Rajbhar ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001123/{size}/110382_2.png",
+            "flair_name": "aws-activity-group",
+            "flair_group_id": 891,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Ct question",
+      "id": 124300,
+      "title": "Ct question",
+      "slug": "ct-question",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/4/84de0e3a1c1c90456615a3bd5bd39887fe3290fe.png",
+      "created_at": "2024-03-18T07:44:37.863Z",
+      "last_posted_at": "2024-03-18T08:32:21.853Z",
+      "bumped": true,
+      "bumped_at": "2024-03-18T08:32:21.853Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 31,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 28598,
+            "username": "sagnik538",
+            "name": "Sagnik Sen ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagnik538/{size}/109899_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 17736,
+            "username": "23f2000573",
+            "name": "B R GIRI SUBRAHMANYA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000573/{size}/68306_2.png",
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23292,
+            "username": "23f3001764",
+            "name": "Sahil Raj ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3001764/{size}/66764_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Logical Error in Week 7 Practice Assignment Q8",
+      "id": 171100,
+      "title": "Logical Error in Week 7 Practice Assignment Q8",
+      "slug": "logical-error-in-week-7-practice-assignment-q8",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/0/b/0bd4ea087883b1752da814ac129a2c23a1f1f5fd_2_664x1024.jpeg",
+      "created_at": "2025-03-28T08:11:16.483Z",
+      "last_posted_at": "2025-03-28T08:11:16.719Z",
+      "bumped": true,
+      "bumped_at": "2025-03-28T08:11:16.719Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 29,
+          "name": "practice-question",
+          "slug": "practice-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 16,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 41560,
+            "username": "sidra23",
+            "name": "Sidra Ahmed",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sidra23/{size}/119802_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Ct / aq 7.3 /q4",
+      "id": 168913,
+      "title": "Ct / aq 7.3 /q4",
+      "slug": "ct-aq-7-3-q4",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/a/6a121a00974fd556b4032a1dbc5085ee54744785_2_1024x526.png",
+      "created_at": "2025-03-02T04:04:23.748Z",
+      "last_posted_at": "2025-03-02T08:06:27.280Z",
+      "bumped": true,
+      "bumped_at": "2025-03-02T08:06:27.280Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 14,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 38339,
+            "username": "24f3001994",
+            "name": "Arun K",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3001994/{size}/113072_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39529,
+            "username": "Gurkirat",
+            "name": "Gurkirat Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "What D(X.city/town representing here)",
+      "id": 101050,
+      "title": "What D(X.city/town representing here)",
+      "slug": "what-d-x-city-town-representing-here",
+      "posts_count": 5,
+      "reply_count": 2,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/7/47b1737355ad91524ac95426e96f4e5d165db334.png",
+      "created_at": "2023-09-09T07:39:09.631Z",
+      "last_posted_at": "2023-09-09T15:09:36.554Z",
+      "bumped": true,
+      "bumped_at": "2023-09-09T15:09:36.554Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 188,
+          "name": "course-portal",
+          "slug": "course-portal"
+        },
+        {
+          "id": 73,
+          "name": "week7-feedback",
+          "slug": "week7-feedback"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 30,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 20944,
+            "username": "23f2001983",
+            "name": "Mayank ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001983/{size}/67099_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 19306,
+            "username": "23f2001594",
+            "name": "Gurmukh Singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001594/{size}/74826_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 18977,
+            "username": "23f2000206",
+            "name": "Diya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000206/{size}/67290_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 770063,
+      "username": "23f3004305",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004305/{size}/152494_2.png",
+      "created_at": "2026-05-13T12:49:52.341Z",
+      "cooked": "<p>Yeah i am understanding your question,  but try to understand why option 3 would not be an appropritate answer at all, because the options says that the key maps to the lowest marks from that city right, so by this statement the dictionary should look something like this:<br>\n{‘Chennai’ : X} here X is just an integer which corresponds to the lowest marks obtained in that city.</p>\n<p>This beats the purpose of explaining that we are dealing with a dictionary of dictionary.</p>\n<p>And the first option is more appropriate because it explicitly mentions that we are storing the name of the student who has got that lowest marks, and the fact that we are storing the lowest marks for each city seems trivial from the statement that “Each city maps to the lowest total marks” .</p>\n<p>I completely understand your confusion but here the most important reason why option 3 is not an appropriate answer is just because of the fact that from option 3’s statement it is not clear that we are storing a dictionary of dictionary, and it seems like we are just storing the lowest total marks integer mapped to the key of each city.  And the second biggest reason is that it does not mention that we are also storing the name of the student who has obtained that lowest marks.</p>",
+      "post_number": 4,
+      "topic_id": 204132,
+      "url": "/t/end-term-an-question-3-struggling-in-option-understanding/204132/4"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 25342,
+        "username": "23f3004305",
+        "name": "Sreejak Bhattacharjee",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004305/{size}/152494_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      },
+      {
+        "id": 47874,
+        "username": "25f2002636",
+        "name": "Ashutosh Raj",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2002636/{size}/120226_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 47874,
+      "username": "25f2002636",
+      "name": "Ashutosh Raj",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2002636/{size}/120226_2.png"
+    },
+    "last_poster": {
+      "id": 25342,
+      "username": "23f3004305",
+      "name": "Sreejak Bhattacharjee",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004305/{size}/152494_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

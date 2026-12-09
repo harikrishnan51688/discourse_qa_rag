@@ -1,0 +1,1166 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 662920,
+        "name": "Deepayan nath",
+        "username": "Deepayan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/deepayan/{size}/120089_2.png",
+        "created_at": "2025-08-11T15:17:59.029Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/4/b4a8dce39915cf57784764a31ca6ecfa021d06e6.png\" data-download-href=\"/uploads/short-url/pMbJmvYPWSmx7hr4jaqL7jOGsQK.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/4/b4a8dce39915cf57784764a31ca6ecfa021d06e6.png\" alt=\"image\" data-base62-sha1=\"pMbJmvYPWSmx7hr4jaqL7jOGsQK\" width=\"690\" height=\"155\" data-dominant-color=\"E6E6E8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">781×176 15.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Teachers, I am not able to interpret the concept of Bayesian Estimation.</p>\n<p>For example, I have taken a question from activity.</p>\n<p>here, samples are given with a fixed value of p (no issue)</p>\n<p>but, why p is shown as uniform distribution with two values and both values are represented as X1 and X2. Each of them have 1/2 chance to occur if I treat them as discrete random variable. But p is the probability.</p>\n<p>I have attended all session and asked the TAs,  but my doubt persists.</p>\n<p>So, how to interpret that ?</p>\n<p><a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a> <a class=\"mention\" href=\"/u/hermione_v\">@Hermione_V</a> <a class=\"mention\" href=\"/u/23ds1000045\">@23ds1000045</a> <a class=\"mention\" href=\"/u/swathy\">@swathy</a> <a class=\"mention\" href=\"/u/prernagupta\">@PrernaGupta</a></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2025-08-11T15:17:59.029Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 35,
+        "readers_count": 34,
+        "score": 37.0,
+        "yours": false,
+        "topic_id": 184687,
+        "topic_slug": "interpretation-for-bayesian-estimation",
+        "display_username": "Deepayan nath",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 38321,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/interpretation-for-bayesian-estimation/184687/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-25",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 662930,
+        "name": "Madhav Rimal",
+        "username": "24f3004979",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png",
+        "created_at": "2025-08-11T15:35:53.075Z",
+        "cooked": "<p>Hello friend , Btw its great to push to get answers</p>\n<p>Can you please elaborate your question a little more ,</p>\n<p>Here are some statements to interpret Bayesian Estimation ,</p>\n<p>Random variables are something else they are the one whose values cant be specified they can be anything result of entropy complications,</p>\n<p>And here in studying probability , we stay in believe that our estimations and averages met the expectations somehow near to reality , , considering a probability taking uniform values form set of values reflects that either of these could take place may be due to some factors which we dont know for now, as we have to do some calculations with them , i mean we have psudo assumptions about them and their is equal possibility from the both but random variables are something else then these ,</p>\n<p>happy reading <img src=\"https://emoji.discourse-cdn.com/google/smile.png?v=14\" title=\":smile:\" class=\"emoji\" alt=\":smile:\" loading=\"lazy\" width=\"20\" height=\"20\"> , hope something clicked</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2025-08-11T15:35:53.075Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 5.8,
+        "yours": false,
+        "topic_id": 184687,
+        "topic_slug": "interpretation-for-bayesian-estimation",
+        "display_username": "Madhav Rimal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43027,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/interpretation-for-bayesian-estimation/184687/2",
+        "can_assign": false,
+        "user_cakedate": "2025-01-11",
+        "user_birthdate": "1904-06-09",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 662936,
+        "name": "SUKANYA S",
+        "username": "23ds1000045",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+        "created_at": "2025-08-11T15:39:41.194Z",
+        "cooked": "<p>The intention of bayesian estimation is to obtain an estimate of p which is known to us.. p~Uniform{0.3,0.7} means– we already know that out of the whole interval (0,1)[as p is a probability], p is known to take only any of these 2 values <em>0.3</em> and <em>0.7</em> with equal probability(uniform).</p>\n<p>So combining the known information regarding the population parameter and the sample we obtain from the population with the said parameter we are estimating the the value..</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2025-08-11T15:39:41.194Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 20.4,
+        "yours": false,
+        "topic_id": 184687,
+        "topic_slug": "interpretation-for-bayesian-estimation",
+        "display_username": "SUKANYA S",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16603,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/interpretation-for-bayesian-estimation/184687/3",
+        "can_assign": false,
+        "user_cakedate": "2023-01-30",
+        "user_birthdate": "1904-04-28",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 664112,
+        "name": "Sneha Sarkar ",
+        "username": "Hermione_V",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hermione_v/{size}/165822_2.png",
+        "created_at": "2025-08-15T07:34:35.221Z",
+        "cooked": "<p>The <code>p</code> value which has a greater <span class=\"math\">P\\ (p\\ |\\ data)</span> will be the posterior mode. Hence, here <code>0.7</code> will be the posterior mode.<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9.png\" data-download-href=\"/uploads/short-url/uezFUAkUizEwvdGL0meptsPNZ8J.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9_2_567x500.png\" alt=\"image\" data-base62-sha1=\"uezFUAkUizEwvdGL0meptsPNZ8J\" width=\"567\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9_2_567x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9_2_850x750.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9.png 2x\" data-dominant-color=\"252423\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">963×848 60.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2025-08-15T07:34:35.221Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 4.2,
+        "yours": false,
+        "topic_id": 184687,
+        "topic_slug": "interpretation-for-bayesian-estimation",
+        "display_username": "Sneha Sarkar ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22837,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/interpretation-for-bayesian-estimation/184687/4",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "user_birthdate": "1904-03-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      662920,
+      662930,
+      662936,
+      664112
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      396
+    ],
+    [
+      4,
+      392
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Interpretation for Bayesian Estimation",
+  "id": 184687,
+  "title": "Interpretation for Bayesian Estimation",
+  "posts_count": 4,
+  "created_at": "2025-08-11T15:17:58.817Z",
+  "views": 51,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2025-08-15T07:34:35.221Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "interpretation-for-bayesian-estimation",
+  "category_id": 24,
+  "word_count": 358,
+  "deleted_at": null,
+  "user_id": 38321,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/4/b4a8dce39915cf57784764a31ca6ecfa021d06e6.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_184687",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 4,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 781,
+      "height": 176,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/4/b4a8dce39915cf57784764a31ca6ecfa021d06e6.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "AQ9.1 Question 1 Solving",
+      "id": 20646,
+      "title": "AQ9.1 Question 1 Solving",
+      "slug": "aq9-1-question-1-solving",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2021-11-10T06:16:28.798Z",
+      "last_posted_at": "2021-11-14T03:38:17.607Z",
+      "bumped": true,
+      "bumped_at": "2021-11-14T03:38:17.607Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 11,
+          "name": "week-9",
+          "slug": "week-9"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 76,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 1224,
+            "username": "siuae",
+            "name": "Srishti Iyer",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/siuae/{size}/540_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 979,
+            "username": "Rhea",
+            "name": "Rhea Agarwal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rhea/{size}/656_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Bayesian estimation doubt",
+      "id": 73054,
+      "title": "Bayesian estimation doubt",
+      "slug": "bayesian-estimation-doubt",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/9/d9044706bb54d36c02dbf56cd4e91f8ba474adc1_2_1024x576.jpeg",
+      "created_at": "2022-12-08T15:26:27.103Z",
+      "last_posted_at": "2022-12-08T16:28:40.607Z",
+      "bumped": true,
+      "bumped_at": "2022-12-08T16:28:40.607Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 12,
+          "name": "week-10",
+          "slug": "week-10"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 43,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6660,
+            "username": "21f1004240",
+            "name": "Megha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1004240/{size}/636_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 363,
+            "username": "Vijay1",
+            "name": "Vijay Srinivasan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vijay1/{size}/1264_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Bayesian estimate",
+      "id": 59295,
+      "title": "Bayesian estimate",
+      "slug": "bayesian-estimate",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/9/5/9520c9a6b2cfd1dbe97c5ad62164c6a9b402f9bf.png",
+      "created_at": "2022-07-28T09:47:22.894Z",
+      "last_posted_at": "2022-08-01T16:55:53.772Z",
+      "bumped": true,
+      "bumped_at": "2022-08-01T16:55:53.772Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 64,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 8489,
+            "username": "21f2000817",
+            "name": "Sachin Panchal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000817/{size}/14200_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 8728,
+            "username": "Srinidhi2268",
+            "name": "Srinidhi K",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/8dc957/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Statistics 2 lecture 10.5",
+      "id": 125642,
+      "title": "Statistics 2 lecture 10.5",
+      "slug": "statistics-2-lecture-10-5",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/8/c8b0b5cac7e28601a668130099839d75c7aa73ea.png",
+      "created_at": "2024-04-01T17:06:40.558Z",
+      "last_posted_at": "2024-04-01T19:26:05.417Z",
+      "bumped": true,
+      "bumped_at": "2024-04-01T19:26:05.417Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 188,
+          "name": "course-portal",
+          "slug": "course-portal"
+        },
+        {
+          "id": 218,
+          "name": "discourse-forum",
+          "slug": "discourse-forum"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 30,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 22897,
+            "username": "zeusvishnu",
+            "name": "vishnusrinivas g s",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/zeusvishnu/{size}/67182_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 16603,
+            "username": "23ds1000045",
+            "name": "SUKANYA S",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "PYQ Question :: p estimation using uniform[0,1] prior",
+      "id": 100268,
+      "title": "PYQ Question :: p estimation using uniform[0,1] prior",
+      "slug": "pyq-question-p-estimation-using-uniform-0-1-prior",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/a/1a393426374e0428dca572105a882b89e6fa8143.png",
+      "created_at": "2023-08-30T16:17:55.305Z",
+      "last_posted_at": "2023-08-31T17:30:20.974Z",
+      "bumped": true,
+      "bumped_at": "2023-08-31T17:30:20.974Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 71,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 11931,
+            "username": "Viak",
+            "name": "Vikash Yadav",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/viak/{size}/76788_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 16339,
+            "username": "HimanshuSaini",
+            "name": "Himanshu Saini",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/b5a626/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 17017,
+            "username": "22f3002771",
+            "name": "Arya Agrahari ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002771/{size}/66809_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 18128,
+            "username": "22f2001714",
+            "name": "Dibya Ranjan Sethi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001714/{size}/68031_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 664112,
+      "username": "Hermione_V",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hermione_v/{size}/165822_2.png",
+      "created_at": "2025-08-15T07:34:35.221Z",
+      "cooked": "<p>The <code>p</code> value which has a greater <span class=\"math\">P\\ (p\\ |\\ data)</span> will be the posterior mode. Hence, here <code>0.7</code> will be the posterior mode.<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9.png\" data-download-href=\"/uploads/short-url/uezFUAkUizEwvdGL0meptsPNZ8J.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9_2_567x500.png\" alt=\"image\" data-base62-sha1=\"uezFUAkUizEwvdGL0meptsPNZ8J\" width=\"567\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9_2_567x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9_2_850x750.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d3e701bc6a315303324ce2f9ff5e95f75f6303f9.png 2x\" data-dominant-color=\"252423\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">963×848 60.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+      "post_number": 4,
+      "topic_id": 184687,
+      "url": "/t/interpretation-for-bayesian-estimation/184687/4",
+      "accepter_username": "Deepayan"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 16603,
+        "username": "23ds1000045",
+        "name": "SUKANYA S",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22837,
+        "username": "Hermione_V",
+        "name": "Sneha Sarkar ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hermione_v/{size}/165822_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 38321,
+        "username": "Deepayan",
+        "name": "Deepayan nath",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/deepayan/{size}/120089_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 43027,
+        "username": "24f3004979",
+        "name": "Madhav Rimal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004979/{size}/170740_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 38321,
+      "username": "Deepayan",
+      "name": "Deepayan nath",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/deepayan/{size}/120089_2.png"
+    },
+    "last_poster": {
+      "id": 22837,
+      "username": "Hermione_V",
+      "name": "Sneha Sarkar ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hermione_v/{size}/165822_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

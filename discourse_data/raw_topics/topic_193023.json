@@ -1,0 +1,1337 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 706359,
+        "name": "Ashish Khattri",
+        "username": "25f2006002",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/{size}/119480_2.png",
+        "created_at": "2025-12-06T12:41:57.636Z",
+        "cooked": "<p>In Hypothesis testing, when we test for null hypothesis we test the z-score (or p-value) of the sample mean against the critical value (or significance) and based on that test accept or reject the null hypothesis. Now if the z-score of the sample mean is lower than the critical value we “accept” the null, otherwise we “reject” the null.</p>\n<p>Now, ironically, the higher we chose the critical value, the higher are the chances of accepting the null for any given sample mean. Of course, this ties directly with the trade-off between Type 1 and Type 2 error. as we are increasing the critical value, we are lowering the chances of Type 1 error but increasing the chances of Type 2 error.</p>\n<p>So far so good, but my discomfort lies around the terminology - i.e. using the term “ Accept the Null Hypothesis”, when p-value is higher than the significance level. Because, lower the significance level, the broader the band we create around the sample mean. So while we are sure of rejecting the alternative hypothesis, we cant be sure of accepting the null hypothesis either. Instead, should we not be saying that “ We fail to reject the null hypothesis” rather than saying we “Accept the null hypothesis”?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-12-06T12:44:36.332Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 53,
+        "readers_count": 52,
+        "score": 10.6,
+        "yours": false,
+        "topic_id": 193023,
+        "topic_slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+        "display_username": "Ashish Khattri",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50504,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/1",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 706392,
+        "name": "Baskaran Nadar",
+        "username": "Baskaran_Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "created_at": "2025-12-06T14:07:31.253Z",
+        "cooked": "<p>In statistics, we typically use the terms <strong>“reject”</strong> and <strong>“fail to reject”</strong> a hypothesis, rather than “accept.” This is because we are dealing with <strong>probabilities</strong>, and we can almost never prove a hypothesis to be true with certainty.</p>\n<p>Given the data, if we do not find convincing evidence that the observed variation is beyond what the hypothesis can explain, then we <strong>fail to reject it</strong>. This simply means:<br>\n<strong>“We do not have sufficient evidence to reject this theory — not that the theory is proven true.”</strong></p>\n<p>In other words, consider the old theory that <strong>the Earth is a sphere and the center of the solar system</strong>. It was not <em>accepted</em> — it was simply <strong>not rejected</strong>, because at the time it explained the observations better than alternative theories. As more evidence accumulated over centuries, the theory was eventually rejected and replaced.</p>\n<p>This illustrates why statisticians avoid the phrase “accept the hypothesis.”<br>\n<strong>Accepting a hypothesis gives a false sense of finality</strong> — as if the investigation is complete and no further evidence is needed. To keep the scientific process open to new data, we use only:</p>\n<ul>\n<li><strong>Reject the null hypothesis</strong>, or</li>\n<li><strong>Fail to reject the null hypothesis</strong></li>\n</ul>\n<p>This preserves the spirit of continuous inquiry and allows theories to evolve as better evidence becomes available.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-12-06T14:07:31.253Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 48,
+        "readers_count": 47,
+        "score": 29.6,
+        "yours": false,
+        "topic_id": 193023,
+        "topic_slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+        "display_username": "Baskaran Nadar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 37539,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/2",
+        "can_assign": false,
+        "user_cakedate": "2024-09-22",
+        "user_birthdate": "1904-04-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 706435,
+        "name": "Ashish Khattri",
+        "username": "25f2006002",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/{size}/119480_2.png",
+        "created_at": "2025-12-06T15:18:07.673Z",
+        "cooked": "<p>I agree with everything you have explained, sir, but I was not necessarily referring to Bayesian inference. I was actually referring to our course material on hypothesis testing, where we evaluate our belief against test samples under the constraints of cost and resources. The course material describes the test outcomes as either “rejecting the null hypothesis” or “accepting the null hypothesis.”</p>\n<p>This terminology was relevant when the material was introduced with finite discrete outcomes, a defined acceptance set, and well‑specified hypotheses for both the null and the alternative. In those cases, we could accept either the null or the alternative hypothesis based on the relative probabilities of each, which worked well for illustrative purposes.</p>\n<p>However, when the distribution is continuous and both the outcome set and the acceptance set may contain a very large number of possibilities, we approximate the sample distribution to a standard normal using the central limit theorem. We then use the standard normal distribution to define the significance and power of the test. Even in this case, the course material continues to describe the outcomes as “reject the null” or “accept the null,” even though the null is really a “band of values” that widens as the significance level decreases. This means that rejecting the null makes us increasingly confident that the null hypothesis is false as the significance level decreases. The converse, however, is not true: failing to reject the null does not imply “accepting the null,” despite what the material suggests.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-12-06T15:21:12.787Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 41,
+        "readers_count": 40,
+        "score": 13.2,
+        "yours": false,
+        "topic_id": 193023,
+        "topic_slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+        "display_username": "Ashish Khattri",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 37539,
+          "username": "Baskaran_Nadar",
+          "name": "Baskaran Nadar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50504,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/3",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 706437,
+        "name": "Baskaran Nadar",
+        "username": "Baskaran_Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "created_at": "2025-12-06T15:26:28.860Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"25f2006002\" data-post=\"3\" data-topic=\"193023\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/48/119480_2.png\" class=\"avatar\"> 25f2006002:</div>\n<blockquote>\n<p>The converse, however, is not true: failing to reject the null does not imply “accepting the null,” despite what the material suggests.</p>\n</blockquote>\n</aside>\n<p>You are absolutely correct.</p>\n<p>Those who believe there is nothing more to learn will start <strong>“accepting”</strong> a theory. Those who believe there is always more to discover will choose to <strong>“fail to reject”</strong> it.</p>\n<p>That choice reveals their mindset.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-12-06T15:26:28.860Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 40,
+        "readers_count": 39,
+        "score": 23.0,
+        "yours": false,
+        "topic_id": 193023,
+        "topic_slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+        "display_username": "Baskaran Nadar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 37539,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/4",
+        "can_assign": false,
+        "user_cakedate": "2024-09-22",
+        "user_birthdate": "1904-04-03",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 706783,
+        "name": "Harshini Sudharsan",
+        "username": "25ds3000001",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25ds3000001/{size}/112501_2.png",
+        "created_at": "2025-12-07T12:49:50.732Z",
+        "cooked": "<p>Hi, I study econometrics currently as an Econ undergrad. We are taught from the start to say “fail to reject” rather than to say that we “accept” the null.<br>\nI want to make clear a few concepts that would hopefully save you tons of time.</p>\n<p>Testing starts way before you even frame your hypotheses.<br>\nResults all behave one 2 things usually - the moments of your dataset, and the significance level you choose.</p>\n<p>We test for a case x. we usually choose a null relative to this case x.<br>\nSay I want to test if the mean is “=4”. This will always be our alternate hypothesis - what we are concerned with. My null can be anything otherwise - could be “=/ 4” , or “&gt;4” or “&lt;4”. Convention usually points to the first option</p>\n<p>Variance of data is the single infamous culprit to having errors in your testing result. Why? The statistic used has sigma in its formula - like in z.<br>\nGreater variance, the more unreliable your testing results.<br>\nThere are a number of phenomena you’ll need to understand - which I can gladly help with - like heteroscedasticity and autocorrelation that skews your hypothesis results.</p>\n<p>We make a number of errors while testing a dataset - most common is Type 2.<br>\nA Type II error in econometrics is a false negative, occurring when a statistical test fails to reject a false null hypothesis.</p>\n<p>As someone who is interested in econometrics and uses a lot of time series data, a type 2 is a usual nightmare for me.<br>\nWhy?<br>\nTesting requires as a pre requisite, a “stationary” dataset - whose moments (like mean and variance) do not change over time.</p>\n<p>I’ll attach a picture here with an example of a Type 2 error!</p>\n<p>Bottomline - first familiarize yourself with your dataset. Learn how your data behaves and test accordingly. There are a number of diagnosis tests you can use to check for any unusual (nonstationary) behaviour. I admire your thought process on the same - you’re on the right track to good research.</p>\n<p>Sorry - just a nerd for ecotrix - even thinking of making a youtube account to channel my obsession for the subject lol.</p>\n<p>Image description:<br>\nHere - b2 is our estimate for a coefficient beta2 for our regression of a dataset that unfortunately in this case had autocorrelation (the x’s that should explain y actually explain each other as well - in Math2 - we learnt this as “linear dependence” - indeterminate answer through normal OLS. The autocorrelation had increased the variance - and what should have ideally been a “significant” value (alt hypothesis cannot be rejected) under GLS has unfortunately thrown a false negative in normal OLS - had the tester been unaware - they would have used erroneous test result for their work!<br>\nIn such cases where OLS (ordinary least squares) does not work, we use GLS (generalized least squares)<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/a/4ac03c39623029e0cebc116716c9e964792f819d.png\" data-download-href=\"/uploads/short-url/aFhc5ldKDEi8sEOizyo9kbTogeF.png?dl=1\" title=\"\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/a/4ac03c39623029e0cebc116716c9e964792f819d.png\" alt=\"\" data-base62-sha1=\"aFhc5ldKDEi8sEOizyo9kbTogeF\" width=\"689\" height=\"358\" role=\"presentation\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\"></span><span class=\"informations\">689×358 15.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-12-07T12:49:50.732Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 25,
+        "readers_count": 24,
+        "score": 70.0,
+        "yours": false,
+        "topic_id": 193023,
+        "topic_slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+        "display_username": "Harshini Sudharsan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 4,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 52933,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/5",
+        "can_assign": false,
+        "user_cakedate": "2025-09-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 4
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 4,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 706952,
+        "name": "Ashish Khattri",
+        "username": "25f2006002",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/{size}/119480_2.png",
+        "created_at": "2025-12-07T17:31:04.378Z",
+        "cooked": "<p>Hi Harshini,</p>\n<p>Thank you for your detailed reply. You actually addressed much more than the point I raised. While I am familiar with issues like heteroscedasticity, multicollinearity, and stationarity, we have not yet covered these topics in the Stats-2 course. I especially appreciated your clarification that “failing to reject the null” is the more appropriate terminology than “accepting the null.” It also makes sense to frame the null hypothesis as something to be disproved, since hypothesis tests are designed to reject it when evidence is sufficient. Otherwise, a test that merely “fails to reject” can feel less conclusive in practice.</p>\n<p>Thank you again for the thoughtful response. I’ll be sure to connect with you if I have further doubts!</p>\n<p>Best,</p>\n<p>Ashish</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2025-12-07T17:31:04.378Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 19.0,
+        "yours": false,
+        "topic_id": 193023,
+        "topic_slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+        "display_username": "Ashish Khattri",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 52933,
+          "username": "25ds3000001",
+          "name": "Harshini Sudharsan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25ds3000001/{size}/112501_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50504,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/6",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      706359,
+      706392,
+      706435,
+      706437,
+      706783,
+      706952
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      279
+    ],
+    [
+      5,
+      278
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 341,
+      "name": "term2-2025",
+      "slug": "term2-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Hypothesis Testing: Accepting Null Vs. Failing to Reject Null?",
+  "id": 193023,
+  "title": "Hypothesis Testing: Accepting Null Vs. Failing to Reject Null?",
+  "posts_count": 6,
+  "created_at": "2025-12-06T12:41:57.492Z",
+  "views": 81,
+  "reply_count": 3,
+  "like_count": 7,
+  "last_posted_at": "2025-12-07T17:31:04.378Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "hypothesis-testing-accepting-null-vs-failing-to-reject-null",
+  "category_id": 24,
+  "word_count": 1334,
+  "deleted_at": null,
+  "user_id": 50504,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_193023",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Question 297 End Term Failing to Reject NULL Hypothesis =/ Accepting NULL Hypothesis",
+      "id": 73545,
+      "title": "Question 297 End Term Failing to Reject NULL Hypothesis =/ Accepting NULL Hypothesis",
+      "slug": "question-297-end-term-failing-to-reject-null-hypothesis-accepting-null-hypothesis",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/0/80eb8c65e232b7618ef3ca449a432be02467d79a.png",
+      "created_at": "2022-12-13T03:28:11.939Z",
+      "last_posted_at": "2022-12-14T17:13:42.446Z",
+      "bumped": true,
+      "bumped_at": "2022-12-14T17:13:42.446Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 6,
+      "views": 117,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 5459,
+            "username": "SaiShyam",
+            "name": "Sai Shyam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/saishyam/{size}/4431_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster, Accepted Answer",
+          "user": {
+            "id": 529,
+            "username": "biswasabhik999",
+            "name": "Abhik Biswas",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/biswasabhik999/{size}/169_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6323,
+            "username": "21f2000436",
+            "name": "Arya Bhattacharyya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000436/{size}/171_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6144,
+            "username": "Milo",
+            "name": "Dr. Malolan Sundararaman",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/milo/{size}/7889_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats2-Week11-AQ11.1",
+      "id": 158656,
+      "title": "Stats2-Week11-AQ11.1",
+      "slug": "stats2-week11-aq11-1",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/3/e3af9cce524565693894e30afd5c049238009843_2_1024x576.jpeg",
+      "created_at": "2024-12-10T17:54:20.009Z",
+      "last_posted_at": "2024-12-13T16:35:31.798Z",
+      "bumped": true,
+      "bumped_at": "2024-12-13T16:35:31.798Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 339,
+          "name": "term3-2024",
+          "slug": "term3-2024"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 31,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 25608,
+            "username": "23f3004014",
+            "name": "Prasad (Chopperla Venkata Satya Prasada Babu)",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004014/{size}/77325_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 36215,
+            "username": "S.Vignesh",
+            "name": "S.Vignesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/s.vignesh/{size}/110831_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Clarification on Normality Test Logic (Q16 - p-value interpretation)",
+      "id": 198225,
+      "title": "Clarification on Normality Test Logic (Q16 - p-value interpretation)",
+      "slug": "clarification-on-normality-test-logic-q16-p-value-interpretation",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/7/570070624d4befef903bad3e987ee4ac580cd7d8.jpeg",
+      "created_at": "2026-03-10T09:39:37.497Z",
+      "last_posted_at": "2026-03-10T14:16:49.034Z",
+      "bumped": true,
+      "bumped_at": "2026-03-10T14:16:49.034Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 365,
+          "name": "term1-2026",
+          "slug": "term1-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 33,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 17291,
+            "username": "23f2000539",
+            "name": "~",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000539/{size}/157092_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 15517,
+            "username": "23f1000318",
+            "name": "Asit Kumar Nayak ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000318/{size}/132746_2.png",
+            "flair_name": "moderator_CourseTA",
+            "flair_url": "handshake-angle",
+            "flair_group_id": 232,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Mock 4 1-2-2026 Q48 - Can&rsquo;t reject the alternate hypothesis",
+      "id": 195570,
+      "title": "Mock 4 1-2-2026 Q48 - Can't reject the alternate hypothesis",
+      "slug": "mock-4-1-2-2026-q48-cant-reject-the-alternate-hypothesis",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6a42d99470c1fd1c58e873507f8e74dc861120b_2_1024x572.png",
+      "created_at": "2026-02-05T08:44:36.544Z",
+      "last_posted_at": "2026-02-05T08:44:36.601Z",
+      "bumped": true,
+      "bumped_at": "2026-02-05T08:44:36.601Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 344,
+          "name": "gate-probability-statistics",
+          "slug": "gate-probability-statistics"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 35,
+      "category_id": 98,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 11530,
+            "username": "21f3001724",
+            "name": "Yazad Pardiwala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001724/{size}/132427_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Clarification regarding accepting and rejecting",
+      "id": 100376,
+      "title": "Clarification regarding accepting and rejecting",
+      "slug": "clarification-regarding-accepting-and-rejecting",
+      "posts_count": 10,
+      "reply_count": 7,
+      "highest_post_number": 10,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/b/8bfe605e4d6057f31590959339d1b57c8cba38ee_2_1024x576.jpeg",
+      "created_at": "2023-08-31T14:08:33.534Z",
+      "last_posted_at": "2023-08-31T17:09:04.180Z",
+      "bumped": true,
+      "bumped_at": "2023-08-31T17:09:04.180Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 14,
+          "name": "week-12",
+          "slug": "week-12"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 48,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 8030,
+            "username": "22f1000292",
+            "name": "SWAMINATHAN M",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1000292/{size}/12886_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18128,
+            "username": "22f2001714",
+            "name": "Dibya Ranjan Sethi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001714/{size}/68031_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 706783,
+      "username": "25ds3000001",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25ds3000001/{size}/112501_2.png",
+      "created_at": "2025-12-07T12:49:50.732Z",
+      "cooked": "<p>Hi, I study econometrics currently as an Econ undergrad. We are taught from the start to say “fail to reject” rather than to say that we “accept” the null.<br>\nI want to make clear a few concepts that would hopefully save you tons of time.</p>\n<p>Testing starts way before you even frame your hypotheses.<br>\nResults all behave one 2 things usually - the moments of your dataset, and the significance level you choose.</p>\n<p>We test for a case x. we usually choose a null relative to this case x.<br>\nSay I want to test if the mean is “=4”. This will always be our alternate hypothesis - what we are concerned with. My null can be anything otherwise - could be “=/ 4” , or “&gt;4” or “&lt;4”. Convention usually points to the first option</p>\n<p>Variance of data is the single infamous culprit to having errors in your testing result. Why? The statistic used has sigma in its formula - like in z.<br>\nGreater variance, the more unreliable your testing results.<br>\nThere are a number of phenomena you’ll need to understand - which I can gladly help with - like heteroscedasticity and autocorrelation that skews your hypothesis results.</p>\n<p>We make a number of errors while testing a dataset - most common is Type 2.<br>\nA Type II error in econometrics is a false negative, occurring when a statistical test fails to reject a false null hypothesis.</p>\n<p>As someone who is interested in econometrics and uses a lot of time series data, a type 2 is a usual nightmare for me.<br>\nWhy?<br>\nTesting requires as a pre requisite, a “stationary” dataset - whose moments (like mean and variance) do not change over time.</p>\n<p>I’ll attach a picture here with an example of a Type 2 error!</p>\n<p>Bottomline - first familiarize yourself with your dataset. Learn how your data behaves and test accordingly. There are a number of diagnosis tests you can use to check for any unusual (nonstationary) behaviour. I admire your thought process on the same - you’re on the right track to good research.</p>\n<p>Sorry - just a nerd for ecotrix - even thinking of making a youtube account to channel my obsession for the subject lol.</p>\n<p>Image description:<br>\nHere - b2 is our estimate for a coefficient beta2 for our regression of a dataset that unfortunately in this case had autocorrelation (the x’s that should explain y actually explain each other as well - in Math2 - we learnt this as “linear dependence” - indeterminate answer through normal OLS. The autocorrelation had increased the variance - and what should have ideally been a “significant” value (alt hypothesis cannot be rejected) under GLS has unfortunately thrown a false negative in normal OLS - had the tester been unaware - they would have used erroneous test result for their work!<br>\nIn such cases where OLS (ordinary least squares) does not work, we use GLS (generalized least squares)<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/a/4ac03c39623029e0cebc116716c9e964792f819d.png\" data-download-href=\"/uploads/short-url/aFhc5ldKDEi8sEOizyo9kbTogeF.png?dl=1\" title=\"\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/a/4ac03c39623029e0cebc116716c9e964792f819d.png\" alt=\"\" data-base62-sha1=\"aFhc5ldKDEi8sEOizyo9kbTogeF\" width=\"689\" height=\"358\" role=\"presentation\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\"></span><span class=\"informations\">689×358 15.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+      "post_number": 5,
+      "topic_id": 193023,
+      "url": "/t/hypothesis-testing-accepting-null-vs-failing-to-reject-null/193023/5",
+      "accepter_username": "25f2006002"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 50504,
+        "username": "25f2006002",
+        "name": "Ashish Khattri",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/{size}/119480_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 37539,
+        "username": "Baskaran_Nadar",
+        "name": "Baskaran Nadar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/baskaran_nadar/{size}/150150_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      },
+      {
+        "id": 52933,
+        "username": "25ds3000001",
+        "name": "Harshini Sudharsan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25ds3000001/{size}/112501_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 50504,
+      "username": "25f2006002",
+      "name": "Ashish Khattri",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/{size}/119480_2.png"
+    },
+    "last_poster": {
+      "id": 50504,
+      "username": "25f2006002",
+      "name": "Ashish Khattri",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2006002/{size}/119480_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

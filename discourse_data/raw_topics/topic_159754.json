@@ -1,0 +1,1251 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 569461,
+        "name": "Spandanjit Mondal",
+        "username": "spandanjit2005",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/spandanjit2005/{size}/118318_2.png",
+        "created_at": "2024-12-20T09:24:00.544Z",
+        "cooked": "<p>What the title says. It’d be easier doing the final prep for the exam when we have the formula sheet to refer to before the exam.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-12-20T09:24:00.544Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 5,
+        "reads": 103,
+        "readers_count": 102,
+        "score": 60.6,
+        "yours": false,
+        "topic_id": 159754,
+        "topic_slug": "can-we-get-the-end-term-formula-sheet-for-statistics",
+        "display_username": "Spandanjit Mondal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36914,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-we-get-the-end-term-formula-sheet-for-statistics/159754/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 569496,
+        "name": "MADHAVAN R MOHAN",
+        "username": "22f3000983",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3000983/{size}/97294_2.png",
+        "created_at": "2024-12-20T10:15:38.181Z",
+        "cooked": "<p>You can find the link below:</p>\n<p><a href=\"https://drive.google.com/file/d/1nYPidYn7zCfyv5Fbmuhvv4SIvR5I5xzc\" rel=\"noopener nofollow ugc\">Statistics II End-Term Formula Sheet</a></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-12-20T10:15:38.181Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 98,
+        "readers_count": 97,
+        "score": 79.6,
+        "yours": false,
+        "topic_id": 159754,
+        "topic_slug": "can-we-get-the-end-term-formula-sheet-for-statistics",
+        "display_username": "MADHAVAN R MOHAN",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/file/d/1nYPidYn7zCfyv5Fbmuhvv4SIvR5I5xzc",
+            "internal": false,
+            "reflection": false,
+            "title": "Formula file end term.pdf - Google Drive",
+            "clicks": 39
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 4,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 15764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-we-get-the-end-term-formula-sheet-for-statistics/159754/2",
+        "can_assign": false,
+        "user_cakedate": "2023-01-25",
+        "user_birthdate": "1904-09-09",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 3
+          },
+          {
+            "id": "clap",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 4,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 613662,
+        "name": "Lakshya Pandey",
+        "username": "Lakshya_p",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lakshya_p/{size}/111774_2.png",
+        "created_at": "2025-03-30T18:35:03.174Z",
+        "cooked": "<p>will this be given in the end term exam like we got in quiz 1 and quiz 2<br>\n??</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2025-03-30T18:35:03.174Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 39,
+        "readers_count": 38,
+        "score": 12.8,
+        "yours": false,
+        "topic_id": 159754,
+        "topic_slug": "can-we-get-the-end-term-formula-sheet-for-statistics",
+        "display_username": "Lakshya Pandey",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 37173,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-we-get-the-end-term-formula-sheet-for-statistics/159754/3",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 613854,
+        "name": "Sujal Raj Pradhan",
+        "username": "23f2004759",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+        "created_at": "2025-03-31T11:11:52.456Z",
+        "cooked": "<p>Yes,<br>\nThe formula sheet will be given.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2025-03-31T11:11:52.456Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 5.4,
+        "yours": false,
+        "topic_id": 159754,
+        "topic_slug": "can-we-get-the-end-term-formula-sheet-for-statistics",
+        "display_username": "Sujal Raj Pradhan",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "reply_to_user": {
+          "id": 37173,
+          "username": "Lakshya_p",
+          "name": "Lakshya Pandey",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lakshya_p/{size}/111774_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22623,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/can-we-get-the-end-term-formula-sheet-for-statistics/159754/4",
+        "can_assign": false,
+        "user_cakedate": "2023-09-25",
+        "user_birthdate": "1904-11-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      569461,
+      569496,
+      613662,
+      613854
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      630
+    ],
+    [
+      3,
+      530
+    ],
+    [
+      4,
+      529
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 44,
+      "name": "extra-resources",
+      "slug": "extra-resources"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Can we get the End term formula sheet for statistics?",
+  "id": 159754,
+  "title": "Can we get the End term formula sheet for statistics?",
+  "posts_count": 4,
+  "created_at": "2024-12-20T09:24:00.384Z",
+  "views": 126,
+  "reply_count": 1,
+  "like_count": 5,
+  "last_posted_at": "2025-03-31T11:11:52.456Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "can-we-get-the-end-term-formula-sheet-for-statistics",
+  "category_id": 24,
+  "word_count": 71,
+  "deleted_at": null,
+  "user_id": 36914,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_159754",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 4,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Formula sheet in end term exam",
+      "id": 100672,
+      "title": "Formula sheet in end term exam",
+      "slug": "formula-sheet-in-end-term-exam",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-09-02T13:52:40.222Z",
+      "last_posted_at": "2023-09-02T13:57:57.003Z",
+      "bumped": true,
+      "bumped_at": "2023-09-02T13:57:57.003Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 122,
+          "name": "end-term-exam",
+          "slug": "end-term-exam"
+        },
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 80,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7159,
+            "username": "Sanyukta",
+            "name": "Sanyukta Bhandari ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sanyukta/{size}/116_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 18128,
+            "username": "22f2001714",
+            "name": "Dibya Ranjan Sethi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001714/{size}/68031_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Related end term exam",
+      "id": 112405,
+      "title": "Related end term exam",
+      "slug": "related-end-term-exam",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-12-18T08:25:34.825Z",
+      "last_posted_at": "2023-12-18T09:12:42.427Z",
+      "bumped": true,
+      "bumped_at": "2023-12-18T09:12:42.427Z",
+      "archetype": "regular",
+      "unseen": false,
+      "last_read_post_number": 1,
+      "unread": 0,
+      "new_posts": 0,
+      "unread_posts": 0,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "notification_level": 1,
+      "bookmarked": false,
+      "liked": false,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        },
+        {
+          "id": 24,
+          "name": "guidelines",
+          "slug": "guidelines"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 45,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 23632,
+            "username": "23ds3000232",
+            "name": "Devesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds3000232/{size}/70467_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Best Wishes for End Term (Final) Exam",
+      "id": 127641,
+      "title": "Best Wishes for End Term (Final) Exam",
+      "slug": "best-wishes-for-end-term-final-exam",
+      "posts_count": 7,
+      "reply_count": 2,
+      "highest_post_number": 8,
+      "image_url": null,
+      "created_at": "2024-04-26T17:37:11.800Z",
+      "last_posted_at": "2024-04-28T03:43:32.689Z",
+      "bumped": true,
+      "bumped_at": "2024-04-28T03:43:32.689Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 122,
+          "name": "end-term-exam",
+          "slug": "end-term-exam"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 16,
+      "views": 162,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 8,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 27146,
+            "username": "24ds1000052",
+            "name": "Vidyesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds1000052/{size}/66882_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 22897,
+            "username": "zeusvishnu",
+            "name": "vishnusrinivas g s",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/zeusvishnu/{size}/67182_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 24869,
+            "username": "tajamul_tahseen",
+            "name": "Tajamul Tahseen ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/tajamul_tahseen/{size}/133553_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15965,
+            "username": "prasi",
+            "name": "Prasidha ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prasi/{size}/97280_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Will Formula sheet pe provided in ENDTERM exam also Like QUIZ 2?",
+      "id": 60125,
+      "title": "Will Formula sheet pe provided in ENDTERM exam also Like QUIZ 2?",
+      "slug": "will-formula-sheet-pe-provided-in-endterm-exam-also-like-quiz-2",
+      "posts_count": 6,
+      "reply_count": 1,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2022-08-03T11:09:55.042Z",
+      "last_posted_at": "2023-08-27T12:14:09.096Z",
+      "bumped": true,
+      "bumped_at": "2023-08-27T12:14:09.096Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 24,
+          "name": "guidelines",
+          "slug": "guidelines"
+        },
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 133,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6761,
+            "username": "heyiamnakul",
+            "name": "Nakul Srivastava",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/heyiamnakul/{size}/13011_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6563,
+            "username": "21f3000759",
+            "name": "Swati Jain",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000759/{size}/23528_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7689,
+            "username": "21f2000766",
+            "name": "Kanishka Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000766/{size}/792_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 18463,
+            "username": "bracket",
+            "name": "Umangbansal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bracket/{size}/69606_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 13688,
+            "username": "21f3002219",
+            "name": "srinivas",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002219/{size}/109573_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Provision of formula in End Term",
+      "id": 144120,
+      "title": "Provision of formula in End Term",
+      "slug": "provision-of-formula-in-end-term",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2024-08-27T07:07:12.361Z",
+      "last_posted_at": "2024-08-27T08:45:22.097Z",
+      "bumped": true,
+      "bumped_at": "2024-08-27T08:45:22.097Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 58,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 34994,
+            "username": "24f1002390",
+            "name": "Kathan Desai",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002390/{size}/110892_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 34417,
+            "username": "24F1002229",
+            "name": "Palak Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002229/{size}/67178_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 569496,
+      "username": "22f3000983",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3000983/{size}/97294_2.png",
+      "created_at": "2024-12-20T10:15:38.181Z",
+      "cooked": "<p>You can find the link below:</p>\n<p><a href=\"https://drive.google.com/file/d/1nYPidYn7zCfyv5Fbmuhvv4SIvR5I5xzc\" rel=\"noopener nofollow ugc\">Statistics II End-Term Formula Sheet</a></p>",
+      "post_number": 2,
+      "topic_id": 159754,
+      "url": "/t/can-we-get-the-end-term-formula-sheet-for-statistics/159754/2",
+      "accepter_username": "spandanjit2005"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 15764,
+        "username": "22f3000983",
+        "name": "MADHAVAN R MOHAN",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3000983/{size}/97294_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 36914,
+        "username": "spandanjit2005",
+        "name": "Spandanjit Mondal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/spandanjit2005/{size}/118318_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22623,
+        "username": "23f2004759",
+        "name": "Sujal Raj Pradhan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      },
+      {
+        "id": 37173,
+        "username": "Lakshya_p",
+        "name": "Lakshya Pandey",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lakshya_p/{size}/111774_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 36914,
+      "username": "spandanjit2005",
+      "name": "Spandanjit Mondal",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/spandanjit2005/{size}/118318_2.png"
+    },
+    "last_poster": {
+      "id": 22623,
+      "username": "23f2004759",
+      "name": "Sujal Raj Pradhan",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png"
+    },
+    "links": [
+      {
+        "url": "https://drive.google.com/file/d/1nYPidYn7zCfyv5Fbmuhvv4SIvR5I5xzc",
+        "title": "Formula file end term.pdf - Google Drive",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 39,
+        "user_id": 15764,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

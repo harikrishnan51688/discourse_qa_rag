@@ -1,0 +1,990 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 519035,
+        "name": "Lahari Basak",
+        "username": "lahar.bsdatasc",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png",
+        "created_at": "2024-08-27T16:15:44.775Z",
+        "cooked": "<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/8/f8a66384765cddfb7e9cadca7361a5f5522c6bfb.png\" alt=\"CT PYQ\" data-base62-sha1=\"ztETJnFuw4m96UCWvvkXrQOYWJJ\" width=\"611\" height=\"132\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/3/e3671266c382dcc29675f5b933dfdf629c0311db.png\" data-download-href=\"/uploads/short-url/wrHdpmZNRuihIH3UtEUEF2zyAOf.png?dl=1\" title=\"CT PYQi\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/3/e3671266c382dcc29675f5b933dfdf629c0311db_2_493x500.png\" alt=\"CT PYQi\" data-base62-sha1=\"wrHdpmZNRuihIH3UtEUEF2zyAOf\" width=\"493\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/3/e3671266c382dcc29675f5b933dfdf629c0311db_2_493x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/3/e3671266c382dcc29675f5b933dfdf629c0311db.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/3/e3671266c382dcc29675f5b933dfdf629c0311db.png 2x\" data-dominant-color=\"EDEDED\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">CT PYQi</span><span class=\"informations\">570×578 131 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>My doubt is: Someone plz explain why line 21 is incorrect?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-08-27T16:15:44.775Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 5.8,
+        "yours": false,
+        "topic_id": 144183,
+        "topic_slug": "doubt-in-ct-pyq",
+        "display_username": "Lahari Basak",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32728,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-pyq/144183/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 519267,
+        "name": "Vishal Choudhury",
+        "username": "Vishal_Choudhury09",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png",
+        "created_at": "2024-08-28T11:37:34.514Z",
+        "cooked": "<p>Kindly mention all the options in the question</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-08-28T11:37:34.514Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 18,
+        "readers_count": 17,
+        "score": 8.6,
+        "yours": false,
+        "topic_id": 144183,
+        "topic_slug": "doubt-in-ct-pyq",
+        "display_username": "Vishal Choudhury",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 27685,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-pyq/144183/2",
+        "can_assign": false,
+        "user_cakedate": "2024-02-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 519284,
+        "name": "Lahari Basak",
+        "username": "lahar.bsdatasc",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png",
+        "created_at": "2024-08-28T12:47:52.427Z",
+        "cooked": "<p>1.line 2<br>\n2.line 5<br>\n3.line 15<br>\n4.line 16<br>\n5.line 21<br>\n6.line 22<br>\nIts a multiple select Q</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-08-28T12:47:52.427Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 144183,
+        "topic_slug": "doubt-in-ct-pyq",
+        "display_username": "Lahari Basak",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 27685,
+          "username": "Vishal_Choudhury09",
+          "name": "Vishal Choudhury",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32728,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-pyq/144183/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 519322,
+        "name": "Vishal Choudhury",
+        "username": "Vishal_Choudhury09",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png",
+        "created_at": "2024-08-28T14:29:10.787Z",
+        "cooked": "<p>Line 5 is incorrect  CORRECTION : if(iskey(A, X.ShopName)){<br>\nLine 21 is definitely incorrect CORRECTION : if(not member(<strong>D[Y.Shopname]</strong>, Z.Category)){<br>\nThe above line will enable the Z.Category to be fed into the category of Y.Shopname under dictionary D making line 22 sensible.<br>\nFeel free to ask in case of confusion!<br>\nThanks…!</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-08-28T14:29:10.787Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 2.6,
+        "yours": false,
+        "topic_id": 144183,
+        "topic_slug": "doubt-in-ct-pyq",
+        "display_username": "Vishal Choudhury",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 32728,
+          "username": "lahar.bsdatasc",
+          "name": "Lahari Basak",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 27685,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-pyq/144183/5",
+        "can_assign": false,
+        "user_cakedate": "2024-02-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      519035,
+      519267,
+      519284,
+      519322
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      834
+    ],
+    [
+      2,
+      833
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in ct pyq",
+  "id": 144183,
+  "title": "Doubt in ct pyq",
+  "posts_count": 4,
+  "created_at": "2024-08-27T16:15:44.546Z",
+  "views": 35,
+  "reply_count": 3,
+  "like_count": 0,
+  "last_posted_at": "2024-08-28T14:29:10.787Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-ct-pyq",
+  "category_id": 20,
+  "word_count": 111,
+  "deleted_at": null,
+  "user_id": 32728,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/8/f8a66384765cddfb7e9cadca7361a5f5522c6bfb.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_144183",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 5,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 611,
+      "height": 132,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/8/f8a66384765cddfb7e9cadca7361a5f5522c6bfb.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in PYQ of C.T Quiz",
+      "id": 170326,
+      "title": "Doubt in PYQ of C.T Quiz",
+      "slug": "doubt-in-pyq-of-c-t-quiz",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/0/905a424b622ad56ad5162be12120498802763b18_2_968x1024.jpeg",
+      "created_at": "2025-03-18T03:17:30.938Z",
+      "last_posted_at": "2025-03-18T03:38:19.901Z",
+      "bumped": true,
+      "bumped_at": "2025-03-18T03:38:19.901Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 340,
+          "name": "term1-2025",
+          "slug": "term1-2025"
+        },
+        {
+          "id": 292,
+          "name": "previous-quiz",
+          "slug": "previous-quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 40400,
+            "username": "Ved_2016",
+            "name": "Ved Kulkarni ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ved_2016/{size}/120371_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Clarification of the correct options in the answer key of quiz 2",
+      "id": 192111,
+      "title": "Clarification of the correct options in the answer key of quiz 2",
+      "slug": "clarification-of-the-correct-options-in-the-answer-key-of-quiz-2",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2025-11-24T13:20:59.359Z",
+      "last_posted_at": "2025-11-25T06:58:49.739Z",
+      "bumped": true,
+      "bumped_at": "2025-11-25T06:58:49.739Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 41,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 52013,
+            "username": "anugrah_kaushik",
+            "name": "Anugrah Kaushik",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anugrah_kaushik/{size}/119416_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 21643,
+            "username": "23f2004399",
+            "name": "Devanshu Bhatnagar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Could not understand the procedure update dict and how line 21 is incorrect conditional statement",
+      "id": 127778,
+      "title": "Could not understand the procedure update dict and how line 21 is incorrect conditional statement",
+      "slug": "could-not-understand-the-procedure-update-dict-and-how-line-21-is-incorrect-conditional-statement",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/0/e07d43bce4ddb13e8092a4d5e640c915407e3a93_2_460x1024.jpeg",
+      "created_at": "2024-04-27T17:28:16.240Z",
+      "last_posted_at": "2024-04-27T17:28:16.405Z",
+      "bumped": true,
+      "bumped_at": "2024-04-27T17:28:16.405Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 31,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 24933,
+            "username": "23f3004221",
+            "name": "Akshansh Aryan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004221/{size}/66730_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Ct / aq 7.3 /q4",
+      "id": 168913,
+      "title": "Ct / aq 7.3 /q4",
+      "slug": "ct-aq-7-3-q4",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/a/6a121a00974fd556b4032a1dbc5085ee54744785_2_1024x526.png",
+      "created_at": "2025-03-02T04:04:23.748Z",
+      "last_posted_at": "2025-03-02T08:06:27.280Z",
+      "bumped": true,
+      "bumped_at": "2025-03-02T08:06:27.280Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 14,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 38339,
+            "username": "24f3001994",
+            "name": "Arun K",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3001994/{size}/113072_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39529,
+            "username": "Gurkirat",
+            "name": "Gurkirat Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "GA8 Q4 doubt?",
+      "id": 141758,
+      "title": "GA8 Q4 doubt?",
+      "slug": "ga8-q4-doubt",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/c/ec5e56a92ee76b1c88142d8513e27afda729e03c_2_1024x576.png",
+      "created_at": "2024-08-01T03:36:57.533Z",
+      "last_posted_at": "2024-08-01T06:04:11.402Z",
+      "bumped": true,
+      "bumped_at": "2024-08-01T06:04:11.402Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 32822,
+            "username": "resonance",
+            "name": "PUSHKAR C",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/8dc957/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 34764,
+            "username": "24f2004399",
+            "name": "Shreeya Tapaswi ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 519322,
+      "username": "Vishal_Choudhury09",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png",
+      "created_at": "2024-08-28T14:29:10.787Z",
+      "cooked": "<p>Line 5 is incorrect  CORRECTION : if(iskey(A, X.ShopName)){<br>\nLine 21 is definitely incorrect CORRECTION : if(not member(<strong>D[Y.Shopname]</strong>, Z.Category)){<br>\nThe above line will enable the Z.Category to be fed into the category of Y.Shopname under dictionary D making line 22 sensible.<br>\nFeel free to ask in case of confusion!<br>\nThanks…!</p>",
+      "post_number": 5,
+      "topic_id": 144183,
+      "url": "/t/doubt-in-ct-pyq/144183/5"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 32728,
+        "username": "lahar.bsdatasc",
+        "name": "Lahari Basak",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 27685,
+        "username": "Vishal_Choudhury09",
+        "name": "Vishal Choudhury",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 32728,
+      "username": "lahar.bsdatasc",
+      "name": "Lahari Basak",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/l/838e76/{size}.png"
+    },
+    "last_poster": {
+      "id": 27685,
+      "username": "Vishal_Choudhury09",
+      "name": "Vishal Choudhury",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

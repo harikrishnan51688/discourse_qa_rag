@@ -1,0 +1,779 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 729025,
+        "name": "SAGAR RAJ",
+        "username": "Sagar25",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagar25/{size}/119282_2.png",
+        "created_at": "2026-02-23T15:14:27.569Z",
+        "cooked": "<p>My specific doubt is on the topic: pls send pdf instructor session</p>\n<p>My doubt is:  pls send pdf instructor session</p>\n<hr>\n<p>Recommended: <a class=\"mention\" href=\"/u/manidipa2001\">@Manidipa2001</a><br>\nMention what you have done till now to find clarification on the doubt:</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2026-02-24T08:28:46.321Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 7.2,
+        "yours": false,
+        "topic_id": 197067,
+        "topic_slug": "pls-send-pdf-instructor-session",
+        "display_username": "SAGAR RAJ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 48055,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/pls-send-pdf-instructor-session/197067/1",
+        "can_assign": false,
+        "user_cakedate": "2025-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 729129,
+        "name": "Manidipa Bhattacharjee",
+        "username": "Manidipa2001",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manidipa2001/{size}/109828_2.png",
+        "created_at": "2026-02-24T04:20:40.416Z",
+        "cooked": "<p>Hi, can you please mention which session pdf you want?</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2026-02-24T04:20:40.416Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 25,
+        "readers_count": 24,
+        "score": 10.0,
+        "yours": false,
+        "topic_id": 197067,
+        "topic_slug": "pls-send-pdf-instructor-session",
+        "display_username": "Manidipa Bhattacharjee",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21369,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/pls-send-pdf-instructor-session/197067/2",
+        "can_assign": false,
+        "user_cakedate": "2023-08-10",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      729025,
+      729129
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      289
+    ],
+    [
+      2,
+      288
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Pls send pdf instructor session",
+  "id": 197067,
+  "title": "Pls send pdf instructor session",
+  "posts_count": 2,
+  "created_at": "2026-02-23T15:14:27.432Z",
+  "views": 42,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2026-02-24T04:20:40.416Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "pls-send-pdf-instructor-session",
+  "category_id": 20,
+  "word_count": 45,
+  "deleted_at": null,
+  "user_id": 48055,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_197067",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Yesterday instructor live session ct",
+      "id": 210290,
+      "title": "Yesterday instructor live session ct",
+      "slug": "yesterday-instructor-live-session-ct",
+      "posts_count": 5,
+      "reply_count": 2,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2026-07-21T04:25:25.429Z",
+      "last_posted_at": "2026-08-03T09:22:28.961Z",
+      "bumped": true,
+      "bumped_at": "2026-08-03T09:22:28.961Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 53,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 53110,
+            "username": "25f3000878",
+            "name": "Biharilal kumar ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000878/{size}/121831_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 21643,
+            "username": "23f2004399",
+            "name": "Devanshu Bhatnagar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 59057,
+            "username": "Labeeb",
+            "name": "Labeeb Ahmed",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/labeeb/{size}/154351_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "LIve Instructor Session are not updated in calender, PLease Do :pleading_face:",
+      "id": 193471,
+      "title": "LIve Instructor Session are not updated in calender, PLease Do :pleading_face:",
+      "slug": "live-instructor-session-are-not-updated-in-calender-please-do",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2025-12-13T06:42:12.711Z",
+      "last_posted_at": "2025-12-13T17:34:54.290Z",
+      "bumped": true,
+      "bumped_at": "2025-12-13T17:34:54.290Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "unicode_title": "LIve Instructor Session are not updated in calender, PLease Do 🥺",
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 46,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 21565,
+            "username": "23f2003509",
+            "name": "Eraf Ali",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003509/{size}/87326_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 21643,
+            "username": "23f2004399",
+            "name": "Devanshu Bhatnagar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "**Subject: Inquiry About Next Hindi Session of Computational Thinking**",
+      "id": 154503,
+      "title": "**Subject: Inquiry About Next Hindi Session of Computational Thinking**",
+      "slug": "subject-inquiry-about-next-hindi-session-of-computational-thinking",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2024-10-30T16:11:16.636Z",
+      "last_posted_at": "2024-10-30T16:11:16.878Z",
+      "bumped": true,
+      "bumped_at": "2024-10-30T16:11:16.878Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 19,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 40358,
+            "username": "Saif_iitm",
+            "name": "Shaif ali",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/saif_iitm/{size}/114458_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Solve with instructor pdf",
+      "id": 112970,
+      "title": "Solve with instructor pdf",
+      "slug": "solve-with-instructor-pdf",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-12-22T19:25:12.050Z",
+      "last_posted_at": "2023-12-22T19:27:19.530Z",
+      "bumped": true,
+      "bumped_at": "2023-12-22T19:27:19.530Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 41,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 21878,
+            "username": "23f2004150",
+            "name": "NAKUL",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004150/{size}/67257_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Extra live session - Week 6 to 9 - Request @ Mr: Prajish Prasad",
+      "id": 21013,
+      "title": "Extra live session - Week 6 to 9 - Request @ Mr: Prajish Prasad",
+      "slug": "extra-live-session-week-6-to-9-request-mr-prajish-prasad",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2021-11-14T03:19:32.617Z",
+      "last_posted_at": "2021-11-14T03:19:32.715Z",
+      "bumped": true,
+      "bumped_at": "2021-11-14T03:19:32.715Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "assigned_to_user": {
+        "username": "prajish",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prajish/{size}/129_2.png",
+        "name": "Prajish Prasad"
+      },
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 7505,
+            "username": "21f2000812",
+            "name": "Krishna",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000812/{size}/13056_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 729129,
+      "username": "Manidipa2001",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manidipa2001/{size}/109828_2.png",
+      "created_at": "2026-02-24T04:20:40.416Z",
+      "cooked": "<p>Hi, can you please mention which session pdf you want?</p>",
+      "post_number": 2,
+      "topic_id": 197067,
+      "url": "/t/pls-send-pdf-instructor-session/197067/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 21369,
+        "username": "Manidipa2001",
+        "name": "Manidipa Bhattacharjee",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manidipa2001/{size}/109828_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 48055,
+        "username": "Sagar25",
+        "name": "SAGAR RAJ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagar25/{size}/119282_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 48055,
+      "username": "Sagar25",
+      "name": "SAGAR RAJ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagar25/{size}/119282_2.png"
+    },
+    "last_poster": {
+      "id": 21369,
+      "username": "Manidipa2001",
+      "name": "Manidipa Bhattacharjee",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manidipa2001/{size}/109828_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1036 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 721755,
+        "name": "Sayantan Chakraborty",
+        "username": "25f3000685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000685/{size}/166731_2.png",
+        "created_at": "2026-02-13T17:38:17.541Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297.png\" data-download-href=\"/uploads/short-url/5MLWIOjsg5wItPPego0OmoAizfV.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297_2_580x499.png\" alt=\"image\" data-base62-sha1=\"5MLWIOjsg5wItPPego0OmoAizfV\" width=\"580\" height=\"499\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297_2_580x499.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297.png 2x\" data-dominant-color=\"FBFBFB\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">829×714 96.2 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<a class=\"mention\" href=\"/u/23f3002782\">@23f3002782</a>  Hello, I am a little confused about this question 14 sub part II , fill in the blanks. It is confusing what A and B  would be as B= __ C___  and “___A ___” and ___B ___ are missing.</p>\n<p>Can you please clarify this one?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-02-13T17:39:09.984Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 44,
+        "readers_count": 43,
+        "score": 13.8,
+        "yours": false,
+        "topic_id": 196139,
+        "topic_slug": "question-seems-incomplete",
+        "display_username": "Sayantan Chakraborty",
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 891,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51571,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/question-seems-incomplete/196139/1",
+        "can_assign": false,
+        "user_cakedate": "2025-09-18",
+        "user_birthdate": "1904-06-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 721756,
+        "name": "Sayantan Chakraborty",
+        "username": "25f3000685",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000685/{size}/166731_2.png",
+        "created_at": "2026-02-13T17:47:14.009Z",
+        "cooked": "<p>If it is f x|y=Y (dash A / dash B) then I might have the solution if not then please help.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-02-13T17:47:14.009Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 7.2,
+        "yours": false,
+        "topic_id": 196139,
+        "topic_slug": "question-seems-incomplete",
+        "display_username": "Sayantan Chakraborty",
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 891,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51571,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/question-seems-incomplete/196139/2",
+        "can_assign": false,
+        "user_cakedate": "2025-09-18",
+        "user_birthdate": "1904-06-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 721797,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2026-02-14T01:28:51.314Z",
+        "cooked": "<p>hi,<br>\nThe question is not incomplete it just asks you find the correct form the conditional probability which is given by <span class=\"math\">\\frac{A}{B}</span> and then they have given you the probability of the expression <span class=\"math\">A</span> and you need to find <span class=\"math\">C</span> which is the probability of <span class=\"math\">B</span> and the final probability which is <span class=\"math\">\\frac{A}{B}</span> as <span class=\"math\">D</span></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-02-14T01:28:51.314Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 26.2,
+        "yours": false,
+        "topic_id": 196139,
+        "topic_slug": "question-seems-incomplete",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/question-seems-incomplete/196139/3",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      721755,
+      721756,
+      721797
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      210
+    ],
+    [
+      3,
+      209
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    },
+    {
+      "id": 270,
+      "name": "graded-assignment",
+      "slug": "graded-assignment"
+    },
+    {
+      "id": 3,
+      "name": "week-1",
+      "slug": "week-1"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Question seems incomplete",
+  "id": 196139,
+  "title": "Question seems incomplete",
+  "posts_count": 3,
+  "created_at": "2026-02-13T17:38:17.394Z",
+  "views": 51,
+  "reply_count": 0,
+  "like_count": 1,
+  "last_posted_at": "2026-02-14T01:28:51.314Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "question-seems-incomplete",
+  "category_id": 24,
+  "word_count": 131,
+  "deleted_at": null,
+  "user_id": 51571,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_196139",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 829,
+      "height": 714,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/8/288e4973b0776f217943d212567de3d0aaa1a297.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Conditional Probability",
+      "id": 64024,
+      "title": "Conditional Probability",
+      "slug": "conditional-probability",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/f/8f611d0a8db01fc6162ffd930b7db53145ea3eeb_2_1024x331.png",
+      "created_at": "2022-09-13T10:17:43.348Z",
+      "last_posted_at": "2022-09-13T10:17:43.511Z",
+      "bumped": true,
+      "bumped_at": "2022-09-13T10:17:43.511Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 58,
+          "name": "week0",
+          "slug": "week0"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 31,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 7430,
+            "username": "007TE",
+            "name": "Nishan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/007te/{size}/43438_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats que 1",
+      "id": 64087,
+      "title": "Stats que 1",
+      "slug": "stats-que-1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/e/de719c92e525507bd8da13f45d9e4e3897641c51_2_1024x585.jpeg",
+      "created_at": "2022-09-13T17:24:25.583Z",
+      "last_posted_at": "2022-09-13T20:11:33.479Z",
+      "bumped": true,
+      "bumped_at": "2022-09-13T20:11:33.479Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 32,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6579,
+            "username": "GRANTH_LUTHRA",
+            "name": "GRANTH LUTHRA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/granth_luthra/{size}/1430_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14297,
+            "username": "22f2001413",
+            "name": "Rvsrao",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001413/{size}/15791_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 6 conditional probability",
+      "id": 70691,
+      "title": "Week 6 conditional probability",
+      "slug": "week-6-conditional-probability",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/5/f564045e75569a1206dc698bb2456273e7e60181_2_768x1024.jpeg",
+      "created_at": "2022-11-13T19:29:48.725Z",
+      "last_posted_at": "2022-11-14T06:42:07.954Z",
+      "bumped": true,
+      "bumped_at": "2022-11-14T06:42:07.954Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 25,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 12434,
+            "username": "22ds2000105",
+            "name": "Alagammai Deepa",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22ds2000105/{size}/12613_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11663,
+            "username": "21f3002593",
+            "name": "ANOOP SRIVASTAVA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002593/{size}/42018_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Ques 2 Ga week 8",
+      "id": 212949,
+      "title": "Ques 2 Ga week 8",
+      "slug": "ques-2-ga-week-8",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/7/a79a6e634cb1154881dcaa97b701bb0b0b7f9f2f.png",
+      "created_at": "2026-08-14T05:24:57.978Z",
+      "last_posted_at": "2026-08-15T09:40:11.870Z",
+      "bumped": true,
+      "bumped_at": "2026-08-15T09:40:11.870Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 365,
+          "name": "term1-2026",
+          "slug": "term1-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 27,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster, Accepted Answer",
+          "user": {
+            "id": 57852,
+            "username": "26f1000989",
+            "name": "Shahnawaj khan ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1000989/{size}/119347_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 35761,
+            "username": "swathy",
+            "name": "Swathy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 31552,
+            "username": "24f2002718",
+            "name": "Aditya Kumar jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002718/{size}/167576_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "My answer is not matching with the options given",
+      "id": 49969,
+      "title": "My answer is not matching with the options given",
+      "slug": "my-answer-is-not-matching-with-the-options-given",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/b/dbc6b9d6bd81098d0951787c95e4ab88f1a63700_2_483x1024.jpeg",
+      "created_at": "2022-05-24T07:01:00.630Z",
+      "last_posted_at": "2022-05-24T07:47:15.016Z",
+      "bumped": true,
+      "bumped_at": "2022-05-24T07:47:15.016Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 30,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8395,
+            "username": "21f3002497",
+            "name": "Sai Charan Chilukuri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002497/{size}/14349_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 12860,
+            "username": "Sushant_batra",
+            "name": "Sushant Batra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sushant_batra/{size}/12608_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 12250,
+            "username": "Yash_Kavaiya",
+            "name": "KAVAIYA YASHKUMAR AMRUTLAL",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/yash_kavaiya/{size}/60168_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 721797,
+      "username": "23f2004661",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+      "created_at": "2026-02-14T01:28:51.314Z",
+      "cooked": "<p>hi,<br>\nThe question is not incomplete it just asks you find the correct form the conditional probability which is given by <span class=\"math\">\\frac{A}{B}</span> and then they have given you the probability of the expression <span class=\"math\">A</span> and you need to find <span class=\"math\">C</span> which is the probability of <span class=\"math\">B</span> and the final probability which is <span class=\"math\">\\frac{A}{B}</span> as <span class=\"math\">D</span></p>",
+      "post_number": 3,
+      "topic_id": 196139,
+      "url": "/t/question-seems-incomplete/196139/3",
+      "accepter_username": "25f3000685"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 51571,
+        "username": "25f3000685",
+        "name": "Sayantan Chakraborty",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000685/{size}/166731_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 891,
+        "trust_level": 1
+      },
+      {
+        "id": 22851,
+        "username": "23f2004661",
+        "name": "Tarang",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 51571,
+      "username": "25f3000685",
+      "name": "Sayantan Chakraborty",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000685/{size}/166731_2.png"
+    },
+    "last_poster": {
+      "id": 22851,
+      "username": "23f2004661",
+      "name": "Tarang",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

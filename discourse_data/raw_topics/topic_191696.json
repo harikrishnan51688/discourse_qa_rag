@@ -1,0 +1,978 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 699525,
+        "name": "Rahul",
+        "username": "rawfiul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "created_at": "2025-11-18T04:21:00.390Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621.png\" data-download-href=\"/uploads/short-url/q5pqV7oIPMyXCwHkvEL4NjDnJjX.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621_2_690x348.png\" alt=\"image\" data-base62-sha1=\"q5pqV7oIPMyXCwHkvEL4NjDnJjX\" width=\"690\" height=\"348\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621_2_690x348.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621_2_1035x522.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621_2_1380x696.png 2x\" data-dominant-color=\"F7F7F7\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1412×713 98.9 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>For the exact form of PDF, theres beta^alpha involved, which would only be needed if we used the standard form of gamma function for normalization.</p>\n<p>But then it proceeds to define the gamma function in the non-standard way; which involves that beta marked in red</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2025-11-18T04:25:21.541Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 10.2,
+        "yours": false,
+        "topic_id": 191696,
+        "topic_slug": "gamma-function-definition-inside-the-gamma-distribution-is-there-a-correction-in-provided-book",
+        "display_username": "Rahul",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30734,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/gamma-function-definition-inside-the-gamma-distribution-is-there-a-correction-in-provided-book/191696/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 699575,
+        "name": "Mursleen Khan",
+        "username": "MursleenK",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "created_at": "2025-11-18T08:23:09.304Z",
+        "cooked": "<p>Hello Rawfiul,</p>\n<p>Thank you for bringing that up. We will correct it as soon as possible.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2025-11-18T08:23:09.304Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 3.4,
+        "yours": false,
+        "topic_id": 191696,
+        "topic_slug": "gamma-function-definition-inside-the-gamma-distribution-is-there-a-correction-in-provided-book",
+        "display_username": "Mursleen Khan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 31125,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/gamma-function-definition-inside-the-gamma-distribution-is-there-a-correction-in-provided-book/191696/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      699525,
+      699575
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      297
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "(Gamma function definition inside the gamma distribution) is there a correction in provided book",
+  "id": 191696,
+  "title": "(Gamma function definition inside the gamma distribution) is there a correction in provided book",
+  "posts_count": 2,
+  "created_at": "2025-11-18T04:21:00.169Z",
+  "views": 29,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2025-11-18T08:23:09.304Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "gamma-function-definition-inside-the-gamma-distribution-is-there-a-correction-in-provided-book",
+  "category_id": 24,
+  "word_count": 68,
+  "deleted_at": null,
+  "user_id": 30734,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621_2_1024x517.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_191696",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1412,
+      "height": 713,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 517,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/6/b6d516025a06d1d81d5128f523c506e4782e1621_2_1024x517.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "AQ 9.3 Question 6",
+      "id": 21367,
+      "title": "AQ 9.3 Question 6",
+      "slug": "aq-9-3-question-6",
+      "posts_count": 6,
+      "reply_count": 4,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2021-11-18T16:43:15.655Z",
+      "last_posted_at": "2022-03-15T15:51:22.296Z",
+      "bumped": true,
+      "bumped_at": "2022-03-15T15:51:22.296Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 11,
+          "name": "week-9",
+          "slug": "week-9"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 94,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 875,
+            "username": "AYUSH138",
+            "name": "AYUSH KUMAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ayush138/{size}/4862_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7126,
+            "username": "sashiadithya",
+            "name": "Sashi Adhithya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sashiadithya/{size}/169870_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6463,
+            "username": "21f2000548",
+            "name": "Sakshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000548/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week9 AQ9.4 Q4",
+      "id": 56249,
+      "title": "Week9 AQ9.4 Q4",
+      "slug": "week9-aq9-4-q4",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/8/78d9d9603fded2361706de8633851749d87c8c40.jpeg",
+      "created_at": "2022-07-04T07:45:10.438Z",
+      "last_posted_at": "2022-07-12T17:59:06.306Z",
+      "bumped": true,
+      "bumped_at": "2022-07-12T17:59:06.306Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 17,
+      "views": 214,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6354,
+            "username": "21f2000640",
+            "name": "Gaurav Bhardwaj",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000640/{size}/785_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 9073,
+            "username": "21f3001405",
+            "name": "Smitha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001405/{size}/13822_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 8422,
+            "username": "21f1005494",
+            "name": "Vagadeeshwar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1005494/{size}/13778_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Posterior mean",
+      "id": 43481,
+      "title": "Posterior mean",
+      "slug": "posterior-mean",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/2/b23bbfe8f1f7bb3eb2b92a17f481b68accdbacbb_2_512x1024.jpeg",
+      "created_at": "2022-04-01T14:53:32.523Z",
+      "last_posted_at": "2022-04-01T19:22:07.945Z",
+      "bumped": true,
+      "bumped_at": "2022-04-01T19:22:07.945Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 42,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7396,
+            "username": "21f2000634",
+            "name": "Trisit Ganguly",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/9de0a6/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 1212,
+            "username": "vishalreddyp",
+            "name": "Vishal Reddy Parvatha Reddy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishalreddyp/{size}/19271_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7374,
+            "username": "Sumit2002",
+            "name": "Sumit Kumar Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/8797f3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in week 10 stat 2",
+      "id": 158584,
+      "title": "Doubt in week 10 stat 2",
+      "slug": "doubt-in-week-10-stat-2",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/f/7f472643085382ad4df2f3137010ea5b2c1c3041_2_1024x106.png",
+      "created_at": "2024-12-09T17:51:29.042Z",
+      "last_posted_at": "2024-12-09T17:51:29.207Z",
+      "bumped": true,
+      "bumped_at": "2024-12-09T17:51:29.207Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 23,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 38564,
+            "username": "Tarun11",
+            "name": "Tarun",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/t/e8c25b/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Aq 8.3 q1, q2 , Week 8",
+      "id": 58408,
+      "title": "Aq 8.3 q1, q2 , Week 8",
+      "slug": "aq-8-3-q1-q2-week-8",
+      "posts_count": 7,
+      "reply_count": 3,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/c/ecc88afc6cb7a7fe8e69dd07d1c0db544a346f11_2_1024x575.png",
+      "created_at": "2022-07-20T15:32:22.812Z",
+      "last_posted_at": "2022-07-22T14:54:44.153Z",
+      "bumped": true,
+      "bumped_at": "2022-07-22T14:54:44.153Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 10,
+          "name": "week-8",
+          "slug": "week-8"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 108,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6246,
+            "username": "21f2001068",
+            "name": "Priyanshu Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001068/{size}/83534_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8470,
+            "username": "21f1002538",
+            "name": "Rishabh Singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1002538/{size}/79946_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8728,
+            "username": "Srinidhi2268",
+            "name": "Srinidhi K",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/8dc957/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 699575,
+      "username": "MursleenK",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+      "created_at": "2025-11-18T08:23:09.304Z",
+      "cooked": "<p>Hello Rawfiul,</p>\n<p>Thank you for bringing that up. We will correct it as soon as possible.</p>",
+      "post_number": 2,
+      "topic_id": 191696,
+      "url": "/t/gamma-function-definition-inside-the-gamma-distribution-is-there-a-correction-in-provided-book/191696/2",
+      "accepter_username": "rawfiul"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 30734,
+        "username": "rawfiul",
+        "name": "Rahul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 31125,
+        "username": "MursleenK",
+        "name": "Mursleen Khan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 30734,
+      "username": "rawfiul",
+      "name": "Rahul",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png"
+    },
+    "last_poster": {
+      "id": 31125,
+      "username": "MursleenK",
+      "name": "Mursleen Khan",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

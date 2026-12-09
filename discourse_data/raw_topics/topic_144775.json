@@ -1,0 +1,2276 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 521108,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-02T14:01:56.342Z",
+        "cooked": "<p>Could you please explain how the value of q = 1?<br>\nAccording to me the value of q should be 0.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7.jpeg\" data-download-href=\"/uploads/short-url/3Q20QnigtDlDpwTzAVPQ67hRCC3.jpeg?dl=1\" title=\"ET 1\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7_2_690x348.jpeg\" alt=\"ET 1\" data-base62-sha1=\"3Q20QnigtDlDpwTzAVPQ67hRCC3\" width=\"690\" height=\"348\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7_2_690x348.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7_2_1035x522.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7.jpeg 2x\" data-dominant-color=\"F5F4F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">ET 1</span><span class=\"informations\">1058×535 52.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/f/6fa87c2020cfd2e20c95fdf58ed93b5b20b7edb3.jpeg\" data-download-href=\"/uploads/short-url/fVLYxcpiWcqpmnIVoJbjc6x1Ntx.jpeg?dl=1\" title=\"ET\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6fa87c2020cfd2e20c95fdf58ed93b5b20b7edb3_2_690x293.jpeg\" alt=\"ET\" data-base62-sha1=\"fVLYxcpiWcqpmnIVoJbjc6x1Ntx\" width=\"690\" height=\"293\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6fa87c2020cfd2e20c95fdf58ed93b5b20b7edb3_2_690x293.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6fa87c2020cfd2e20c95fdf58ed93b5b20b7edb3_2_1035x439.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/f/6fa87c2020cfd2e20c95fdf58ed93b5b20b7edb3.jpeg 2x\" data-dominant-color=\"F8F8F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">ET</span><span class=\"informations\">1099×467 24.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/2/826062601923b6b4fc5384e48e59876fe9cf9909.jpeg\" data-download-href=\"/uploads/short-url/iBmzyCGIKgqO1XK49daiPGYLgZX.jpeg?dl=1\" title=\"ET1\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/2/826062601923b6b4fc5384e48e59876fe9cf9909_2_690x427.jpeg\" alt=\"ET1\" data-base62-sha1=\"iBmzyCGIKgqO1XK49daiPGYLgZX\" width=\"690\" height=\"427\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/2/826062601923b6b4fc5384e48e59876fe9cf9909_2_690x427.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/2/826062601923b6b4fc5384e48e59876fe9cf9909.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/2/826062601923b6b4fc5384e48e59876fe9cf9909.jpeg 2x\" data-dominant-color=\"F6F6F6\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">ET1</span><span class=\"informations\">963×597 32.4 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>As we can see that NewMatrix1 = UpdateMatrix(M)<br>\ni.e. we need to find one vertex k in between i and j such that M [i] [k] ==1  and M [k] [j] = 1.<br>\nAnd the NewMatrix2 = UpdateMatrix(Newmatrix1)<br>\ni.e. there should be two vertices k, h between i and j such that Newmatrix1 [i] [k] ==1, Newmatrix1 [k] [h] == 1 and Newmatrix1 [h] [j] == 1.</p>\n<p>But in case of Newmatrix2 [3] [4] there are 3 vertices(0,1,2) between 3 and 4 so won’t the value of Newmatrix2 [3] [4] == 0 i.e. q=0?</p>\n<p>So in that case, option B -  p=1, q=0 will be correct?<br>\nPlease help me clarify this question and verify my logic?<br>\n<a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a> Sir, <a class=\"mention\" href=\"/u/sagan\">@Sagan</a> Mam, <a class=\"mention\" href=\"/u/archit_samvart\">@Archit_Samvart</a> Sir</p>\n<p>Thank You!</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T14:54:47.945Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 8,
+        "reads": 122,
+        "readers_count": 121,
+        "score": 84.4,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 521110,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-02T14:05:51.008Z",
+        "cooked": "<p>Added <a class=\"hashtag-cooked\" href=\"/tag/foundation-level\" data-type=\"tag\" data-slug=\"foundation-level\" data-id=\"245\"><span class=\"hashtag-icon-placeholder\"><svg class=\"fa d-icon d-icon-square-full svg-icon svg-node\"><use href=\"#square-full\"></use></svg></span><span>foundation-level</span></a></p>",
+        "post_number": 2,
+        "post_type": 3,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T14:05:51.008Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 98,
+        "readers_count": 97,
+        "score": 29.6,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "action_code": "tags_changed",
+        "post_url": "/t/end-term-ct-clarification/144775/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521205,
+        "name": "Aryan Bhardwaj",
+        "username": "24f2002850",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002850/{size}/103428_2.png",
+        "created_at": "2024-09-02T17:07:35.227Z",
+        "cooked": "<p>Where I can find this question as I’m confused between which file to take as i foundation level there is only ES showing which stands for Electronic Science ig? where I can find DS question paper? for foundation level??<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/5/65eefdc53875643b6e5fa38dbc945f7810d9844f.jpeg\" data-download-href=\"/uploads/short-url/exKgbgaBxY99SCaWYHHYNctDZ4b.jpeg?dl=1\" title=\"WhatsApp Image 2024-09-02 at 22.37.05_0117a9e8\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/5/65eefdc53875643b6e5fa38dbc945f7810d9844f_2_690x382.jpeg\" alt=\"WhatsApp Image 2024-09-02 at 22.37.05_0117a9e8\" data-base62-sha1=\"exKgbgaBxY99SCaWYHHYNctDZ4b\" width=\"690\" height=\"382\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/5/65eefdc53875643b6e5fa38dbc945f7810d9844f_2_690x382.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/5/65eefdc53875643b6e5fa38dbc945f7810d9844f.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/5/65eefdc53875643b6e5fa38dbc945f7810d9844f.jpeg 2x\" data-dominant-color=\"F7F6F7\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">WhatsApp Image 2024-09-02 at 22.37.05_0117a9e8</span><span class=\"informations\">958×531 71.8 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T17:07:35.227Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 99,
+        "readers_count": 98,
+        "score": 29.8,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Aryan Bhardwaj",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30508,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-03-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521207,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-02T17:11:49.123Z",
+        "cooked": "<p>You have to select DS course and then select any one of these files.<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/f/4f6696e4c8809712a9dc0a915bbe70fdac3e9f32.jpeg\" data-download-href=\"/uploads/short-url/bkpw3m6V3HNzX0rxze6bLgJRaYq.jpeg?dl=1\" title=\"x\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/f/4f6696e4c8809712a9dc0a915bbe70fdac3e9f32_2_690x281.jpeg\" alt=\"x\" data-base62-sha1=\"bkpw3m6V3HNzX0rxze6bLgJRaYq\" width=\"690\" height=\"281\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/f/4f6696e4c8809712a9dc0a915bbe70fdac3e9f32_2_690x281.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/f/4f6696e4c8809712a9dc0a915bbe70fdac3e9f32.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/f/4f6696e4c8809712a9dc0a915bbe70fdac3e9f32.jpeg 2x\" data-dominant-color=\"F2F6F0\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">x</span><span class=\"informations\">1033×421 57.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Here is the link<br>\n<a href=\"https://drive.google.com/drive/folders/14wV7AZbPEEec4zWmZTOb7MS34Yd1wZ4m\" class=\"onebox\" target=\"_blank\" rel=\"noopener nofollow ugc\">https://drive.google.com/drive/folders/14wV7AZbPEEec4zWmZTOb7MS34Yd1wZ4m</a></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T17:11:49.123Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 91,
+        "readers_count": 90,
+        "score": 23.2,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/drive/folders/14wV7AZbPEEec4zWmZTOb7MS34Yd1wZ4m",
+            "internal": false,
+            "reflection": false,
+            "title": "FN - Google Drive",
+            "clicks": 6
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30508,
+          "username": "24f2002850",
+          "name": "Aryan Bhardwaj",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002850/{size}/103428_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/4",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521212,
+        "name": "Aryan Bhardwaj",
+        "username": "24f2002850",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002850/{size}/103428_2.png",
+        "created_at": "2024-09-02T17:19:39.748Z",
+        "cooked": "<p>i’m currently at foundation level , even if i’m in foundation level I have to select diploma level to view my question set?</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T17:19:39.748Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 82,
+        "readers_count": 81,
+        "score": 21.4,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Aryan Bhardwaj",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 34764,
+          "username": "24f2004399",
+          "name": "Shreeya Tapaswi ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30508,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/5",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-03-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521216,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-02T17:21:32.822Z",
+        "cooked": "<p>Yes, The que paper contains both the papers of foundation and diploma…</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T17:21:32.822Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 76,
+        "readers_count": 75,
+        "score": 35.2,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30508,
+          "username": "24f2002850",
+          "name": "Aryan Bhardwaj",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002850/{size}/103428_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/6",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521218,
+        "name": "Aryan Bhardwaj",
+        "username": "24f2002850",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002850/{size}/103428_2.png",
+        "created_at": "2024-09-02T17:27:03.987Z",
+        "cooked": "<p>Thank You for your immediate promt response!</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T17:27:03.987Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 75,
+        "readers_count": 74,
+        "score": 30.0,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Aryan Bhardwaj",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 34764,
+          "username": "24f2004399",
+          "name": "Shreeya Tapaswi ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30508,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/7",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-03-30",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521249,
+        "name": "Sheikh Azad",
+        "username": "mr.sheikhazad",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png",
+        "created_at": "2024-09-02T20:17:35.279Z",
+        "cooked": "<p>I have the same query. Course team please explain.</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-02T20:17:35.279Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 69,
+        "readers_count": 68,
+        "score": 13.8,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Sheikh Azad",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32349,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/8",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "user_birthdate": "1904-03-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521388,
+        "name": "Sagandeep Kaur",
+        "username": "Sagan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+        "created_at": "2024-09-03T10:39:22.957Z",
+        "cooked": "<p>Can you please tell the question no, question paper and AN or FN?</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-03T10:39:22.957Z",
+        "reply_count": 2,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 64,
+        "readers_count": 63,
+        "score": 22.8,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Sagandeep Kaur",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22224,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/9",
+        "can_assign": false,
+        "user_cakedate": "2023-09-19",
+        "user_birthdate": "1904-12-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521397,
+        "name": "Divya ",
+        "username": "24f2001045",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2001045/{size}/106323_2.png",
+        "created_at": "2024-09-03T10:58:44.919Z",
+        "cooked": "<p>FN - Question Id : 640653905038 Question Type : COMPREHENSION Sub Question Shuffling<br>\nAllowed : No Group Comprehension Questions : No Question Pattern Type : NonMatrix<br>\nCalculator : None<br>\nQuestion Numbers : (19 to 20)<br>\nQuestion Label : Comprehension</p>\n<p>should the correct answer options for Q 20 be p=0 and q=0</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-03T10:59:01.142Z",
+        "reply_count": 1,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 61,
+        "readers_count": 60,
+        "score": 17.2,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Divya ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22224,
+          "username": "Sagan",
+          "name": "Sagandeep Kaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30655,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/10",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521403,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-03T11:15:26.561Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/24f2001045\">@24f2001045</a> No. I think the <strong>correct option for Q20 Should be p=1 and q=0</strong>.<br>\nBecause Newmatrix2 contains all the vertices which can be connected directly or with one hop or with two hops.</p>\n<p>This is because the procedure Updatematrix(M)<br>\nInitially is equated with matrix M and then updated the wherever the two vertices are connected in hop along with the originally direct connection.</p>\n<p>Hope you get it🙂</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-03T11:44:37.862Z",
+        "reply_count": 0,
+        "reply_to_post_number": 10,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 57,
+        "readers_count": 56,
+        "score": 16.4,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30655,
+          "username": "24f2001045",
+          "name": "Divya ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2001045/{size}/106323_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/11",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521409,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-03T11:29:52.378Z",
+        "cooked": "<p>The question ID of this question is 640653902293 &amp; QDF1 FN</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-03T14:36:10.965Z",
+        "reply_count": 1,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 51,
+        "readers_count": 50,
+        "score": 15.2,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 22224,
+          "username": "Sagan",
+          "name": "Sagandeep Kaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/12",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521410,
+        "name": "Divya ",
+        "username": "24f2001045",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2001045/{size}/106323_2.png",
+        "created_at": "2024-09-03T11:32:01.672Z",
+        "cooked": "<p>Question Id : 640653905038 &amp; QDF2</p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-03T11:32:01.672Z",
+        "reply_count": 0,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 52,
+        "readers_count": 51,
+        "score": 10.4,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Divya ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 34764,
+          "username": "24f2004399",
+          "name": "Shreeya Tapaswi ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30655,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/13",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521587,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-09-04T05:58:52.645Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"24f2004399\" data-post=\"1\" data-topic=\"144775\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/48/67451_2.png\" class=\"avatar\"> 24f2004399:</div>\n<blockquote>\n<p>But in case of Newmatrix2 [3] [4] there are 3 vertices(0,1,2) between 3 and 4 so won’t the value of Newmatrix2 [3] [4] == 0 i.e. q=0?</p>\n</blockquote>\n</aside>\n<p>I can go to 3 to 2 via one hope (in the case of newMatrix1) and I can go to 2 to 4 via one more hope (in the case of newMatrix2). So, in the case on newmatrix2[3][4] will be equal to 1</p>\n<p>So, the correct option is d here</p>\n<p>I hope this is clear</p>",
+        "post_number": 14,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-04T06:00:54.109Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 44,
+        "readers_count": 43,
+        "score": 13.8,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/14",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521614,
+        "name": "Sheikh Azad",
+        "username": "mr.sheikhazad",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png",
+        "created_at": "2024-09-04T07:02:28.615Z",
+        "cooked": "<p>But 3 to 4 is actually 3 hops.<br>\nnewmatrix2[3][4] should be same num of hops as newmatrix2[0][3], right?</p>",
+        "post_number": 15,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-04T07:02:28.615Z",
+        "reply_count": 1,
+        "reply_to_post_number": 14,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 43,
+        "readers_count": 42,
+        "score": 28.6,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Sheikh Azad",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32349,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/15",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "user_birthdate": "1904-03-20",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521632,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-09-04T07:57:27.539Z",
+        "cooked": "<p>After discussing with the team, we observed that there is some slight ambiguity in the given graph. So we have decided to give the marks to Option 2 or Option 4.<br>\nIf you mark option 2 or option 4, you will get full marks for this question.</p>\n<p>Thanks for informing us.</p>",
+        "post_number": 16,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-04T07:57:27.539Z",
+        "reply_count": 2,
+        "reply_to_post_number": 15,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 40,
+        "readers_count": 39,
+        "score": 58.0,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 32349,
+          "username": "mr.sheikhazad",
+          "name": "Sheikh Azad",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/16",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521639,
+        "name": "Shreeya Tapaswi ",
+        "username": "24f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "created_at": "2024-09-04T08:08:57.720Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a>  Thank You Sir, for your consideration <img src=\"https://emoji.discourse-cdn.com/google/pray.png?v=12\" title=\":pray:\" class=\"emoji\" alt=\":pray:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 17,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-04T08:09:12.832Z",
+        "reply_count": 0,
+        "reply_to_post_number": 16,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 12.4,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Shreeya Tapaswi ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34764,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/17",
+        "can_assign": false,
+        "user_cakedate": "2024-06-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521786,
+        "name": "Sheikh Azad",
+        "username": "mr.sheikhazad",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png",
+        "created_at": "2024-09-04T12:48:09.177Z",
+        "cooked": "<p>Does not seem fair. The options caused a confusion and chose some other option.<br>\nThose who attempted this should get full marks just like errors in Statistics and Maths where full marks were awarded.</p>",
+        "post_number": 18,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-04T12:48:09.177Z",
+        "reply_count": 1,
+        "reply_to_post_number": 16,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 12.4,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Sheikh Azad",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32349,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/18",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "user_birthdate": "1904-03-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 521793,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2024-09-04T13:16:36.346Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"mr.sheikhazad\" data-post=\"18\" data-topic=\"144775\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/48/66863_2.png\" class=\"avatar\"> mr.sheikhazad:</div>\n<blockquote>\n<p>The options caused a confusion and chose some other option.</p>\n</blockquote>\n</aside>\n<p>Can you please elaborate on your doubts?<br>\nAnd anyway p = 0 cannot be true, it is getting updated in newMatrix1 only.</p>",
+        "post_number": 19,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-04T13:16:36.346Z",
+        "reply_count": 2,
+        "reply_to_post_number": 18,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 17.2,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/19",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 522074,
+        "name": "Sheikh Azad",
+        "username": "mr.sheikhazad",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png",
+        "created_at": "2024-09-05T08:21:29.657Z",
+        "cooked": "<p>Exactly but due these ambiguity I got confused and marked option 3.<br>\nGiving full marks for an option where value for one var is correct and other is not should happen for both option 2 and 3 and not just option 2.<br>\nAlthough my grade would still not be affected, my total marks would increase a bit.<br>\nSo I request that you award full marks for this question for anyone who has attempted this.</p>",
+        "post_number": 20,
+        "post_type": 1,
+        "posts_count": 21,
+        "updated_at": "2024-09-05T08:21:29.657Z",
+        "reply_count": 0,
+        "reply_to_post_number": 19,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 30,
+        "readers_count": 29,
+        "score": 26.0,
+        "yours": false,
+        "topic_id": 144775,
+        "topic_slug": "end-term-ct-clarification",
+        "display_username": "Sheikh Azad",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 43,
+          "username": "PiyushW",
+          "name": "Piyush Wairale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32349,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-ct-clarification/144775/20",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "user_birthdate": "1904-03-20",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      521108,
+      521110,
+      521205,
+      521207,
+      521212,
+      521216,
+      521218,
+      521249,
+      521388,
+      521397,
+      521403,
+      521409,
+      521410,
+      521587,
+      521614,
+      521632,
+      521639,
+      521786,
+      521793,
+      522074,
+      522662,
+      522887
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      828
+    ],
+    [
+      9,
+      827
+    ],
+    [
+      14,
+      826
+    ],
+    [
+      20,
+      825
+    ],
+    [
+      21,
+      823
+    ]
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 37,
+      "name": "operational",
+      "slug": "operational"
+    },
+    {
+      "id": 167,
+      "name": "exam",
+      "slug": "exam"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "End Term CT Clarification",
+  "id": 144775,
+  "title": "End Term CT Clarification",
+  "posts_count": 21,
+  "created_at": "2024-09-02T14:01:56.169Z",
+  "views": 206,
+  "reply_count": 16,
+  "like_count": 7,
+  "last_posted_at": "2024-09-07T17:07:01.583Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "end-term-ct-clarification",
+  "category_id": 20,
+  "word_count": 800,
+  "deleted_at": null,
+  "user_id": 34764,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7_2_1024x517.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_144775",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 22,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 6,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1058,
+      "height": 535,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 517,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1ae840b979a401758e91db11678acdea9cefb5d7_2_1024x517.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": null,
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 521632,
+      "username": "PiyushW",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+      "created_at": "2024-09-04T07:57:27.539Z",
+      "cooked": "<p>After discussing with the team, we observed that there is some slight ambiguity in the given graph. So we have decided to give the marks to Option 2 or Option 4.<br>\nIf you mark option 2 or option 4, you will get full marks for this question.</p>\n<p>Thanks for informing us.</p>",
+      "post_number": 16,
+      "topic_id": 144775,
+      "url": "/t/end-term-ct-clarification/144775/16"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 32349,
+        "username": "mr.sheikhazad",
+        "name": "Sheikh Azad",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png",
+        "post_count": 6,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 34764,
+        "username": "24f2004399",
+        "name": "Shreeya Tapaswi ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png",
+        "post_count": 6,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 43,
+        "username": "PiyushW",
+        "name": "Piyush Wairale",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "post_count": 3,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 30508,
+        "username": "24f2002850",
+        "name": "Aryan Bhardwaj",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002850/{size}/103428_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 30655,
+        "username": "24f2001045",
+        "name": "Divya ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2001045/{size}/106323_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22224,
+        "username": "Sagan",
+        "name": "Sagandeep Kaur",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 34764,
+      "username": "24f2004399",
+      "name": "Shreeya Tapaswi ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2004399/{size}/67451_2.png"
+    },
+    "last_poster": {
+      "id": 32349,
+      "username": "mr.sheikhazad",
+      "name": "Sheikh Azad",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png"
+    },
+    "links": [
+      {
+        "url": "https://drive.google.com/drive/folders/14wV7AZbPEEec4zWmZTOb7MS34Yd1wZ4m",
+        "title": "FN - Google Drive",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 6,
+        "user_id": 34764,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1037 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 707097,
+        "name": "Sony",
+        "username": "Sony",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sony/{size}/74196_2.png",
+        "created_at": "2025-12-08T07:38:16.723Z",
+        "cooked": "<p>Could some one please explain the 256 in this slide and list out few subsets for understanding.</p>\n<p>Thank you!</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/2/522764973e272dfcb960408805520e56fc1e4724.jpeg\" data-download-href=\"/uploads/short-url/bILyc8RX1BZ75vTDIWCSWKw8fPe.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/2/522764973e272dfcb960408805520e56fc1e4724_2_690x331.jpeg\" alt=\"image\" data-base62-sha1=\"bILyc8RX1BZ75vTDIWCSWKw8fPe\" width=\"690\" height=\"331\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/2/522764973e272dfcb960408805520e56fc1e4724_2_690x331.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/2/522764973e272dfcb960408805520e56fc1e4724_2_1035x496.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/2/522764973e272dfcb960408805520e56fc1e4724.jpeg 2x\" data-dominant-color=\"EEEEEF\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1129×542 88.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-12-08T07:38:16.723Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 6.6,
+        "yours": false,
+        "topic_id": 193160,
+        "topic_slug": "explanation-for-slide",
+        "display_username": "Sony",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17500,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/explanation-for-slide/193160/1",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 707117,
+        "name": "Preethy Parthasarathy",
+        "username": "Preethy",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/preethy/{size}/143098_2.png",
+        "created_at": "2025-12-08T08:45:09.859Z",
+        "cooked": "<p>The 256 is the subset of the set of 8 outcomes. 8 would be the sample space and the 256 can be considered as all possible events. To simplify, just consider 1 coin toss. The possible outcomes of a single coin toss is either a head or a tail. So the sample sample space cardinality is 2 i.e. Set of (head, tail). Now if you think of all possible events for this single coin toss, it would be 2^2 = 4. This would include null set (no outcome), single outcome of head, single outcome of tail and both outcomes, i.e the sample space. So total 4 subsets. In set theory, if the set cardinality is n, then the number of subsets is 2^n. That is what is applied here. Hope this makes sense.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-12-08T08:47:48.836Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 26.2,
+        "yours": false,
+        "topic_id": 193160,
+        "topic_slug": "explanation-for-slide",
+        "display_username": "Preethy Parthasarathy",
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 891,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50732,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/explanation-for-slide/193160/2",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 707131,
+        "name": "Sony",
+        "username": "Sony",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sony/{size}/74196_2.png",
+        "created_at": "2025-12-08T09:57:32.485Z",
+        "cooked": "<p>Thank you. Nice explanation.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-12-08T09:57:32.485Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 20.2,
+        "yours": false,
+        "topic_id": 193160,
+        "topic_slug": "explanation-for-slide",
+        "display_username": "Sony",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 50732,
+          "username": "Preethy",
+          "name": "Preethy Parthasarathy",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/preethy/{size}/143098_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17500,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/explanation-for-slide/193160/3",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      707097,
+      707117,
+      707131
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      277
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 341,
+      "name": "term2-2025",
+      "slug": "term2-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Explanation for slide",
+  "id": 193160,
+  "title": "Explanation for slide",
+  "posts_count": 3,
+  "created_at": "2025-12-08T07:38:16.552Z",
+  "views": 39,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2025-12-08T09:57:32.485Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "explanation-for-slide",
+  "category_id": 24,
+  "word_count": 164,
+  "deleted_at": null,
+  "user_id": 17500,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/2/522764973e272dfcb960408805520e56fc1e4724_2_1024x491.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_193160",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1129,
+      "height": 542,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/2/522764973e272dfcb960408805520e56fc1e4724.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 491,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/2/522764973e272dfcb960408805520e56fc1e4724_2_1024x491.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "L10.1: Subsets of coin toss samples (2^8) not clear",
+      "id": 41590,
+      "title": "L10.1: Subsets of coin toss samples (2^8) not clear",
+      "slug": "l10-1-subsets-of-coin-toss-samples-2-8-not-clear",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/2/22f3d7c3c5706070db9d35bd988519d9867a7477.jpeg",
+      "created_at": "2022-03-24T07:15:18.530Z",
+      "last_posted_at": "2022-03-24T12:41:44.465Z",
+      "bumped": true,
+      "bumped_at": "2022-03-24T12:41:44.465Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 12,
+          "name": "week-10",
+          "slug": "week-10"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 41,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 11222,
+            "username": "Bhupesh",
+            "name": "Bhupesh Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bhupesh/{size}/16011_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6463,
+            "username": "21f2000548",
+            "name": "Sakshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000548/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in acceptance set",
+      "id": 171693,
+      "title": "Doubt in acceptance set",
+      "slug": "doubt-in-acceptance-set",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/1/7104eab5b8c2d6923d9ef7e8b2bb660aeda2c4b4_2_1024x753.jpeg",
+      "created_at": "2025-04-03T13:58:00.964Z",
+      "last_posted_at": "2025-04-04T03:05:45.853Z",
+      "bumped": true,
+      "bumped_at": "2025-04-04T03:05:45.853Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 29,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 39811,
+            "username": "poonam.gupta",
+            "name": "Poonam Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/poonam.gupta/{size}/111576_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 39044,
+            "username": "PrinceDixit",
+            "name": "Prince",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/princedixit/{size}/149374_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 1 | AQ 1.6 Question 7",
+      "id": 163066,
+      "title": "Week 1 | AQ 1.6 Question 7",
+      "slug": "week-1-aq-1-6-question-7",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/2/52b9af3457ff8ac4e7e2375323b9cb67a139fdf3.jpeg",
+      "created_at": "2025-01-13T08:12:30.657Z",
+      "last_posted_at": "2025-01-13T12:06:51.961Z",
+      "bumped": true,
+      "bumped_at": "2025-01-13T12:06:51.961Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 340,
+          "name": "term1-2025",
+          "slug": "term1-2025"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 41,
+      "category_id": 18,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42676,
+            "username": "iitm_student",
+            "name": "Anupam ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitm_student/{size}/164819_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 6 aq6.3",
+      "id": 68039,
+      "title": "Week 6 aq6.3",
+      "slug": "week-6-aq6-3",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/3/f3d30f0269d7515c5df9d74cbc40ffa7bc731403.png",
+      "created_at": "2022-10-18T04:00:41.662Z",
+      "last_posted_at": "2022-10-18T04:43:54.498Z",
+      "bumped": true,
+      "bumped_at": "2022-10-18T04:43:54.498Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 8,
+          "name": "week-6",
+          "slug": "week-6"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 51,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14816,
+            "username": "22f2001125",
+            "name": "Hasmukh Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001125/{size}/16824_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 1 stats",
+      "id": 49880,
+      "title": "Week 1 stats",
+      "slug": "week-1-stats",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2022-05-23T14:00:49.328Z",
+      "last_posted_at": "2022-05-24T03:27:18.979Z",
+      "bumped": true,
+      "bumped_at": "2022-05-24T03:27:18.979Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 37,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8486,
+            "username": "Saranath",
+            "name": "Saranath",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/c37758/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 707117,
+      "username": "Preethy",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/preethy/{size}/143098_2.png",
+      "created_at": "2025-12-08T08:45:09.859Z",
+      "cooked": "<p>The 256 is the subset of the set of 8 outcomes. 8 would be the sample space and the 256 can be considered as all possible events. To simplify, just consider 1 coin toss. The possible outcomes of a single coin toss is either a head or a tail. So the sample sample space cardinality is 2 i.e. Set of (head, tail). Now if you think of all possible events for this single coin toss, it would be 2^2 = 4. This would include null set (no outcome), single outcome of head, single outcome of tail and both outcomes, i.e the sample space. So total 4 subsets. In set theory, if the set cardinality is n, then the number of subsets is 2^n. That is what is applied here. Hope this makes sense.</p>",
+      "post_number": 2,
+      "topic_id": 193160,
+      "url": "/t/explanation-for-slide/193160/2",
+      "accepter_username": "MursleenK"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 17500,
+        "username": "Sony",
+        "name": "Sony",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sony/{size}/74196_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 50732,
+        "username": "Preethy",
+        "name": "Preethy Parthasarathy",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/preethy/{size}/143098_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 891,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 17500,
+      "username": "Sony",
+      "name": "Sony",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sony/{size}/74196_2.png"
+    },
+    "last_poster": {
+      "id": 17500,
+      "username": "Sony",
+      "name": "Sony",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sony/{size}/74196_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

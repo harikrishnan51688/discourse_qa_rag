@@ -1,0 +1,1764 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 461833,
+        "name": "Mayukh Mandal",
+        "username": "23f2001984",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png",
+        "created_at": "2024-04-27T05:27:01.057Z",
+        "cooked": "<p>Isn’t the solution sheet available for mock exams shared in the portal as I can’t find them?<br>\nI want to see for the answers of mock exams especially the end term mock.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:27:01.057Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 12.2,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Mayukh Mandal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21257,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/1",
+        "can_assign": false,
+        "user_cakedate": "2023-07-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 461836,
+        "name": "Kaushik Gaur",
+        "username": "23f1000687",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png",
+        "created_at": "2024-04-27T05:31:11.361Z",
+        "cooked": "<p>Go through the mocks quizzes section you can find there else … <a href=\"https://drive.google.com/drive/folders/1EUIS4KaoWpyE6M_m34QBUP7_9aYWgAtm\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">mock solution - Google Drive</a></p>\n<p>hope it helps</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:31:11.361Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 35,
+        "readers_count": 34,
+        "score": 12.0,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Kaushik Gaur",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/drive/folders/1EUIS4KaoWpyE6M_m34QBUP7_9aYWgAtm",
+            "internal": false,
+            "reflection": false,
+            "title": "mock solution - Google Drive",
+            "clicks": 12
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16340,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/2",
+        "can_assign": false,
+        "user_cakedate": "2023-01-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461839,
+        "name": "Mayukh Mandal",
+        "username": "23f2001984",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png",
+        "created_at": "2024-04-27T05:35:47.516Z",
+        "cooked": "<p>Thanks for the same but aren’t the official solutions available like they provide it on a typed sheet?</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:35:47.516Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 10.4,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Mayukh Mandal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 16340,
+          "username": "23f1000687",
+          "name": "Kaushik Gaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21257,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/3",
+        "can_assign": false,
+        "user_cakedate": "2023-07-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461843,
+        "name": "Kaushik Gaur",
+        "username": "23f1000687",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png",
+        "created_at": "2024-04-27T05:47:27.016Z",
+        "cooked": "<p>it’s official solutions provided by iitm in previous term but i have another pdf …here it is <a href=\"https://s.amsu.ng/NRSVtGRQW22N\" rel=\"noopener nofollow ugc\">https://s.amsu.ng/NRSVtGRQW22N</a></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:47:27.016Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 9.8,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Kaushik Gaur",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://s.amsu.ng/NRSVtGRQW22N",
+            "internal": false,
+            "reflection": false,
+            "clicks": 8
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 21257,
+          "username": "23f2001984",
+          "name": "Mayukh Mandal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16340,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/4",
+        "can_assign": false,
+        "user_cakedate": "2023-01-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461846,
+        "name": "Mayukh Mandal",
+        "username": "23f2001984",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png",
+        "created_at": "2024-04-27T05:49:07.860Z",
+        "cooked": "<p>It’s showing bad request page error</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:49:07.860Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 9.8,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Mayukh Mandal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 16340,
+          "username": "23f1000687",
+          "name": "Kaushik Gaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21257,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/5",
+        "can_assign": false,
+        "user_cakedate": "2023-07-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461848,
+        "name": "Kaushik Gaur",
+        "username": "23f1000687",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png",
+        "created_at": "2024-04-27T05:51:15.966Z",
+        "cooked": "<aside class=\"onebox googledrive\" data-onebox-src=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\">\n  <header class=\"source\">\n\n      <a href=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\">drive.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n      <a href=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"googledocs-onebox-logo g-drive-logo\"></span></a>\n\n\n\n<h3><a href=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\">Stats 2 EndTerm Mock sols .pdf</a></h3>\n\n<p>Google Drive file.</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p>Now its opening right?</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:51:15.966Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 24.8,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Kaushik Gaur",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk",
+            "internal": false,
+            "reflection": false,
+            "title": "Stats 2 EndTerm Mock sols .pdf - Google Drive",
+            "clicks": 11
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 21257,
+          "username": "23f2001984",
+          "name": "Mayukh Mandal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16340,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/6",
+        "can_assign": false,
+        "user_cakedate": "2023-01-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461850,
+        "name": "Mayukh Mandal",
+        "username": "23f2001984",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png",
+        "created_at": "2024-04-27T05:56:10.303Z",
+        "cooked": "<p>Yes thank you very much<br>\nI wonder why isn’t this available on the portal</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T05:56:10.303Z",
+        "reply_count": 1,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 9.6,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Mayukh Mandal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 16340,
+          "username": "23f1000687",
+          "name": "Kaushik Gaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21257,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/7",
+        "can_assign": false,
+        "user_cakedate": "2023-07-07",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461855,
+        "name": "Kaushik Gaur",
+        "username": "23f1000687",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png",
+        "created_at": "2024-04-27T06:04:00.937Z",
+        "cooked": "<p>I don’t know but ALLLLL the bessttt for endterm exam <img src=\"https://emoji.discourse-cdn.com/google/handshake.png?v=12\" title=\":handshake:\" class=\"emoji\" alt=\":handshake:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/google/fist.png?v=12\" title=\":fist:\" class=\"emoji\" alt=\":fist:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/google/+1.png?v=12\" title=\":+1:\" class=\"emoji\" alt=\":+1:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T06:04:00.937Z",
+        "reply_count": 1,
+        "reply_to_post_number": 7,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 24.2,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Kaushik Gaur",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 21257,
+          "username": "23f2001984",
+          "name": "Mayukh Mandal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16340,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/8",
+        "can_assign": false,
+        "user_cakedate": "2023-01-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 461856,
+        "name": "Mayukh Mandal",
+        "username": "23f2001984",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png",
+        "created_at": "2024-04-27T06:05:06.344Z",
+        "cooked": "<p>Same to you bro <img src=\"https://emoji.discourse-cdn.com/google/+1.png?v=12\" title=\":+1:\" class=\"emoji\" alt=\":+1:\" loading=\"lazy\" width=\"20\" height=\"20\"> <img src=\"https://emoji.discourse-cdn.com/google/100.png?v=12\" title=\":100:\" class=\"emoji\" alt=\":100:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 9,
+        "updated_at": "2024-04-27T06:05:06.344Z",
+        "reply_count": 0,
+        "reply_to_post_number": 8,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 24.4,
+        "yours": false,
+        "topic_id": 127687,
+        "topic_slug": "solutions-for-mock-exams",
+        "display_username": "Mayukh Mandal",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 16340,
+          "username": "23f1000687",
+          "name": "Kaushik Gaur",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21257,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solutions-for-mock-exams/127687/9",
+        "can_assign": false,
+        "user_cakedate": "2023-07-07",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      461833,
+      461836,
+      461839,
+      461843,
+      461846,
+      461848,
+      461850,
+      461855,
+      461856
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      867
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 37,
+      "name": "operational",
+      "slug": "operational"
+    },
+    {
+      "id": 188,
+      "name": "course-portal",
+      "slug": "course-portal"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Solutions for Mock Exams",
+  "id": 127687,
+  "title": "Solutions for Mock Exams",
+  "posts_count": 9,
+  "created_at": "2024-04-27T05:27:00.904Z",
+  "views": 40,
+  "reply_count": 7,
+  "like_count": 3,
+  "last_posted_at": "2024-04-27T06:05:06.344Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "solutions-for-mock-exams",
+  "category_id": 24,
+  "word_count": 153,
+  "deleted_at": null,
+  "user_id": 21257,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_127687",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 9,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Mock Test End term Solution document not available in portal",
+      "id": 60430,
+      "title": "Mock Test End term Solution document not available in portal",
+      "slug": "mock-test-end-term-solution-document-not-available-in-portal",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2022-08-05T01:50:46.578Z",
+      "last_posted_at": "2022-08-05T10:28:56.527Z",
+      "bumped": true,
+      "bumped_at": "2022-08-05T10:28:56.527Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 91,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6290,
+            "username": "21f2000549",
+            "name": "Ramesh Kumar chandran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000549/{size}/40_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8470,
+            "username": "21f1002538",
+            "name": "Rishabh Singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1002538/{size}/79946_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8489,
+            "username": "21f2000817",
+            "name": "Sachin Panchal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000817/{size}/14200_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 1909,
+            "username": "Sumit26",
+            "name": "Sumit Pandey",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/5fc32e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Solutions to end sem mock",
+      "id": 85218,
+      "title": "Solutions to end sem mock",
+      "slug": "solutions-to-end-sem-mock",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-04-28T12:03:13.248Z",
+      "last_posted_at": "2023-04-29T00:59:34.346Z",
+      "bumped": true,
+      "bumped_at": "2023-04-29T00:59:34.346Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 19,
+          "name": "stats-2",
+          "slug": "stats-2"
+        },
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 66,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 8769,
+            "username": "21f3001317",
+            "name": "Bhumika Bose",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/43a26b/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "April 2023 | Statistics-II | End Term mock exam | Is there any detailed solution published?",
+      "id": 85019,
+      "title": "April 2023 | Statistics-II | End Term mock exam | Is there any detailed solution published?",
+      "slug": "april-2023-statistics-ii-end-term-mock-exam-is-there-any-detailed-solution-published",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-04-26T18:05:46.905Z",
+      "last_posted_at": "2023-04-27T05:08:57.439Z",
+      "bumped": true,
+      "bumped_at": "2023-04-27T05:08:57.439Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 75,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7633,
+            "username": "bahni",
+            "name": "Bahni",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bahni/{size}/13869_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Mock test for end term",
+      "id": 42857,
+      "title": "Mock test for end term",
+      "slug": "mock-test-for-end-term",
+      "posts_count": 7,
+      "reply_count": 3,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2022-03-30T07:34:39.504Z",
+      "last_posted_at": "2022-03-31T11:28:44.491Z",
+      "bumped": true,
+      "bumped_at": "2022-03-31T11:28:44.491Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 53,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 7861,
+            "username": "21f2001488",
+            "name": "Uma Nageshwaran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001488/{size}/25002_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6596,
+            "username": "21f2001522",
+            "name": "Vedanshi  Tewari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001522/{size}/346_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6463,
+            "username": "21f2000548",
+            "name": "Sakshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000548/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 1486,
+            "username": "Sandeep_jha",
+            "name": "Sandeep kumar jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sandeep_jha/{size}/83_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats 2 unable to find end term mock solutions pdf",
+      "id": 100561,
+      "title": "Stats 2 unable to find end term mock solutions pdf",
+      "slug": "stats-2-unable-to-find-end-term-mock-solutions-pdf",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2023-09-01T17:13:43.660Z",
+      "last_posted_at": "2023-09-02T06:53:33.725Z",
+      "bumped": true,
+      "bumped_at": "2023-09-02T06:53:33.725Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 51,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 4836,
+            "username": "joseph",
+            "name": "joseph aswath",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/joseph/{size}/1646_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 15870,
+            "username": "22f3002374",
+            "name": "Anmol Sarraf",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002374/{size}/56939_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 13688,
+            "username": "21f3002219",
+            "name": "srinivas",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002219/{size}/109573_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 461848,
+      "username": "23f1000687",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png",
+      "created_at": "2024-04-27T05:51:15.966Z",
+      "cooked": "<aside class=\"onebox googledrive\" data-onebox-src=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\">\n  <header class=\"source\">\n\n      <a href=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\">drive.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n      <a href=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"googledocs-onebox-logo g-drive-logo\"></span></a>\n\n\n\n<h3><a href=\"https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\">Stats 2 EndTerm Mock sols .pdf</a></h3>\n\n<p>Google Drive file.</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p>Now its opening right?</p>",
+      "post_number": 6,
+      "topic_id": 127687,
+      "url": "/t/solutions-for-mock-exams/127687/6",
+      "accepter_username": "23f2001984"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 21257,
+        "username": "23f2001984",
+        "name": "Mayukh Mandal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png",
+        "post_count": 5,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 16340,
+        "username": "23f1000687",
+        "name": "Kaushik Gaur",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000687/{size}/67600_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 21257,
+      "username": "23f2001984",
+      "name": "Mayukh Mandal",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png"
+    },
+    "last_poster": {
+      "id": 21257,
+      "username": "23f2001984",
+      "name": "Mayukh Mandal",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001984/{size}/70940_2.png"
+    },
+    "links": [
+      {
+        "url": "https://drive.google.com/drive/folders/1EUIS4KaoWpyE6M_m34QBUP7_9aYWgAtm",
+        "title": "mock solution - Google Drive",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 12,
+        "user_id": 16340,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1CHOHieiUxTyJHRrcr4RcuYPuLsluYsm-/view?usp=drivesdk",
+        "title": "Stats 2 EndTerm Mock sols .pdf - Google Drive",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 11,
+        "user_id": 16340,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      },
+      {
+        "url": "https://s.amsu.ng/NRSVtGRQW22N",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 8,
+        "user_id": 16340,
+        "domain": "s.amsu.ng",
+        "root_domain": "amsu.ng"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

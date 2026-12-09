@@ -1,0 +1,1053 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 290752,
+        "name": "Imran Ashraf",
+        "username": "Imran1",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/imran1/{size}/99997_2.png",
+        "created_at": "2023-02-09T19:37:13.480Z",
+        "cooked": "<p>My specific doubt is on the topic: Properties of expected value</p>\n<p>My doubt is: How we get this value (E[X^2] = 4/6, E[XY] = -1/6, E[Y^2] = 4/6)</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880.jpeg\" data-download-href=\"/uploads/short-url/82PvlAqpEH6Ila2n2g4MS2g9LEs.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880_2_690x223.jpeg\" alt=\"image\" data-base62-sha1=\"82PvlAqpEH6Ila2n2g4MS2g9LEs\" width=\"690\" height=\"223\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880_2_690x223.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880_2_1035x334.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880_2_1380x446.jpeg 2x\" data-dominant-color=\"F5F5F5\"><div class=\"meta\">\n<svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">2089×677 135 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg>\n</div></a></div></p>\n<hr>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2023-02-09T19:37:13.480Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 7,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 40.4,
+        "yours": false,
+        "topic_id": 77415,
+        "topic_slug": "lecture-3-2-properties-of-expected-value",
+        "display_username": "Imran Ashraf",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "38634ef374c23940f6dd2a9ecf0c0586cb165880.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 12605,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/lecture-3-2-properties-of-expected-value/77415/1",
+        "can_assign": false,
+        "user_cakedate": "2022-05-01",
+        "user_birthdate": "1904-04-08",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 290804,
+        "name": "Avinash",
+        "username": "Avi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/avi/{size}/63312_2.png",
+        "created_at": "2023-02-10T05:12:36.588Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340.jpeg\" data-download-href=\"/uploads/short-url/3W6YjNa4nIwFuMbsJWNtEfmLZMA.jpeg?dl=1\" title=\"week3 Lec_doubt\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_327x500.jpeg\" alt=\"week3 Lec_doubt\" data-base62-sha1=\"3W6YjNa4nIwFuMbsJWNtEfmLZMA\" width=\"327\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_327x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_490x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_654x1000.jpeg 2x\" data-dominant-color=\"AEACAE\"><div class=\"meta\">\n<svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">week3 Lec_doubt</span><span class=\"informations\">839×1280 52.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg>\n</div></a></div></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2023-02-10T05:12:36.588Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 5,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 64.2,
+        "yours": false,
+        "topic_id": 77415,
+        "topic_slug": "lecture-3-2-properties-of-expected-value",
+        "display_username": "Avinash",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "1b983281905e732e914e3ba7fa835edcf01df340.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 2877,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/lecture-3-2-properties-of-expected-value/77415/2",
+        "can_assign": false,
+        "user_cakedate": "2021-04-30",
+        "user_birthdate": "1904-01-25",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 504693,
+        "name": "Palaniappa Prasanth",
+        "username": "23f1003034",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1003034/{size}/66927_2.png",
+        "created_at": "2024-07-22T05:36:03.781Z",
+        "cooked": "<p>So we just have to calculate the Expected values from the given joint PMF. Thanks.</p>\n<p>I assumed X~Uniform(0,1,-1)</p>\n<p>Thanks for the clarity.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-07-22T05:36:03.781Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 8,
+        "readers_count": 7,
+        "score": 1.6,
+        "yours": false,
+        "topic_id": 77415,
+        "topic_slug": "lecture-3-2-properties-of-expected-value",
+        "display_username": "Palaniappa Prasanth",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 2877,
+          "username": "Avi",
+          "name": "Avinash",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/avi/{size}/63312_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17543,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/lecture-3-2-properties-of-expected-value/77415/3",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      290752,
+      290804,
+      504693
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      1309
+    ],
+    [
+      3,
+      781
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Lecture 3.2: Properties of expected value",
+  "id": 77415,
+  "title": "Lecture 3.2: Properties of expected value",
+  "posts_count": 3,
+  "created_at": "2023-02-09T19:37:13.323Z",
+  "views": 43,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2024-07-22T05:36:03.781Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "lecture-3-2-properties-of-expected-value",
+  "category_id": 24,
+  "word_count": 70,
+  "deleted_at": null,
+  "user_id": 12605,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880_2_1024x331.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_77415",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 2089,
+      "height": 677,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 331,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/8/38634ef374c23940f6dd2a9ecf0c0586cb165880_2_1024x331.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Lec3.6 doubt",
+      "id": 119039,
+      "title": "Lec3.6 doubt",
+      "slug": "lec3-6-doubt",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/8/68a731e35e1fe11665b15841a0f61ec4250fd772_2_1024x382.jpeg",
+      "created_at": "2024-02-12T04:58:59.860Z",
+      "last_posted_at": "2024-02-12T07:54:27.925Z",
+      "bumped": true,
+      "bumped_at": "2024-02-12T07:54:27.925Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 12,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 19922,
+            "username": "23f2000738",
+            "name": "23",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/ba9def/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 16603,
+            "username": "23ds1000045",
+            "name": "SUKANYA S",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats 2 AQ3.2 question 6 and 7",
+      "id": 121940,
+      "title": "Stats 2 AQ3.2 question 6 and 7",
+      "slug": "stats-2-aq3-2-question-6-and-7",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/7/17e1e9ca2cbbfd552824618e00f64214650e4492_2_1024x499.png",
+      "created_at": "2024-02-24T07:29:33.514Z",
+      "last_posted_at": "2024-02-24T09:44:22.218Z",
+      "bumped": true,
+      "bumped_at": "2024-02-24T09:44:22.218Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 41,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 22579,
+            "username": "23f2004395",
+            "name": "Rudransh Mathur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004395/{size}/66812_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 22479,
+            "username": "23f2003845",
+            "name": "Harsh Shah",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/6f9a4e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 3 Activity Ques",
+      "id": 66613,
+      "title": "Week 3 Activity Ques",
+      "slug": "week-3-activity-ques",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/3/c3fa77c8e756a4fc680ae8bca67d6b11f90b1e62_2_472x1024.jpeg",
+      "created_at": "2022-10-04T16:01:31.034Z",
+      "last_posted_at": "2022-10-05T09:47:30.590Z",
+      "bumped": true,
+      "bumped_at": "2022-10-05T09:47:30.590Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 37,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7814,
+            "username": "21f3000049",
+            "name": "Tanish Rashm",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000049/{size}/31026_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 12028,
+            "username": "Kakashi_sensei",
+            "name": "Dharmik Patel",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kakashi_sensei/{size}/39331_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8486,
+            "username": "Saranath",
+            "name": "Saranath",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/c37758/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 14133,
+            "username": "22f2001209",
+            "name": "Samuela Abigail Mathew",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001209/{size}/48819_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "E[XY] for dependent variables",
+      "id": 119345,
+      "title": "E[XY] for dependent variables",
+      "slug": "e-xy-for-dependent-variables",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2024-02-15T12:19:47.570Z",
+      "last_posted_at": "2024-02-15T18:42:50.059Z",
+      "bumped": true,
+      "bumped_at": "2024-02-15T18:42:50.059Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 22,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 24008,
+            "username": "23ds3000040",
+            "name": "Syed Zakiyuddin",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds3000040/{size}/80850_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 25096,
+            "username": "23f3003971",
+            "name": "Shivanshu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3003971/{size}/66893_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Statistics AQ 3.5 2nd question",
+      "id": 126298,
+      "title": "Statistics AQ 3.5 2nd question",
+      "slug": "statistics-aq-3-5-2nd-question",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/5/d54f13ed62c5c8fcd9473d54643bae7876b740c2_2_1024x414.png",
+      "created_at": "2024-04-07T15:24:28.628Z",
+      "last_posted_at": "2024-04-07T15:45:45.913Z",
+      "bumped": true,
+      "bumped_at": "2024-04-07T15:45:45.913Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 28,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 14218,
+            "username": "22f2001465",
+            "name": "Saravana Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001465/{size}/45325_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 290804,
+      "username": "Avi",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/avi/{size}/63312_2.png",
+      "created_at": "2023-02-10T05:12:36.588Z",
+      "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340.jpeg\" data-download-href=\"/uploads/short-url/3W6YjNa4nIwFuMbsJWNtEfmLZMA.jpeg?dl=1\" title=\"week3 Lec_doubt\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_327x500.jpeg\" alt=\"week3 Lec_doubt\" data-base62-sha1=\"3W6YjNa4nIwFuMbsJWNtEfmLZMA\" width=\"327\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_327x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_490x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b983281905e732e914e3ba7fa835edcf01df340_2_654x1000.jpeg 2x\" data-dominant-color=\"AEACAE\"><div class=\"meta\">\n<svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">week3 Lec_doubt</span><span class=\"informations\">839×1280 52.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg>\n</div></a></div></p>",
+      "post_number": 2,
+      "topic_id": 77415,
+      "url": "/t/lecture-3-2-properties-of-expected-value/77415/2",
+      "accepter_username": "Imran1"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 17543,
+        "username": "23f1003034",
+        "name": "Palaniappa Prasanth",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1003034/{size}/66927_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 2877,
+        "username": "Avi",
+        "name": "Avinash",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/avi/{size}/63312_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 12605,
+        "username": "Imran1",
+        "name": "Imran Ashraf",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/imran1/{size}/99997_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 12605,
+      "username": "Imran1",
+      "name": "Imran Ashraf",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/imran1/{size}/99997_2.png"
+    },
+    "last_poster": {
+      "id": 17543,
+      "username": "23f1003034",
+      "name": "Palaniappa Prasanth",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1003034/{size}/66927_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

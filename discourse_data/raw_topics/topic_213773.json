@@ -1,0 +1,1106 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 826491,
+        "name": "Krishna Kumar Gupta",
+        "username": "26f1001914",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png",
+        "created_at": "2026-08-24T15:18:44.451Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf5fdafdf30fa30d34165457df4cf614fb90ea87.png\" data-download-href=\"/uploads/short-url/tAwcKKAnbgNINFbu4I8EHdegjfp.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf5fdafdf30fa30d34165457df4cf614fb90ea87.png\" alt=\"image\" data-base62-sha1=\"tAwcKKAnbgNINFbu4I8EHdegjfp\" width=\"633\" height=\"500\" data-dominant-color=\"F4F4F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">708×559 35 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/8/a8e1c0ecb8a7b134339ce65c3f43ac38ab963e86.png\" data-download-href=\"/uploads/short-url/o5ZTaQwOMxlXKW97IqEtXhoAfbw.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/8/a8e1c0ecb8a7b134339ce65c3f43ac38ab963e86_2_690x263.png\" alt=\"image\" data-base62-sha1=\"o5ZTaQwOMxlXKW97IqEtXhoAfbw\" width=\"690\" height=\"263\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/8/a8e1c0ecb8a7b134339ce65c3f43ac38ab963e86_2_690x263.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/8/a8e1c0ecb8a7b134339ce65c3f43ac38ab963e86.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/8/a8e1c0ecb8a7b134339ce65c3f43ac38ab963e86.png 2x\" data-dominant-color=\"F0F5F7\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">729×278 38.9 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nMy doubt is how option C is correct for this question , I was thinking that maybe 3rd index person is the host but i am not sure , please guide me regarding this</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-08-24T15:20:29.831Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 5.2,
+        "yours": false,
+        "topic_id": 213773,
+        "topic_slug": "doubt-in-g-a-week-09-q-no-13",
+        "display_username": "Krishna Kumar Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 59506,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-g-a-week-09-q-no-13/213773/1",
+        "can_assign": false,
+        "user_cakedate": "2026-05-30",
+        "user_birthdate": "1904-08-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 826586,
+        "name": "Mrinal",
+        "username": "Mrinal.exe",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mrinal.exe/{size}/151669_2.png",
+        "created_at": "2026-08-24T19:25:09.258Z",
+        "cooked": "<p>Post the actual question? You have posted the common info but i think the actual question is missing.</p>\n<p>And also post all the options.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-08-24T19:25:09.258Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 9.4,
+        "yours": false,
+        "topic_id": 213773,
+        "topic_slug": "doubt-in-g-a-week-09-q-no-13",
+        "display_username": "Mrinal",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25731,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-g-a-week-09-q-no-13/213773/2",
+        "can_assign": false,
+        "user_cakedate": "2024-01-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 826598,
+        "name": "Krishna Kumar Gupta",
+        "username": "26f1001914",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png",
+        "created_at": "2026-08-25T01:54:20.216Z",
+        "cooked": "<p>Sure !!</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/d/3ddea25c0cb5e9391899c5bb66d1027347a4a0fc.png\" data-download-href=\"/uploads/short-url/8Pk7gVGr6kmhsbwxEccUVJaNv3e.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/d/3ddea25c0cb5e9391899c5bb66d1027347a4a0fc.png\" alt=\"image\" data-base62-sha1=\"8Pk7gVGr6kmhsbwxEccUVJaNv3e\" width=\"558\" height=\"500\" data-dominant-color=\"F5F5F5\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">697×624 38.4 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/2/32f7e09418f88d65d6a2b545fc342791ff030e21.png\" data-download-href=\"/uploads/short-url/7gSWMvjzCDOu7aZJzp9qGvLBPsB.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/2/32f7e09418f88d65d6a2b545fc342791ff030e21_2_690x296.png\" alt=\"image\" data-base62-sha1=\"7gSWMvjzCDOu7aZJzp9qGvLBPsB\" width=\"690\" height=\"296\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/2/32f7e09418f88d65d6a2b545fc342791ff030e21_2_690x296.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/2/32f7e09418f88d65d6a2b545fc342791ff030e21.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/2/32f7e09418f88d65d6a2b545fc342791ff030e21.png 2x\" data-dominant-color=\"F6F8F9\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">723×311 29.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf41cb26b5ef6e16082b5c4dc2373809d4df3b99.png\" data-download-href=\"/uploads/short-url/tztNvb9RbY1brapFe5n0d28UDdn.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf41cb26b5ef6e16082b5c4dc2373809d4df3b99_2_631x500.png\" alt=\"image\" data-base62-sha1=\"tztNvb9RbY1brapFe5n0d28UDdn\" width=\"631\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/f/cf41cb26b5ef6e16082b5c4dc2373809d4df3b99_2_631x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf41cb26b5ef6e16082b5c4dc2373809d4df3b99.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf41cb26b5ef6e16082b5c4dc2373809d4df3b99.png 2x\" data-dominant-color=\"F2F6F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">760×602 85.2 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/1/c12cc7bdc4a3fbe434f569f2e5ecea8f1faac5b6.png\" data-download-href=\"/uploads/short-url/ryU5LyzqEaHldMiHsjX0XyFJoUu.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/1/c12cc7bdc4a3fbe434f569f2e5ecea8f1faac5b6_2_690x358.png\" alt=\"image\" data-base62-sha1=\"ryU5LyzqEaHldMiHsjX0XyFJoUu\" width=\"690\" height=\"358\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/1/c12cc7bdc4a3fbe434f569f2e5ecea8f1faac5b6_2_690x358.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/1/c12cc7bdc4a3fbe434f569f2e5ecea8f1faac5b6.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/1/c12cc7bdc4a3fbe434f569f2e5ecea8f1faac5b6.png 2x\" data-dominant-color=\"F4F7F9\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">765×398 45.6 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-08-25T01:54:20.216Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 9.2,
+        "yours": false,
+        "topic_id": 213773,
+        "topic_slug": "doubt-in-g-a-week-09-q-no-13",
+        "display_username": "Krishna Kumar Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 25731,
+          "username": "Mrinal.exe",
+          "name": "Mrinal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mrinal.exe/{size}/151669_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 59506,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-g-a-week-09-q-no-13/213773/3",
+        "can_assign": false,
+        "user_cakedate": "2026-05-30",
+        "user_birthdate": "1904-08-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 826666,
+        "name": "Mrinal",
+        "username": "Mrinal.exe",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mrinal.exe/{size}/151669_2.png",
+        "created_at": "2026-08-25T09:27:48.627Z",
+        "cooked": "<p>You just need to focus on two points for this:</p>\n<ol>\n<li>An invitee can invite exactly one person.</li>\n<li>The host can send multiple invitations but does not accept any.</li>\n</ol>\n<p>Now, in <strong>option (a)</strong> - node 0 has two incoming edges, which means it accepted 2 invites. This is not possible.</p>\n<p>In <strong>option (b)</strong> - node 1 is inviting both 2 and 4. This is possible only if node 1 is the host, but node 1 is also receiving an invitation from 0.</p>\n<p>In <strong>option (c)</strong> - all conditions are satisfied.</p>\n<p>In <strong>option (d)</strong> - again, node 1 is sending multiple invites (which would make it the host), but it is also receiving an invite from 0. Additionally, node 3 is also sending multiple invites.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-08-25T09:27:48.627Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 23.0,
+        "yours": false,
+        "topic_id": 213773,
+        "topic_slug": "doubt-in-g-a-week-09-q-no-13",
+        "display_username": "Mrinal",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "reply_to_user": {
+          "id": 59506,
+          "username": "26f1001914",
+          "name": "Krishna Kumar Gupta",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25731,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-g-a-week-09-q-no-13/213773/4",
+        "can_assign": false,
+        "user_cakedate": "2024-01-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 826964,
+        "name": "Krishna Kumar Gupta",
+        "username": "26f1001914",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png",
+        "created_at": "2026-08-26T07:45:14.555Z",
+        "cooked": "<p>Thankyou !! I got it , in option (c) 3 is the host .</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-08-26T07:45:14.555Z",
+        "reply_count": 0,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 2.4,
+        "yours": false,
+        "topic_id": 213773,
+        "topic_slug": "doubt-in-g-a-week-09-q-no-13",
+        "display_username": "Krishna Kumar Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 25731,
+          "username": "Mrinal.exe",
+          "name": "Mrinal",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mrinal.exe/{size}/151669_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 59506,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-g-a-week-09-q-no-13/213773/5",
+        "can_assign": false,
+        "user_cakedate": "2026-05-30",
+        "user_birthdate": "1904-08-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      826491,
+      826586,
+      826598,
+      826666,
+      826964
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      107
+    ],
+    [
+      3,
+      106
+    ],
+    [
+      5,
+      105
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    },
+    {
+      "id": 270,
+      "name": "graded-assignment",
+      "slug": "graded-assignment"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in G.A. Week 09 Q.No. 13",
+  "id": 213773,
+  "title": "Doubt in G.A. Week 09 Q.No. 13",
+  "posts_count": 5,
+  "created_at": "2026-08-24T15:18:44.299Z",
+  "views": 35,
+  "reply_count": 3,
+  "like_count": 1,
+  "last_posted_at": "2026-08-26T07:45:14.555Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-g-a-week-09-q-no-13",
+  "category_id": 20,
+  "word_count": 219,
+  "deleted_at": null,
+  "user_id": 59506,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf5fdafdf30fa30d34165457df4cf614fb90ea87.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_213773",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 5,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 708,
+      "height": 559,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/f/cf5fdafdf30fa30d34165457df4cf614fb90ea87.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in Graded Week9 Q13",
+      "id": 98731,
+      "title": "Doubt in Graded Week9 Q13",
+      "slug": "doubt-in-graded-week9-q13",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/8/a89fbcf7793d7ce768331da772f910ecca49a613_2_1024x576.png",
+      "created_at": "2023-08-12T07:09:42.550Z",
+      "last_posted_at": "2023-08-12T08:58:16.037Z",
+      "bumped": true,
+      "bumped_at": "2023-08-12T08:58:16.037Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 24,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 20262,
+            "username": "Unais",
+            "name": "Mohamed Unais T",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/unais/{size}/75209_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18977,
+            "username": "23f2000206",
+            "name": "Diya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000206/{size}/67290_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "GA Q13 CT Foundation",
+      "id": 144244,
+      "title": "GA Q13 CT Foundation",
+      "slug": "ga-q13-ct-foundation",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/a/babcfb927ca90e3289cb8ad373cb3a95a1dc2f59_2_1024x644.png",
+      "created_at": "2024-08-28T11:42:34.474Z",
+      "last_posted_at": "2024-08-28T13:57:22.069Z",
+      "bumped": true,
+      "bumped_at": "2024-08-28T13:57:22.069Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 18,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 27685,
+            "username": "Vishal_Choudhury09",
+            "name": "Vishal Choudhury",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vishal_choudhury09/{size}/67677_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 33679,
+            "username": "palashshimpi",
+            "name": "Palash Tushar Shimpi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/palashshimpi/{size}/104678_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 7 graded assignment doubt",
+      "id": 36050,
+      "title": "Week 7 graded assignment doubt",
+      "slug": "week-7-graded-assignment-doubt",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/9/89dd4963006386d6f582192dbe5087fca5b2b4e0_2_498x1024.jpeg",
+      "created_at": "2022-02-24T13:12:02.693Z",
+      "last_posted_at": "2022-02-25T06:41:20.844Z",
+      "bumped": true,
+      "bumped_at": "2022-02-25T06:41:20.844Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 24,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8449,
+            "username": "arjun_pukale",
+            "name": "Arjun Pukale",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/arjun_pukale/{size}/14252_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 27,
+            "username": "Deepak99",
+            "name": "Deepak Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/deepak99/{size}/13774_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Graded Assignment 7, question 13",
+      "id": 21527,
+      "title": "Graded Assignment 7, question 13",
+      "slug": "graded-assignment-7-question-13",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2021-11-20T18:59:56.434Z",
+      "last_posted_at": "2021-11-21T00:03:23.100Z",
+      "bumped": true,
+      "bumped_at": "2021-11-21T00:03:23.100Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 26,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6772,
+            "username": "21f2001084_raavee",
+            "name": "Raavee Maheshwari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001084_raavee/{size}/1109_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 5135,
+            "username": "MohanrajNandhi",
+            "name": "Mohanraj Nandhi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mohanrajnandhi/{size}/1185_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Discrepancy observed In Computational Thinking Graded Assignment Week 9 Question 13",
+      "id": 220753,
+      "title": "Discrepancy observed In Computational Thinking Graded Assignment Week 9 Question 13",
+      "slug": "discrepancy-observed-in-computational-thinking-graded-assignment-week-9-question-13",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/3/d34d0d25462b0e46e46965a66681e8c04b02c356.png",
+      "created_at": "2026-11-28T07:16:01.444Z",
+      "last_posted_at": "2026-11-28T07:16:01.589Z",
+      "bumped": true,
+      "bumped_at": "2026-11-28T07:16:01.589Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        },
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 20,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 61038,
+            "username": "26f2002333",
+            "name": "Hirdyansh ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2002333/{size}/111191_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 826666,
+      "username": "Mrinal.exe",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mrinal.exe/{size}/151669_2.png",
+      "created_at": "2026-08-25T09:27:48.627Z",
+      "cooked": "<p>You just need to focus on two points for this:</p>\n<ol>\n<li>An invitee can invite exactly one person.</li>\n<li>The host can send multiple invitations but does not accept any.</li>\n</ol>\n<p>Now, in <strong>option (a)</strong> - node 0 has two incoming edges, which means it accepted 2 invites. This is not possible.</p>\n<p>In <strong>option (b)</strong> - node 1 is inviting both 2 and 4. This is possible only if node 1 is the host, but node 1 is also receiving an invitation from 0.</p>\n<p>In <strong>option (c)</strong> - all conditions are satisfied.</p>\n<p>In <strong>option (d)</strong> - again, node 1 is sending multiple invites (which would make it the host), but it is also receiving an invite from 0. Additionally, node 3 is also sending multiple invites.</p>",
+      "post_number": 4,
+      "topic_id": 213773,
+      "url": "/t/doubt-in-g-a-week-09-q-no-13/213773/4"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 59506,
+        "username": "26f1001914",
+        "name": "Krishna Kumar Gupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 25731,
+        "username": "Mrinal.exe",
+        "name": "Mrinal",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mrinal.exe/{size}/151669_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 59506,
+      "username": "26f1001914",
+      "name": "Krishna Kumar Gupta",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png"
+    },
+    "last_poster": {
+      "id": 59506,
+      "username": "26f1001914",
+      "name": "Krishna Kumar Gupta",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1108 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 538631,
+        "name": "HARSH BHASKAR",
+        "username": "H.BHASKAR_934",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "created_at": "2024-10-08T13:44:15.290Z",
+        "cooked": "<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/e/ee259df93dd9f366bbfe488a037a9fbf03c54629.png\" alt=\"image\" data-base62-sha1=\"xYKeozol5eqyrKLjwaaAShgZt57\" width=\"644\" height=\"253\"><br>\nMy doubt is that should X here stores the first encountered city or the least encountered city.</p>\n<p>For instance If madurai is first encountered, C will become 1 &lt;Y. So thus Y will become 1 and X will become madurai. Now whatever city we counter, A/B/C/D value can’t be less than Y i.e. 1. Thus X will never be again updated and will store first encounter city only.</p>\n<p>Is the reasoning correct.</p>\n<p>Also I have doubt that if we first go to step 6 and suppose the first card does not contain Chennai then A will remain 0. So again it is &lt;Y and thus Y should store 0 only and X should be Chennai only.<br>\nIs this reasoning correct or the second condition will not be checked until first one becomes true?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-10-08T13:44:15.290Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 14.0,
+        "yours": false,
+        "topic_id": 151655,
+        "topic_slug": "doubt-in-ct-1",
+        "display_username": "HARSH BHASKAR",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39132,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-1/151655/1",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 538779,
+        "name": "HARSH BHASKAR",
+        "username": "H.BHASKAR_934",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "created_at": "2024-10-09T03:01:55.783Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a>  <a class=\"mention\" href=\"/u/manidipa2001\">@Manidipa2001</a>  please answer</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-10-09T03:35:48.546Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 8.0,
+        "yours": false,
+        "topic_id": 151655,
+        "topic_slug": "doubt-in-ct-1",
+        "display_username": "HARSH BHASKAR",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39132,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-1/151655/2",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 538823,
+        "name": "ADITI KRISHANA",
+        "username": "Krishnaaditi",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/c89c15/{size}.png",
+        "created_at": "2024-10-09T05:07:39.360Z",
+        "cooked": "<p>Let us first understand what the psuedocode is telling us to do:</p>\n<h3><a name=\"p-538823-understanding-the-pseudocode-1\" class=\"anchor\" href=\"#p-538823-understanding-the-pseudocode-1\" aria-label=\"Heading link\"></a>Understanding the Pseudocode:</h3>\n<ol>\n<li><strong>Variables</strong>:</li>\n</ol>\n<ul>\n<li>Variables <strong>A, B, C, D</strong> correspond to the counters for different cities (“Chennai”, “Bengaluru”, “Madurai”, “Vellore”).</li>\n<li><strong>Y</strong> is initialized to 100 and will store the minimum value encountered in any of the variables (A, B, C, D).</li>\n<li><strong>X</strong> is initialized to “None” and will store the name of the city that corresponds to the minimum value when the condition is true.</li>\n</ul>\n<ol start=\"2\">\n<li><strong>Steps 6–9</strong>:</li>\n</ol>\n<ul>\n<li>For each card, the corresponding variable (A, B, C, D) gets incremented by 1 based on the city.</li>\n<li>The pseudocode then checks if the updated variable (A, B, C, D) is <strong>less than Y</strong>.</li>\n<li>If the condition holds true (i.e., the variable is less than Y), <strong>Y is updated to the new value of the variable</strong>, and <strong>X is updated to store the name of the city</strong>.</li>\n</ul>\n<p>So now clarification for your doubts:</p>\n<h4><a name=\"p-538823-h-1-should-x-store-the-first-encountered-city-or-the-least-encountered-city-2\" class=\"anchor\" href=\"#p-538823-h-1-should-x-store-the-first-encountered-city-or-the-least-encountered-city-2\" aria-label=\"Heading link\"></a>1. <strong>Should X store the first encountered city or the least encountered city?</strong></h4>\n<p>Your reasoning is correct. <strong>X will store the first city that satisfies the condition</strong> (<code>A &lt; Y</code>, <code>B &lt; Y</code>, etc.).</p>\n<ul>\n<li>Let’s say “Madurai” is encountered first, so <strong>C is incremented</strong> and becomes 1.</li>\n<li>Since <strong>C &lt; Y</strong> (1 &lt; 100), <strong>Y is updated to 1</strong>, and <strong>X is updated to “Madurai”</strong>.</li>\n</ul>\n<p>Now, for any subsequent cards, no city variable (A, B, C, or D) will be less than <strong>Y = 1</strong> because all variables are initialized to 0, and incrementing them will make them at least 1. As a result, <strong>X will not be updated again</strong> after this point.</p>\n<p>So, in this case, <strong>X will store “Madurai”</strong> and will not change, as no future city will have a counter less than 1.</p>\n<h4><a name=\"p-538823-h-2-what-happens-if-the-first-card-is-not-chennai-3\" class=\"anchor\" href=\"#p-538823-h-2-what-happens-if-the-first-card-is-not-chennai-3\" aria-label=\"Heading link\"></a>2. <strong>What happens if the first card is not “Chennai”?</strong></h4>\n<p>If the first card is not “Chennai”, the value of <strong>A</strong> will remain 0. Here’s what happens next:</p>\n<ul>\n<li><strong>A &lt; Y</strong> (0 &lt; 100) is still true, but <strong>A will not be updated unless the card contains “Chennai”</strong> (Step 6).</li>\n<li>If the first card is for another city (say “Bengaluru”), then <strong>B</strong> will be incremented and checked instead of <strong>A</strong>. So, <strong>X will not be updated to “Chennai”</strong>, but instead to whichever city passes the condition first (in this case, “Bengaluru” if it satisfies <code>B &lt; Y</code>).</li>\n</ul>\n<p>Thus, the second condition (<code>A &lt; Y</code>) is <strong>only evaluated if the city is “Chennai”</strong>. The condition won’t be checked for other cities until the corresponding city is encountered.</p>\n<hr>\n<h3><a name=\"p-538823-conclusion-4\" class=\"anchor\" href=\"#p-538823-conclusion-4\" aria-label=\"Heading link\"></a>Conclusion:</h3>\n<ul>\n<li><strong>X will store the first city</strong> that satisfies the condition (<code>A &lt; Y</code>, <code>B &lt; Y</code>, etc.), and after that, it will not change because <strong>Y</strong> will be updated to a smaller value, preventing further updates.</li>\n<li>If the first card is not “Chennai”, then <strong>A will remain 0</strong>, but <strong>X won’t be updated to “Chennai”</strong> because the card didn’t trigger the condition for “Chennai”. Instead, the condition for the city on the card will be checked.</li>\n</ul>\n<p>So, <strong>your understanding is correct</strong>: Once <strong>Y</strong> is updated to a smaller value (like 1), <strong>X will no longer be updated</strong>.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-10-09T05:07:39.360Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 11,
+        "readers_count": 10,
+        "score": 37.2,
+        "yours": false,
+        "topic_id": 151655,
+        "topic_slug": "doubt-in-ct-1",
+        "display_username": "ADITI KRISHANA",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 698,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-1/151655/3",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-08-16",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 538826,
+        "name": "HARSH BHASKAR",
+        "username": "H.BHASKAR_934",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "created_at": "2024-10-09T05:09:57.738Z",
+        "cooked": "<p>Thanks for the answer</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-10-09T05:09:57.738Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 17.0,
+        "yours": false,
+        "topic_id": 151655,
+        "topic_slug": "doubt-in-ct-1",
+        "display_username": "HARSH BHASKAR",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 698,
+          "username": "Krishnaaditi",
+          "name": "ADITI KRISHANA",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/c89c15/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39132,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-1/151655/4",
+        "can_assign": false,
+        "user_cakedate": "2024-09-28",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      538631,
+      538779,
+      538823,
+      538826
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      792
+    ],
+    [
+      2,
+      791
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in ct - 1",
+  "id": 151655,
+  "title": "Doubt in ct - 1",
+  "posts_count": 4,
+  "created_at": "2024-10-08T13:44:15.053Z",
+  "views": 23,
+  "reply_count": 1,
+  "like_count": 3,
+  "last_posted_at": "2024-10-09T05:09:57.738Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-ct-1",
+  "category_id": 20,
+  "word_count": 661,
+  "deleted_at": null,
+  "user_id": 39132,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/e/ee259df93dd9f366bbfe488a037a9fbf03c54629.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_151655",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 644,
+      "height": 253,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/e/ee259df93dd9f366bbfe488a037a9fbf03c54629.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in syntax",
+      "id": 151645,
+      "title": "Doubt in syntax",
+      "slug": "doubt-in-syntax",
+      "posts_count": 12,
+      "reply_count": 8,
+      "highest_post_number": 12,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/e/ee259df93dd9f366bbfe488a037a9fbf03c54629.png",
+      "created_at": "2024-10-08T12:43:16.244Z",
+      "last_posted_at": "2024-10-08T15:26:27.266Z",
+      "bumped": true,
+      "bumped_at": "2024-10-08T15:26:27.266Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 28,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 30541,
+            "username": "24f2002600",
+            "name": "Tarun Kumar Chaudhary",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002600/{size}/102351_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Error in answer for Q6 Graded Assignment of Week 2",
+      "id": 118625,
+      "title": "Error in answer for Q6 Graded Assignment of Week 2",
+      "slug": "error-in-answer-for-q6-graded-assignment-of-week-2",
+      "posts_count": 18,
+      "reply_count": 11,
+      "highest_post_number": 19,
+      "image_url": null,
+      "created_at": "2024-02-08T08:14:08.418Z",
+      "last_posted_at": "2024-02-10T06:13:41.891Z",
+      "bumped": true,
+      "bumped_at": "2024-02-10T06:13:41.891Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 7,
+      "views": 112,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 26201,
+            "username": "23f3003012",
+            "name": "Amit Malgaonkar",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/a4c791/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 24307,
+            "username": "Sara13",
+            "name": "Seema Malik",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sara13/{size}/66753_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 22617,
+            "username": "sonam",
+            "name": "Sonam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sonam/{size}/66836_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 26409,
+            "username": "24f1000028",
+            "name": "Shaik Afrid Ahamad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1000028/{size}/89190_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 24031,
+            "username": "Prince_iitm",
+            "name": "PRINCE PATEL",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prince_iitm/{size}/158977_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "CT 1 Week 2 Graded assignment Q6",
+      "id": 151797,
+      "title": "CT 1 Week 2 Graded assignment Q6",
+      "slug": "ct-1-week-2-graded-assignment-q6",
+      "posts_count": 13,
+      "reply_count": 10,
+      "highest_post_number": 13,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/0/b/0b257ab25d0cfedd8be64ebb103aa668f03bf244_2_460x1024.jpeg",
+      "created_at": "2024-10-10T02:34:56.538Z",
+      "last_posted_at": "2024-10-10T08:21:03.985Z",
+      "bumped": true,
+      "bumped_at": "2024-10-10T08:21:03.985Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 36,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 38253,
+            "username": "24f3003163",
+            "name": "Yashvi Lamoria ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3003163/{size}/112758_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Wrong answer marked in week 2 ct question no 6",
+      "id": 165833,
+      "title": "Wrong answer marked in week 2 ct question no 6",
+      "slug": "wrong-answer-marked-in-week-2-ct-question-no-6",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/0/5/05d2daac2409b226b21fbb75248d93d952c726ed_2_1024x798.png",
+      "created_at": "2025-01-30T10:47:07.316Z",
+      "last_posted_at": "2025-01-30T12:19:30.377Z",
+      "bumped": true,
+      "bumped_at": "2025-01-30T12:19:30.377Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 31,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42280,
+            "username": "TROUBLED-PYTHON",
+            "name": "SAURABH SINGH",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/troubled-python/{size}/119620_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39529,
+            "username": "Gurkirat",
+            "name": "Gurkirat Singh",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Graded Assignment - 2: Question 6",
+      "id": 179533,
+      "title": "Graded Assignment - 2: Question 6",
+      "slug": "graded-assignment-2-question-6",
+      "posts_count": 8,
+      "reply_count": 2,
+      "highest_post_number": 8,
+      "image_url": null,
+      "created_at": "2025-06-19T02:38:05.998Z",
+      "last_posted_at": "2025-06-23T04:17:05.249Z",
+      "bumped": true,
+      "bumped_at": "2025-06-23T12:45:13.241Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 6,
+      "views": 53,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 49096,
+            "username": "25f2005772",
+            "name": "NIDHISH REDDY PATLOLLA",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47c2d/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 22224,
+            "username": "Sagan",
+            "name": "Sagandeep Kaur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 48594,
+            "username": "pnd.shriyansh",
+            "name": "Shriyansh Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pnd.shriyansh/{size}/122013_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 48069,
+            "username": "25f2004017",
+            "name": "Udbhas Sarkar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 538823,
+      "username": "Krishnaaditi",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/c89c15/{size}.png",
+      "created_at": "2024-10-09T05:07:39.360Z",
+      "cooked": "<p>Let us first understand what the psuedocode is telling us to do:</p>\n<h3><a name=\"p-538823-understanding-the-pseudocode-1\" class=\"anchor\" href=\"#p-538823-understanding-the-pseudocode-1\" aria-label=\"Heading link\"></a>Understanding the Pseudocode:</h3>\n<ol>\n<li><strong>Variables</strong>:</li>\n</ol>\n<ul>\n<li>Variables <strong>A, B, C, D</strong> correspond to the counters for different cities (“Chennai”, “Bengaluru”, “Madurai”, “Vellore”).</li>\n<li><strong>Y</strong> is initialized to 100 and will store the minimum value encountered in any of the variables (A, B, C, D).</li>\n<li><strong>X</strong> is initialized to “None” and will store the name of the city that corresponds to the minimum value when the condition is true.</li>\n</ul>\n<ol start=\"2\">\n<li><strong>Steps 6–9</strong>:</li>\n</ol>\n<ul>\n<li>For each card, the corresponding variable (A, B, C, D) gets incremented by 1 based on the city.</li>\n<li>The pseudocode then checks if the updated variable (A, B, C, D) is <strong>less than Y</strong>.</li>\n<li>If the condition holds true (i.e., the variable is less than Y), <strong>Y is updated to the new value of the variable</strong>, and <strong>X is updated to store the name of the city</strong>.</li>\n</ul>\n<p>So now clarification for your doubts:</p>\n<h4><a name=\"p-538823-h-1-should-x-store-the-first-encountered-city-or-the-least-encountered-city-2\" class=\"anchor\" href=\"#p-538823-h-1-should-x-store-the-first-encountered-city-or-the-least-encountered-city-2\" aria-label=\"Heading link\"></a>1. <strong>Should X store the first encountered city or the least encountered city?</strong></h4>\n<p>Your reasoning is correct. <strong>X will store the first city that satisfies the condition</strong> (<code>A &lt; Y</code>, <code>B &lt; Y</code>, etc.).</p>\n<ul>\n<li>Let’s say “Madurai” is encountered first, so <strong>C is incremented</strong> and becomes 1.</li>\n<li>Since <strong>C &lt; Y</strong> (1 &lt; 100), <strong>Y is updated to 1</strong>, and <strong>X is updated to “Madurai”</strong>.</li>\n</ul>\n<p>Now, for any subsequent cards, no city variable (A, B, C, or D) will be less than <strong>Y = 1</strong> because all variables are initialized to 0, and incrementing them will make them at least 1. As a result, <strong>X will not be updated again</strong> after this point.</p>\n<p>So, in this case, <strong>X will store “Madurai”</strong> and will not change, as no future city will have a counter less than 1.</p>\n<h4><a name=\"p-538823-h-2-what-happens-if-the-first-card-is-not-chennai-3\" class=\"anchor\" href=\"#p-538823-h-2-what-happens-if-the-first-card-is-not-chennai-3\" aria-label=\"Heading link\"></a>2. <strong>What happens if the first card is not “Chennai”?</strong></h4>\n<p>If the first card is not “Chennai”, the value of <strong>A</strong> will remain 0. Here’s what happens next:</p>\n<ul>\n<li><strong>A &lt; Y</strong> (0 &lt; 100) is still true, but <strong>A will not be updated unless the card contains “Chennai”</strong> (Step 6).</li>\n<li>If the first card is for another city (say “Bengaluru”), then <strong>B</strong> will be incremented and checked instead of <strong>A</strong>. So, <strong>X will not be updated to “Chennai”</strong>, but instead to whichever city passes the condition first (in this case, “Bengaluru” if it satisfies <code>B &lt; Y</code>).</li>\n</ul>\n<p>Thus, the second condition (<code>A &lt; Y</code>) is <strong>only evaluated if the city is “Chennai”</strong>. The condition won’t be checked for other cities until the corresponding city is encountered.</p>\n<hr>\n<h3><a name=\"p-538823-conclusion-4\" class=\"anchor\" href=\"#p-538823-conclusion-4\" aria-label=\"Heading link\"></a>Conclusion:</h3>\n<ul>\n<li><strong>X will store the first city</strong> that satisfies the condition (<code>A &lt; Y</code>, <code>B &lt; Y</code>, etc.), and after that, it will not change because <strong>Y</strong> will be updated to a smaller value, preventing further updates.</li>\n<li>If the first card is not “Chennai”, then <strong>A will remain 0</strong>, but <strong>X won’t be updated to “Chennai”</strong> because the card didn’t trigger the condition for “Chennai”. Instead, the condition for the city on the card will be checked.</li>\n</ul>\n<p>So, <strong>your understanding is correct</strong>: Once <strong>Y</strong> is updated to a smaller value (like 1), <strong>X will no longer be updated</strong>.</p>",
+      "post_number": 3,
+      "topic_id": 151655,
+      "url": "/t/doubt-in-ct-1/151655/3"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 39132,
+        "username": "H.BHASKAR_934",
+        "name": "HARSH BHASKAR",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 698,
+        "username": "Krishnaaditi",
+        "name": "ADITI KRISHANA",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/c89c15/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 39132,
+      "username": "H.BHASKAR_934",
+      "name": "HARSH BHASKAR",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png"
+    },
+    "last_poster": {
+      "id": 39132,
+      "username": "H.BHASKAR_934",
+      "name": "HARSH BHASKAR",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

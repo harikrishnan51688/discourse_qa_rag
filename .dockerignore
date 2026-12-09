@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.git/
+.gitignore
+env/
+venv/
+.venv/
+chroma_db/
+.env
+.DS_Store
+hf_cache/
+*.log

@@ -1,0 +1,903 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 435520,
+        "name": "Devanshu Bhatnagar",
+        "username": "23f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+        "created_at": "2024-02-19T14:23:33.154Z",
+        "cooked": "<p>Hi,<br>\nso there’s this problem named as Balls on Bins problem explained by prof. Andrew in week 3 lecture 3.2. The problem is-</p>\n<blockquote>\n<p>‘Suppose 10 balls are thrown uniformly at random into 3 bins. What is the expected number of empty bins?’</p>\n</blockquote>\n<p>Although it is explained by prof. in the lecture video I find it real tough to understand.</p>\n<p><em><strong>So please if anyone can explain this problem to me I mean the solution of this problem in a more simpler and easy way…</strong></em></p>\n<p>Can also DM me.</p>\n<p>(If explained in Hindi, then also good for me)</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-02-19T14:23:33.154Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 3.4,
+        "yours": false,
+        "topic_id": 119759,
+        "topic_slug": "balls-on-bins-problem",
+        "display_username": "Devanshu Bhatnagar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21643,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/balls-on-bins-problem/119759/1",
+        "can_assign": false,
+        "user_cakedate": "2023-09-18",
+        "user_birthdate": "1904-02-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 435668,
+        "name": "SUKANYA S",
+        "username": "23ds1000045",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+        "created_at": "2024-02-20T05:18:17.935Z",
+        "cooked": "<p>Let there be 3 bins-A,B,C. Then for a ball to be in a bin say A or B or C is 1/3.</p>\n<p>Now consider a bin A:</p>\n<p>P(ball1 in bin A) = 1/3<br>\nP(ball1 not in bin A) = 1-1/3 = 2/3.</p>\n<p>Similarly,<br>\nP(ball2 not in bin A) = 1-1/3 = 2/3.  etc,</p>\n<p>thus,</p>\n<p>P(all 10 balls not in bin A) =  (2/3)^10.</p>\n<p>Similarly,<br>\nP(all 10 balls not in bin B) =  (2/3)^10.<br>\nP(all 10 balls not in bin B) =  (2/3)^10.</p>\n<p>Now E(empty bins) = E(bin A empty + bin B empty + bin C empty)<br>\n= E(bin A empty) + E(bin B empty) + E(bin C empty)<br>\n= [1*(2/3)^10+0*(1/3)^10] +  [1*(2/3)^10+0*(1/3)^10] +  [1*(2/3)^10+0*(1/3)^10] – [since bin is empty only if balls are not in the bin]<br>\n= 3 [(2/3)^10]<br>\nE(empty bins) = 2^10/3^9.</p>\n<p>Hope this helps.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-02-20T05:18:17.935Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 32.0,
+        "yours": false,
+        "topic_id": 119759,
+        "topic_slug": "balls-on-bins-problem",
+        "display_username": "SUKANYA S",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16603,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/balls-on-bins-problem/119759/2",
+        "can_assign": false,
+        "user_cakedate": "2023-01-30",
+        "user_birthdate": "1904-04-28",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          },
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      435520,
+      435668
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      935
+    ],
+    [
+      2,
+      934
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Balls on bins problem",
+  "id": 119759,
+  "title": "Balls on bins problem",
+  "posts_count": 2,
+  "created_at": "2024-02-19T14:23:32.994Z",
+  "views": 23,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2024-02-20T05:18:17.935Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "balls-on-bins-problem",
+  "category_id": 24,
+  "word_count": 271,
+  "deleted_at": null,
+  "user_id": 21643,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_119759",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Balls on bins",
+      "id": 31119,
+      "title": "Balls on bins",
+      "slug": "balls-on-bins",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-01-28T11:36:08.935Z",
+      "last_posted_at": "2022-01-28T12:07:22.970Z",
+      "bumped": true,
+      "bumped_at": "2022-01-28T12:07:22.970Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 21,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 1570,
+            "username": "Blu",
+            "name": "Bhavika Bhojwani",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/blu/{size}/13486_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6463,
+            "username": "21f2000548",
+            "name": "Sakshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000548/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "L3.2 Stats2",
+      "id": 138572,
+      "title": "L3.2 Stats2",
+      "slug": "l3-2-stats2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/b/fbe5164292c11d52c69456cbbe44ac1803e49fe3_2_1024x637.jpeg",
+      "created_at": "2024-07-05T14:05:12.578Z",
+      "last_posted_at": "2024-07-05T14:09:09.442Z",
+      "bumped": true,
+      "bumped_at": "2024-07-05T14:09:09.442Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 12,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 23588,
+            "username": "23f3000810",
+            "name": "Nishant Chandra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3000810/{size}/80624_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Expected Value of empty bins",
+      "id": 52380,
+      "title": "Expected Value of empty bins",
+      "slug": "expected-value-of-empty-bins",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/2/722fb377a1a754f8b18001d5577f3ed3cec0c16c_2_1024x507.jpeg",
+      "created_at": "2022-06-07T10:42:36.250Z",
+      "last_posted_at": "2022-06-08T05:41:35.739Z",
+      "bumped": true,
+      "bumped_at": "2022-06-08T05:41:35.739Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 55,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 8888,
+            "username": "DhineshL",
+            "name": "Dhinesh L",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/d/e9c0ed/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8728,
+            "username": "Srinidhi2268",
+            "name": "Srinidhi K",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/8dc957/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in stats2",
+      "id": 37130,
+      "title": "Doubt in stats2",
+      "slug": "doubt-in-stats2",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/2/f2657e7f53031beb3c9e9c07cd4078b9dd66a70b.jpeg",
+      "created_at": "2022-03-03T06:06:08.305Z",
+      "last_posted_at": "2022-03-03T06:20:25.390Z",
+      "bumped": true,
+      "bumped_at": "2022-03-03T06:20:25.390Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 26,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6710,
+            "username": "21f2000306",
+            "name": "Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000306/{size}/12565_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6463,
+            "username": "21f2000548",
+            "name": "Sakshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000548/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6444,
+            "username": "21f2001086",
+            "name": "rachita shorewala",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001086/{size}/16212_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 3 Lecture 2",
+      "id": 16864,
+      "title": "Week 3 Lecture 2",
+      "slug": "week-3-lecture-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/2X/f/f15a6120a353775a220514e3c986284b017fd87a_2_1024x576.jpeg",
+      "created_at": "2021-09-27T16:16:04.323Z",
+      "last_posted_at": "2021-09-30T03:56:21.385Z",
+      "bumped": true,
+      "bumped_at": "2021-09-30T03:56:21.385Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 979,
+            "username": "Rhea",
+            "name": "Rhea Agarwal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rhea/{size}/656_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 435668,
+      "username": "23ds1000045",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+      "created_at": "2024-02-20T05:18:17.935Z",
+      "cooked": "<p>Let there be 3 bins-A,B,C. Then for a ball to be in a bin say A or B or C is 1/3.</p>\n<p>Now consider a bin A:</p>\n<p>P(ball1 in bin A) = 1/3<br>\nP(ball1 not in bin A) = 1-1/3 = 2/3.</p>\n<p>Similarly,<br>\nP(ball2 not in bin A) = 1-1/3 = 2/3.  etc,</p>\n<p>thus,</p>\n<p>P(all 10 balls not in bin A) =  (2/3)^10.</p>\n<p>Similarly,<br>\nP(all 10 balls not in bin B) =  (2/3)^10.<br>\nP(all 10 balls not in bin B) =  (2/3)^10.</p>\n<p>Now E(empty bins) = E(bin A empty + bin B empty + bin C empty)<br>\n= E(bin A empty) + E(bin B empty) + E(bin C empty)<br>\n= [1*(2/3)^10+0*(1/3)^10] +  [1*(2/3)^10+0*(1/3)^10] +  [1*(2/3)^10+0*(1/3)^10] – [since bin is empty only if balls are not in the bin]<br>\n= 3 [(2/3)^10]<br>\nE(empty bins) = 2^10/3^9.</p>\n<p>Hope this helps.</p>",
+      "post_number": 2,
+      "topic_id": 119759,
+      "url": "/t/balls-on-bins-problem/119759/2",
+      "accepter_username": "23f2004399"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 16603,
+        "username": "23ds1000045",
+        "name": "SUKANYA S",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 21643,
+        "username": "23f2004399",
+        "name": "Devanshu Bhatnagar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 21643,
+      "username": "23f2004399",
+      "name": "Devanshu Bhatnagar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png"
+    },
+    "last_poster": {
+      "id": 16603,
+      "username": "23ds1000045",
+      "name": "SUKANYA S",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

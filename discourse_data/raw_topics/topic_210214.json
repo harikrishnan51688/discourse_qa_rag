@@ -1,0 +1,2189 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 803250,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-20T12:14:22.212Z",
+        "cooked": "<p>My specific doubt is on the topic: answer key of CT in quiz 1</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/c/7cc777131df735761b8b83441c84e12712137505.jpeg\" data-download-href=\"/uploads/short-url/hNQyCyw4Rjj05fDMEK5LQc75kih.jpeg?dl=1\" title=\"Screenshot 2026-07-20 173629\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/c/7cc777131df735761b8b83441c84e12712137505_2_490x500.jpeg\" alt=\"Screenshot 2026-07-20 173629\" data-base62-sha1=\"hNQyCyw4Rjj05fDMEK5LQc75kih\" width=\"490\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/c/7cc777131df735761b8b83441c84e12712137505_2_490x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/7/c/7cc777131df735761b8b83441c84e12712137505_2_735x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/c/7cc777131df735761b8b83441c84e12712137505.jpeg 2x\" data-dominant-color=\"EAECEC\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2026-07-20 173629</span><span class=\"informations\">762×777 96.2 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>My doubt is: in the answer key released there is some mistake in the answer.<br>\nline 1 is incorrect bcz the lowest bill can be greater than 100 also..<br>\nsoo i request the concerned team to make the necessary changes bcs it will affect our quiz scores</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt:</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-20T12:14:22.212Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 91,
+        "readers_count": 90,
+        "score": 18.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/1",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 803264,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-20T12:21:30.244Z",
+        "cooked": "<p>when the lowest item in the dataset is greater than 100 then it will not compute properly right.in this case it stands false soo line 1 is clearly incorrect otherwise a condition has to be mentioned stating that..\"ASSUME THE LEAST ITEM IN THE DATASET IS LESS THAN 100’.. only in this case it is true</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-20T12:21:30.244Z",
+        "reply_count": 2,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 74,
+        "readers_count": 73,
+        "score": 24.8,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/2",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803412,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-20T15:06:59.151Z",
+        "cooked": "<p>Can be greater than but not necessarily.<br>\nSince we are finding the lowest and dataset contains terms less than 100, there is no compulsion to change it.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-20T15:06:59.151Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 65,
+        "readers_count": 64,
+        "score": 33.0,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/3",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803416,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-20T15:09:08.339Z",
+        "cooked": "<p>You are right but we already know that dataset contains items of less than 100.</p>\n<p>Going with your logic, no value would be suitable for A since there can always be a hypothetical value that is greater than what we assign to A.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-20T15:09:08.339Z",
+        "reply_count": 2,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 63,
+        "readers_count": 62,
+        "score": 22.6,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 62198,
+          "username": "Radhika_0423",
+          "name": "Radhika Sunanda",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/4",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803418,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-20T15:15:30.980Z",
+        "cooked": "<p>Take a look at the sample Shopping Bills that were provided in the Quiz.<br>\nMore than half of the items have price less than 100. That’s why 100 is justified here.</p>\n<p>It’s fine, it was a little tricky. I too was confused for quite a time over it in the exam hall.</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-20T15:15:30.980Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 57,
+        "readers_count": 56,
+        "score": 11.4,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 62198,
+          "username": "Radhika_0423",
+          "name": "Radhika Sunanda",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/5",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803564,
+        "name": "RITURAJ UPADHYAY",
+        "username": "26f2001850",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2001850/{size}/119241_2.png",
+        "created_at": "2026-07-20T19:33:46.745Z",
+        "cooked": "<p>Hey you are not reading question properly.</p>\n<p>Your question is telling that A  captures the lowest prices across all items purchased from big bazaar.</p>\n<p>It is not tell you you that A captures the lowest price for each particular bill.</p>\n<p>And the second thing is, see the sample question carefully in which we have a dataset of shopping bills of big bazaar . In that bill you can see the last item which is chips for only 32 rupees .</p>\n<p>Suppose you have a shopping bill of big bazaar and in that bill you didn’t get any item which costs less than 100 rupees then at that time you dont have to update A. But notice when you iterate through a sample bill you got chips and then update the value of A .</p>\n<p>I hope this makes sense to you .</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-20T19:33:46.745Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 51,
+        "readers_count": 50,
+        "score": 15.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "RITURAJ UPADHYAY",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 61682,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/6",
+        "can_assign": false,
+        "user_cakedate": "2026-06-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803614,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T03:53:53.000Z",
+        "cooked": "<p>yes your statement definetely makes sense.. everytime a code is expected to be generalised in computer science.. in the very beginning they gave a sample data for shopping bills and said that this is just for a reference and not the original data.. in this case we need to generalize.. suppose we have three bills and the least price of the items are 120,200,135.. this situation is possible but code does not calculate in this case.. soo a higher value like 10000 or so is expected… in the lecture videos also they say we need to assign a value such that it takes a value which is not possible.. they can also assign it to the highest price of the item in their store<br>\notherwise a statement needs to be mentioned stating an assumption that the least price the dataset is less than 100<br>\nhope you understand</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T03:54:06.475Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 50,
+        "readers_count": 49,
+        "score": 30.0,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 61682,
+          "username": "26f2001850",
+          "name": "RITURAJ UPADHYAY",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2001850/{size}/119241_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "via_email": true,
+        "post_url": "/t/quiz-1-answer-key-error/210214/7",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803616,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T03:55:59.000Z",
+        "cooked": "<p>it would be possible if they assign the highest value of the item in their store</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T03:56:12.467Z",
+        "reply_count": 0,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 47,
+        "readers_count": 46,
+        "score": 9.4,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 60172,
+          "username": "Kartik_009",
+          "name": "Kartik",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "via_email": true,
+        "post_url": "/t/quiz-1-answer-key-error/210214/8",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803618,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T03:58:00.000Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/26f2001850\">@26f2001850</a> and <a class=\"mention\" href=\"/u/kartik_009\">@kartik_009</a></p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T03:58:12.054Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 44,
+        "readers_count": 43,
+        "score": 13.8,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 60172,
+          "username": "Kartik_009",
+          "name": "Kartik",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "via_email": true,
+        "post_url": "/t/quiz-1-answer-key-error/210214/9",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803632,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T04:20:03.572Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/kartik_009\">@Kartik_009</a> there is a possibility right..<br>\nif it is right there is a justification<br>\nif it is wrong then also there is a justification</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T04:20:03.572Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 41,
+        "readers_count": 40,
+        "score": 13.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 60172,
+          "username": "Kartik_009",
+          "name": "Kartik",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/10",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803644,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-21T04:42:41.658Z",
+        "cooked": "<p>Your point is valid.  (I understand this. I myself give a lot of emphasis on making my code generalized).<br>\nAssigning 100 to A is not a generalized value. Typical generalized should have been much much greater than 100.<br>\nBut given the situation you can’t say that 100 is a wrong value.</p>\n<p>The dataset provided in the starting was for reference. I get it. But going with that logic too, taking reference from it, more than half of the items there were of value less than 100.<br>\nThat’s the whoe point of reference. To give you idea of the larger database.</p>\n<p>If we talk about option A, is it generalized? No.<br>\nCan our code break? Yes. There is a high chance that our code might break.<br>\nBut is this incorrect in the current situation? No. It isn’t incorrect.<br>\nWe are given a reference database with more than half of the price value less than 100.</p>\n<p>That is the only reason 100 isn’t incorrect.</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T04:42:41.658Z",
+        "reply_count": 0,
+        "reply_to_post_number": 10,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 41,
+        "readers_count": 40,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 62198,
+          "username": "Radhika_0423",
+          "name": "Radhika Sunanda",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/11",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803648,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-21T04:46:56.271Z",
+        "cooked": "<p>Learning to write a generalized code is a very good practice but at the same time you should not restrict yourself to only a generalized code.</p>\n<p>Some tasks demand flexibility and you should be open to that.</p>\n<p>Do you want more clarification or discussion on this?</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T04:46:56.271Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 39,
+        "readers_count": 38,
+        "score": 7.8,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/12",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803715,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T06:15:33.291Z",
+        "cooked": "<p>it is definetely wrong since there is high chance that the code might break as you said… same way if A was initialized to 50 or 25 how incorrect it is the same way this is also incorrect … if an assumption was given to assume somrthing then its different..</p>\n<p>yes definetely there can be a value to assign to A… can be the highest price of the item in BIG BAZAAR or something in thousands.. this will make the code make more sense..</p>\n<p>if there is a case that this code will not give the desired output then definetely it is incorrect.<br>\nconsider marks data set…<br>\nif u initialize A to 50 and say to record the least marks in the data set there is a chance that all the students may have scored above 50.. that is y they intialized the variable as the highest value which is appropriate for every case like 101 or 1000 even in the lectures</p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T06:15:33.291Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 12.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/13",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803719,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T06:21:09.726Z",
+        "cooked": "<ul>\n<li><a class=\"mention\" href=\"/u/manidipa2001\">@Manidipa2001</a></li>\n<li><a class=\"mention\" href=\"/u/arshpreet\">@arshpreet</a><br>\nmam i kindly request you to look into this…</li>\n<li></li>\n</ul>",
+        "post_number": 14,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T06:21:09.726Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 36,
+        "readers_count": 35,
+        "score": 7.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/14",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803841,
+        "name": "RITURAJ UPADHYAY",
+        "username": "26f2001850",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2001850/{size}/119241_2.png",
+        "created_at": "2026-07-21T09:29:26.000Z",
+        "cooked": "<p>No in the sample question. The correct answer is A .<br>\nAnd you are telling that in the lectures the professors were assuming that very large number because they were acting like they didn’t know what type of data they have to handle but in this case they are giving you an information and then asking to you a question.<br>\nI hope It helps.</p>",
+        "post_number": 15,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T09:29:42.807Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 6.6,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "RITURAJ UPADHYAY",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 62198,
+          "username": "Radhika_0423",
+          "name": "Radhika Sunanda",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 61682,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "via_email": true,
+        "post_url": "/t/quiz-1-answer-key-error/210214/15",
+        "can_assign": false,
+        "user_cakedate": "2026-06-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803878,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-21T10:03:39.392Z",
+        "cooked": "<p>But all those examples are hypothetical (possible but hypothetical).</p>\n<p>As I said, you have to let go generalization and look at the current situation.<br>\nWe are given a dataset for reference and A is assigned a value of 100 with reference to that only.<br>\nThat’s why it is considered correct here.</p>\n<p>You are thinking the other way around.<br>\nYou are considering the code first and dataset later. You are thinking that A was assigned value of 100 and dataset was looked into later.<br>\nI got a good example.</p>\n<p>Let’s say we are writing a code for comparing distances.<br>\nWhat speed would you possibly assign to your value? You need a reference right?<br>\nWhether it is for general distance, or distance between atoms in a nucleus or whether it is distance between planets or galaxies? There is no end to it. You can go far and far never reaching a satisfactory value.<br>\nWhat if you used lightyear but our distances are in Parsec? Or in Kilo/Mega/Giga Parsec? There is no end to it.<br>\nWe need a reference.</p>\n<p>Coming back, when the code was written, it was written after having some general knowledge of dataset. The person who wrote the code had the reference dataset with her. And she knew that the dataset contained values less than 100. That’s why 100 is working there and not breaking.</p>\n<p>If it were a generalized code, 100 surely would have been wrong. But in this scenario, it is not.</p>",
+        "post_number": 16,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T10:03:39.392Z",
+        "reply_count": 0,
+        "reply_to_post_number": 13,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 6.6,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 62198,
+          "username": "Radhika_0423",
+          "name": "Radhika Sunanda",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/16",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803920,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T11:01:07.173Z",
+        "cooked": "<p><strong>Then if they are referring to the dataset with a prior knowledge of what it has they have to mention an “assumption”.. soo either the question is incomplete or 1st line should be incorrect</strong></p>\n<aside class=\"quote group-ds-students quote-modified\" data-username=\"Radhika_0423\" data-post=\"17\" data-topic=\"210214\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/48/119455_2.png\" class=\"avatar\"> Radhika_0423:</div>\n<blockquote>\n<p><strong>I get your point that 100 works because the dataset has values below 100. But the issue isn’t whether it works <em>here</em> — the issue is whether it’s correct in principle. In algorithm design, we don’t assume prior knowledge of the dataset. A robust solution must work for <em>any dataset</em>. If all values were above 100, the code would fail.</strong></p>\n<p>If someone assigns <code>A = 100</code> or <code>A = 10</code> based on prior knowledge of the dataset, then that is an <strong>assumption</strong>. Unless the assumption is explicitly stated in the question, the code is incomplete or incorrect. In algorithm design, correctness is judged by whether the code works for <em>any dataset</em>, not just one sample. A robust solution must be generalized — if even one dataset causes the code to fail, then the line is wrong. That’s why line 1 is incorrect: it depends on hidden assumptions and is not universally valid.</p>\n</blockquote>\n</aside>",
+        "post_number": 18,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T11:01:07.173Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 11.2,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/18",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803938,
+        "name": "Aayush Tomar",
+        "username": "aayush_tomar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aayush_tomar/{size}/175159_2.png",
+        "created_at": "2026-07-21T11:20:51.348Z",
+        "cooked": "<p>yes line 1 incorrect hai</p>",
+        "post_number": 19,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T11:20:51.348Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 20.4,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Aayush Tomar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62298,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/19",
+        "can_assign": false,
+        "user_cakedate": "2026-07-04",
+        "user_birthdate": "1904-01-31",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803964,
+        "name": "Kartik",
+        "username": "Kartik_009",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "created_at": "2026-07-21T11:55:29.707Z",
+        "cooked": "<p>100 is not an assumption.<br>\n100 came from a calculated analysis (more than half of the values are less than 100).</p>\n<p>It is not based on hidden assumption. It is based upon reference material.<br>\nWe would call it an assumption when there were not datasets for reference.</p>\n<p>They could have added that line but it wasn’t necessary. Added line would have been better but that doesn’t makes this question incorrect.</p>\n<p>This is not a generalized code that needs to be robust. This is a code written specifically for this dataset. That is why 100 is correct.</p>",
+        "post_number": 20,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T11:55:29.707Z",
+        "reply_count": 2,
+        "reply_to_post_number": 18,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 28,
+        "readers_count": 27,
+        "score": 15.6,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Kartik",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 62198,
+          "username": "Radhika_0423",
+          "name": "Radhika Sunanda",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60172,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/20",
+        "can_assign": false,
+        "user_cakedate": "2026-06-08",
+        "user_birthdate": "1904-04-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 803976,
+        "name": "Radhika Sunanda",
+        "username": "Radhika_0423",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "created_at": "2026-07-21T12:10:04.412Z",
+        "cooked": "<p>I understand your point that 100 was chosen based on dataset analysis. But the issue isn’t whether 100 is valid for this dataset — it’s that the question, as presented, did not make this reasoning explicit. Without that line, students are forced to treat 100 as an assumption. In an exam setting, clarity is critical: if a value is derived from reference material, the question must state it. Otherwise, it penalizes students who apply general coding principles and expect robustness. So while 100 may be correct for this dataset, the lack of explicit mention makes the question flawed in terms of communication and fairness.</p>",
+        "post_number": 21,
+        "post_type": 1,
+        "posts_count": 27,
+        "updated_at": "2026-07-21T12:10:04.412Z",
+        "reply_count": 0,
+        "reply_to_post_number": 20,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 5.4,
+        "yours": false,
+        "topic_id": 210214,
+        "topic_slug": "quiz-1-answer-key-error",
+        "display_username": "Radhika Sunanda",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 60172,
+          "username": "Kartik_009",
+          "name": "Kartik",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 62198,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/quiz-1-answer-key-error/210214/21",
+        "can_assign": false,
+        "user_cakedate": "2026-06-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      803250,
+      803264,
+      803412,
+      803416,
+      803418,
+      803564,
+      803614,
+      803616,
+      803618,
+      803632,
+      803644,
+      803648,
+      803715,
+      803719,
+      803841,
+      803878,
+      803920,
+      803938,
+      803964,
+      803976,
+      803981,
+      804039,
+      804050,
+      804051,
+      804054,
+      804186,
+      804422
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      142
+    ],
+    [
+      7,
+      141
+    ],
+    [
+      27,
+      140
+    ]
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Quiz 1 answer key error",
+  "id": 210214,
+  "title": "Quiz 1 answer key error",
+  "posts_count": 27,
+  "created_at": "2026-07-20T12:14:22.031Z",
+  "views": 132,
+  "reply_count": 15,
+  "like_count": 4,
+  "last_posted_at": "2026-07-22T00:25:46.170Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "quiz-1-answer-key-error",
+  "category_id": 20,
+  "word_count": 1894,
+  "deleted_at": null,
+  "user_id": 62198,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/c/7cc777131df735761b8b83441c84e12712137505.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_210214",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 29,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 5,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 762,
+      "height": 777,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/c/7cc777131df735761b8b83441c84e12712137505.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": null,
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 804054,
+      "username": "Radhika_0423",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+      "created_at": "2026-07-21T13:24:28.862Z",
+      "cooked": "<p>i think this is an end of discussion.. the instructors declared 1 as correct option and they told changes in marks will be done</p>",
+      "post_number": 27,
+      "topic_id": 210214,
+      "url": "/t/quiz-1-answer-key-error/210214/27"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 4,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 62198,
+        "username": "Radhika_0423",
+        "name": "Radhika Sunanda",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png",
+        "post_count": 14,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 60172,
+        "username": "Kartik_009",
+        "name": "Kartik",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kartik_009/{size}/188979_2.png",
+        "post_count": 7,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 61682,
+        "username": "26f2001850",
+        "name": "RITURAJ UPADHYAY",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2001850/{size}/119241_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 62298,
+        "username": "aayush_tomar",
+        "name": "Aayush Tomar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aayush_tomar/{size}/175159_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 60374,
+        "username": "26f2000052",
+        "name": "C. V. Harshita",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2000052/{size}/177970_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 62198,
+      "username": "Radhika_0423",
+      "name": "Radhika Sunanda",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+    },
+    "last_poster": {
+      "id": 62198,
+      "username": "Radhika_0423",
+      "name": "Radhika Sunanda",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/radhika_0423/{size}/119455_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,1684 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 455575,
+        "name": "Anant Gupta",
+        "username": "21f3001395",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png",
+        "created_at": "2024-04-05T17:21:34.051Z",
+        "cooked": "<p>I found this interesting probability question, not much relevant material online but its worth a try. Lemme know your approach.</p>\n<p>Suppose you are given a red button in your hand. This button can be assumed as a counter initially at zero. When you click the button, counter value get incremented by 1 but the chance of getting the counter reset is also increased by 1 % with each click. Fox example, at a particular instance 7, the chance of getting the value to 8 by clicking the button is 93% while chance of getting it reset on that click is 7%. If the value is increased to 8 then in next turn 92% and 8% will be the respective probabilities. On reset, the counter is set to value zero<br>\nWhat’s the expected number of counter value you can reach?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-05T17:21:34.051Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 38,
+        "readers_count": 37,
+        "score": 12.6,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "Anant Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8698,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/1",
+        "can_assign": false,
+        "user_cakedate": "2021-12-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 455734,
+        "name": "‎",
+        "username": "sourabhwarrier",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+        "created_at": "2024-04-06T07:37:13.328Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"1\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>What’s the expected number of counter value you can reach?</p>\n</blockquote>\n</aside>\n<p><a class=\"mention\" href=\"/u/21f3001395\">@21f3001395</a><br>\nCan you clarify the following:</p>\n<ul>\n<li>Does the counter reset probablity increase by 1% only if the value also gets incremented by 1? (If move N results in reset then, the probability of reset remains unchanged)</li>\n<li>Can we assume that the initial reset probability is zero?</li>\n<li>And when you say expected counter value you can reach, do you mean the expected counter value at which the reset probability reaches 100%? (beyond which all it will reset forever)</li>\n</ul>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T07:41:33.535Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 1,
+        "incoming_link_count": 1,
+        "reads": 30,
+        "readers_count": 29,
+        "score": 16.0,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "‎",
+        "primary_group_name": "Alumni_Students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Alumnus",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 3247,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/2",
+        "can_assign": false,
+        "user_cakedate": "2021-05-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 455749,
+        "name": "Anant Gupta",
+        "username": "21f3001395",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png",
+        "created_at": "2024-04-06T08:14:18.665Z",
+        "cooked": "<ol>\n<li>\n<p>yes, at an instance the button can either increment or reset the counter. With every increment, the probability of counter reset is also increased by 1%</p>\n</li>\n<li>\n<p>initially, the counter is at 0. Therefore, increment probability is 100% while reset is 0%. On the click, the state will be, counter value:1, increment probability: 99%, reset probability: 1%.</p>\n</li>\n<li>\n<p>No, that’s the maximum value you can attain (clearly it is 100). By expected counter value, I mean on average which number is the most probable you can attain on each try. For example, if a coin is tossed thrice then the expected value of head or tails will be 1.5.</p>\n</li>\n</ol>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T08:14:18.665Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 10.8,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "Anant Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 3247,
+          "username": "sourabhwarrier",
+          "name": "‎",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8698,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/3",
+        "can_assign": false,
+        "user_cakedate": "2021-12-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 455754,
+        "name": "‎",
+        "username": "sourabhwarrier",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+        "created_at": "2024-04-06T08:31:54.483Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"3\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>No, that’s the maximum value you can attain (clearly it is 100). By expected counter value, I mean on average which number is the most probable you can attain on each try. For example, if a coin is tossed thrice then the expected value of head or tails will be 1.5.</p>\n</blockquote>\n</aside>\n<p>This is the part that I find confusing. So do you mean the average of all the counter values seen?</p>\n<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"3\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>yes, at an instance the button can either increment or reset the counter. With every increment, the probability of counter reset is also increased by 1%</p>\n</blockquote>\n</aside>\n<p>One question I have is that if the counter resets to 0 at some point, does that also reset the entire game? Does the reset probability also go back to 0 when the counter resets?</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T08:31:54.483Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 28,
+        "readers_count": 27,
+        "score": 10.6,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "‎",
+        "primary_group_name": "Alumni_Students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Alumnus",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 3247,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/4",
+        "can_assign": false,
+        "user_cakedate": "2021-05-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 455763,
+        "name": "Anant Gupta",
+        "username": "21f3001395",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png",
+        "created_at": "2024-04-06T08:55:02.683Z",
+        "cooked": "<aside class=\"quote group-Alumni_Students\" data-username=\"sourabhwarrier\" data-post=\"4\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/48/167343_2.png\" class=\"avatar\"> sourabhwarrier:</div>\n<blockquote>\n<p>One question I have is that if the counter resets to 0 at some point, does that also reset the entire game? Does the reset probability also go back to 0 when the counter resets?</p>\n</blockquote>\n</aside>\n<p>Each attempt is assumed to be trial. when the reset is triggered, the trial ends and the counter value just before reset is observed. That’s one attempt.</p>\n<aside class=\"quote group-Alumni_Students\" data-username=\"sourabhwarrier\" data-post=\"4\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/48/167343_2.png\" class=\"avatar\"> sourabhwarrier:</div>\n<blockquote>\n<p>This is the part that I find confusing. So do you mean the average of all the counter values seen?</p>\n</blockquote>\n</aside>\n<p>I don’t know how you are interpreting it but i meant simple expectation  definition E[x ], we learnt in stats 1 and 2<br>\nSince, it is discrete value question. Calculate E[X ] as X*P(X).<br>\nBut the real problem is how you model this scenario into a distribution.</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T08:55:02.683Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 9.8,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "Anant Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8698,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/5",
+        "can_assign": false,
+        "user_cakedate": "2021-12-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 455764,
+        "name": "‎",
+        "username": "sourabhwarrier",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+        "created_at": "2024-04-06T08:57:46.833Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"5\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>Each attempt is assumed to be trial. when the reset is triggered, the trial ends and the counter value just before reset is observed. That’s one attempt.</p>\n</blockquote>\n</aside>\n<p>Oh okay got it!</p>\n<p>So my understanding now is that, for example if you start by clicking and manage to reach 8 and on the next click it resets, then you record 8 as the outcome of that trial. And then you start the next trial (game) again.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T09:00:53.431Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 9.4,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "‎",
+        "primary_group_name": "Alumni_Students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Alumnus",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 3247,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/6",
+        "can_assign": false,
+        "user_cakedate": "2021-05-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 455765,
+        "name": "Anant Gupta",
+        "username": "21f3001395",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png",
+        "created_at": "2024-04-06T09:00:40.423Z",
+        "cooked": "<p>Right and I am asking what is expected value of the outcomes of these trials</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T09:00:40.423Z",
+        "reply_count": 1,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 23,
+        "readers_count": 22,
+        "score": 39.6,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "Anant Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 3247,
+          "username": "sourabhwarrier",
+          "name": "‎",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8698,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/7",
+        "can_assign": false,
+        "user_cakedate": "2021-12-30",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 455788,
+        "name": "‎",
+        "username": "sourabhwarrier",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+        "created_at": "2024-04-06T10:10:34.002Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/21f3001395\">@21f3001395</a></p>\n<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"7\" data-topic=\"126082\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>Right and I am asking what is expected value of the outcomes of these trials</p>\n</blockquote>\n</aside>\n<p>The formulation is easy but the computation is messy.</p>\n<ul>\n<li>In order to reach <strong>n</strong> you must have reached <strong>n</strong>-1</li>\n<li>Having reached <strong>n-1</strong>, the probability that you reach <strong>n</strong> is 1-0.01(<strong>n</strong>-1)</li>\n<li>The probability of reaching <strong>n</strong> is the recursive definition, P(<strong>n</strong>) = P(<strong>n</strong>-1)(1-0.01(<strong>n</strong>-1))</li>\n<li>Note that “reaching” <strong>n</strong> in this context means that you must reset on the next click after <strong>n</strong> for the trial to end there, which happens with probability 0.01<strong>n</strong></li>\n<li>Expanding the recursion, we get that the probability of the outcome of a trial being <strong>n</strong> is 0.01<strong>n</strong><span class=\"math\">\\prod_0^m</span> (1-0.01k), where m is <strong>n</strong>-1.</li>\n</ul>\n<p>This can be written as P(<strong>n</strong>) = (<strong>n</strong>/100)<span class=\"math\">\\prod</span>(100/100)(99/100)(98/100)…((101-<strong>n</strong>)/100)</p>\n<p>= <strong>n</strong>(100!/(100-<strong>n</strong>)!(100^<strong>(n</strong>+1)))</p>\n<p>The expected value of the number reached is <span class=\"math\">\\sum </span> k^2(100!)/((100-k)!(100^(k+1)) over k ∈ [1,100].<br>\n≈ <strong>12.2099</strong></p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-06T10:12:31.767Z",
+        "reply_count": 1,
+        "reply_to_post_number": 7,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 24.2,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "‎",
+        "primary_group_name": "Alumni_Students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Alumnus",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 3247,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/8",
+        "can_assign": false,
+        "user_cakedate": "2021-05-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 456128,
+        "name": "Anant Gupta",
+        "username": "21f3001395",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png",
+        "created_at": "2024-04-07T07:47:50.553Z",
+        "cooked": "<p>Great, the answer is correct. My formulation is similar to yours but how you managed to perform that computation ?</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-07T07:47:50.553Z",
+        "reply_count": 1,
+        "reply_to_post_number": 8,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 9,
+        "readers_count": 8,
+        "score": 6.8,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "Anant Gupta",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 3247,
+          "username": "sourabhwarrier",
+          "name": "‎",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8698,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/9",
+        "can_assign": false,
+        "user_cakedate": "2021-12-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 456165,
+        "name": "‎",
+        "username": "sourabhwarrier",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+        "created_at": "2024-04-07T09:25:41.677Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"9\" data-topic=\"126082\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>how you managed to perform that computation ?</p>\n</blockquote>\n</aside>\n<p>I did it in python.</p>\n<pre><code class=\"lang-auto\">from functools import reduce\ndef prob(n): #P(x)\n  return reduce((lambda x, y: x * y), [0.01*n]+[1-0.01*x for x in range(n)])\n\ndef E(): #expected value\n  return sum([x*prob(x) for x in range(1,101)])\n\n#sanity check P(x), x = 0, 1, 2\nprint(prob(0),prob(1),prob(2))\nprint(E()) #E(x)\n</code></pre>\n<p>output:</p>\n<pre><code class=\"lang-auto\">0.0 0.01 0.0198\n12.20996063021597\n</code></pre>\n<p>Computing <strong>n</strong> (100!/(100-<strong>n</strong> )!(100^<strong>(n</strong> +1))) using factorials can result in a lot of precision errors.</p>\n<p>So we can use this version: 0.01<strong>n</strong> <span class=\"math\">\\prod_0^m</span> (1-0.01k). The <code>prob(n)</code> function for P(<strong>x</strong>) takes care of that. We then sum <strong>x</strong>P(<strong>x</strong>) over all <strong>x</strong> from 1 to 100 to obtain E(<strong>x</strong>).</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 10,
+        "updated_at": "2024-04-07T09:29:09.939Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 9,
+        "readers_count": 8,
+        "score": 16.8,
+        "yours": false,
+        "topic_id": 126082,
+        "topic_slug": "an-interesting-probability-question",
+        "display_username": "‎",
+        "primary_group_name": "Alumni_Students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Alumnus",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 3247,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/an-interesting-probability-question/126082/10",
+        "can_assign": false,
+        "user_cakedate": "2021-05-03",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      455575,
+      455734,
+      455749,
+      455754,
+      455763,
+      455764,
+      455765,
+      455788,
+      456128,
+      456165
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      889
+    ],
+    [
+      2,
+      888
+    ],
+    [
+      9,
+      887
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 146,
+      "name": "miscellaneous",
+      "slug": "miscellaneous"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "An interesting probability question",
+  "id": 126082,
+  "title": "An interesting probability question",
+  "posts_count": 10,
+  "created_at": "2024-04-05T17:21:33.898Z",
+  "views": 51,
+  "reply_count": 8,
+  "like_count": 3,
+  "last_posted_at": "2024-04-07T09:25:41.677Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "an-interesting-probability-question",
+  "category_id": 24,
+  "word_count": 1099,
+  "deleted_at": null,
+  "user_id": 8698,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_126082",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 10,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Mock test question 1 answer",
+      "id": 30935,
+      "title": "Mock test question 1 answer",
+      "slug": "mock-test-question-1-answer",
+      "posts_count": 6,
+      "reply_count": 3,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2022-01-27T11:54:35.135Z",
+      "last_posted_at": "2022-01-27T13:53:31.098Z",
+      "bumped": true,
+      "bumped_at": "2022-01-27T13:53:31.098Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 42,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 8342,
+            "username": "22ds1000115",
+            "name": "Mangaleswara siddarth muthukrishnan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22ds1000115/{size}/14326_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14,
+            "username": "mayurg",
+            "name": "Mayur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mayurg/{size}/15_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6398,
+            "username": "21f2001270",
+            "name": "N. Tamil Selvan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001270/{size}/55696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Self Paced Pear Deck activities Week 7 &amp; 8",
+      "id": 21479,
+      "title": "Self Paced Pear Deck activities Week 7 & 8",
+      "slug": "self-paced-pear-deck-activities-week-7-8",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/2X/7/7ef8fb417c2c380d2bdeb569520b67066085e72e_2_1024x211.png",
+      "created_at": "2021-11-20T10:07:39.546Z",
+      "last_posted_at": "2021-11-20T10:16:42.384Z",
+      "bumped": true,
+      "bumped_at": "2021-11-20T10:16:42.384Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 9,
+          "name": "week-7",
+          "slug": "week-7"
+        },
+        {
+          "id": 29,
+          "name": "practice-question",
+          "slug": "practice-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 30,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6329,
+            "username": "Kamal_804",
+            "name": "Kamal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kamal_804/{size}/13147_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Question 10.2 q5",
+      "id": 143641,
+      "title": "Question 10.2 q5",
+      "slug": "question-10-2-q5",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/6/f6cae4d7fb3fdf96434f1d3b07028a3481a48c85_2_1024x189.png",
+      "created_at": "2024-08-22T09:16:46.924Z",
+      "last_posted_at": "2024-08-22T09:46:01.570Z",
+      "bumped": true,
+      "bumped_at": "2024-08-22T09:46:01.570Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 8,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 31233,
+            "username": "23f2003155",
+            "name": "ASHUTOSH kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003155/{size}/66820_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 31905,
+            "username": "KritikaE",
+            "name": "Kritika E",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kritikae/{size}/68610_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Practice Assignment 3 Question 10 - Doubt in given solution",
+      "id": 29151,
+      "title": "Practice Assignment 3 Question 10 - Doubt in given solution",
+      "slug": "practice-assignment-3-question-10-doubt-in-given-solution",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2022-01-19T14:05:19.799Z",
+      "last_posted_at": "2022-01-19T14:05:19.905Z",
+      "bumped": true,
+      "bumped_at": "2022-01-19T14:05:19.905Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 41,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 2469,
+            "username": "bharath.valaboju",
+            "name": "Bharath Valaboju",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bharath.valaboju/{size}/57514_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "For calculating Expected value",
+      "id": 112995,
+      "title": "For calculating Expected value",
+      "slug": "for-calculating-expected-value",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/b/1b47d08f3d5b814bc803e5297117ee64758e0763.png",
+      "created_at": "2023-12-23T05:12:11.306Z",
+      "last_posted_at": "2023-12-23T11:46:42.117Z",
+      "bumped": true,
+      "bumped_at": "2023-12-23T11:46:42.117Z",
+      "archetype": "regular",
+      "unseen": false,
+      "last_read_post_number": 3,
+      "unread": 0,
+      "new_posts": 0,
+      "unread_posts": 0,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "notification_level": 1,
+      "bookmarked": false,
+      "liked": false,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 43,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 13060,
+            "username": "22f1000701",
+            "name": "Sobhit Tripathi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1000701/{size}/13038_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 13976,
+            "username": "22f2000559",
+            "name": "Anushka Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2000559/{size}/13152_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15966,
+            "username": "22f3002678",
+            "name": "K.Savitaa",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002678/{size}/74806_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 455788,
+      "username": "sourabhwarrier",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+      "created_at": "2024-04-06T10:10:34.002Z",
+      "cooked": "<p><a class=\"mention\" href=\"/u/21f3001395\">@21f3001395</a></p>\n<aside class=\"quote group-ds-students\" data-username=\"21f3001395\" data-post=\"7\" data-topic=\"126082\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/48/12612_2.png\" class=\"avatar\"> 21f3001395:</div>\n<blockquote>\n<p>Right and I am asking what is expected value of the outcomes of these trials</p>\n</blockquote>\n</aside>\n<p>The formulation is easy but the computation is messy.</p>\n<ul>\n<li>In order to reach <strong>n</strong> you must have reached <strong>n</strong>-1</li>\n<li>Having reached <strong>n-1</strong>, the probability that you reach <strong>n</strong> is 1-0.01(<strong>n</strong>-1)</li>\n<li>The probability of reaching <strong>n</strong> is the recursive definition, P(<strong>n</strong>) = P(<strong>n</strong>-1)(1-0.01(<strong>n</strong>-1))</li>\n<li>Note that “reaching” <strong>n</strong> in this context means that you must reset on the next click after <strong>n</strong> for the trial to end there, which happens with probability 0.01<strong>n</strong></li>\n<li>Expanding the recursion, we get that the probability of the outcome of a trial being <strong>n</strong> is 0.01<strong>n</strong><span class=\"math\">\\prod_0^m</span> (1-0.01k), where m is <strong>n</strong>-1.</li>\n</ul>\n<p>This can be written as P(<strong>n</strong>) = (<strong>n</strong>/100)<span class=\"math\">\\prod</span>(100/100)(99/100)(98/100)…((101-<strong>n</strong>)/100)</p>\n<p>= <strong>n</strong>(100!/(100-<strong>n</strong>)!(100^<strong>(n</strong>+1)))</p>\n<p>The expected value of the number reached is <span class=\"math\">\\sum </span> k^2(100!)/((100-k)!(100^(k+1)) over k ∈ [1,100].<br>\n≈ <strong>12.2099</strong></p>",
+      "post_number": 8,
+      "topic_id": 126082,
+      "url": "/t/an-interesting-probability-question/126082/8",
+      "accepter_username": "21f3001395"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 8698,
+        "username": "21f3001395",
+        "name": "Anant Gupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png",
+        "post_count": 5,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 3247,
+        "username": "sourabhwarrier",
+        "name": "‎",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png",
+        "post_count": 5,
+        "primary_group_name": "Alumni_Students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 8698,
+      "username": "21f3001395",
+      "name": "Anant Gupta",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001395/{size}/12612_2.png"
+    },
+    "last_poster": {
+      "id": 3247,
+      "username": "sourabhwarrier",
+      "name": "‎",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sourabhwarrier/{size}/167343_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

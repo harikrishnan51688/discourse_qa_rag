@@ -1,0 +1,1082 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 691541,
+        "name": "Rishwanth S V",
+        "username": "25f2007210",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007210/{size}/111610_2.png",
+        "created_at": "2025-10-27T12:19:25.634Z",
+        "cooked": "<p>Dear Support Team,</p>\n<p>I am a student of the IITM BS Data Science program.</p>\n<p>In the Statistics 2 Quiz 1, I entered the correct answers but gave the actual values instead of the option numbers. I later realized that the question asked to enter the option number (like 1, 2, 3, etc.).</p>\n<p>It was my mistake, and I understand the format now. If there is any chance for reconsideration, I would be really thankful. I assure you that I will be careful in future quizzes.</p>\n<p>Thank you for your time and understanding.</p>\n<p>Best regards,</p>\n<p>Rishwanth S V</p>\n<p>ID: 25f2007210</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9.jpeg\" data-download-href=\"/uploads/short-url/fQLnmxWu0zKlrmFpyKszdwl2bDH.jpeg?dl=1\" title=\"1000234010\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9_2_225x500.jpeg\" alt=\"1000234010\" data-base62-sha1=\"fQLnmxWu0zKlrmFpyKszdwl2bDH\" width=\"225\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9_2_225x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9_2_337x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9_2_450x1000.jpeg 2x\" data-dominant-color=\"A4A2A5\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">1000234010</span><span class=\"informations\">1080×2400 207 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-10-27T12:19:25.634Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 91,
+        "readers_count": 90,
+        "score": 23.2,
+        "yours": false,
+        "topic_id": 190190,
+        "topic_slug": "request-for-reconsideration-statistics-2-quiz-1",
+        "display_username": "Rishwanth S V",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50583,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/request-for-reconsideration-statistics-2-quiz-1/190190/1",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 691761,
+        "name": "Prerna Gupta",
+        "username": "PrernaGupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prernagupta/{size}/111856_2.png",
+        "created_at": "2025-10-28T10:08:52.986Z",
+        "cooked": "<p>Hi <a class=\"mention\" href=\"/u/25f2007210\">@25f2007210</a>,<br>\nWe have already provided questions of such format in GA for your practice. Unfortunately, we will not be able to offer any additional help at this stage.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-10-28T10:08:52.986Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 58,
+        "readers_count": 57,
+        "score": 21.6,
+        "yours": false,
+        "topic_id": 190190,
+        "topic_slug": "request-for-reconsideration-statistics-2-quiz-1",
+        "display_username": "Prerna Gupta",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 35762,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/request-for-reconsideration-statistics-2-quiz-1/190190/2",
+        "can_assign": false,
+        "user_cakedate": "2024-09-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 692252,
+        "name": "Rishwanth S V",
+        "username": "25f2007210",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007210/{size}/111610_2.png",
+        "created_at": "2025-10-30T08:25:01.042Z",
+        "cooked": "<p>I got only 33. There is no possible of revaluation? <img src=\"https://emoji.discourse-cdn.com/google/smiling_face_with_tear.png?v=15\" title=\":smiling_face_with_tear:\" class=\"emoji\" alt=\":smiling_face_with_tear:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2025-10-30T08:25:01.042Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 39,
+        "readers_count": 38,
+        "score": 7.8,
+        "yours": false,
+        "topic_id": 190190,
+        "topic_slug": "request-for-reconsideration-statistics-2-quiz-1",
+        "display_username": "Rishwanth S V",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 35762,
+          "username": "PrernaGupta",
+          "name": "Prerna Gupta",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prernagupta/{size}/111856_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50583,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/request-for-reconsideration-statistics-2-quiz-1/190190/3",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      691541,
+      691761,
+      692252
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      319
+    ],
+    [
+      2,
+      318
+    ],
+    [
+      3,
+      316
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 341,
+      "name": "term2-2025",
+      "slug": "term2-2025"
+    },
+    {
+      "id": 218,
+      "name": "discourse-forum",
+      "slug": "discourse-forum"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Request for reconsideration – Statistics 2 Quiz 1",
+  "id": 190190,
+  "title": "Request for reconsideration – Statistics 2 Quiz 1",
+  "posts_count": 3,
+  "created_at": "2025-10-27T12:19:25.370Z",
+  "views": 131,
+  "reply_count": 1,
+  "like_count": 0,
+  "last_posted_at": "2025-10-30T08:25:01.042Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "request-for-reconsideration-statistics-2-quiz-1",
+  "category_id": 24,
+  "word_count": 143,
+  "deleted_at": null,
+  "user_id": 50583,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9_2_460x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_190190",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1080,
+      "height": 2400,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 460,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/f/6f17837a002e9f7371d25ed4ea24cc0a93e32bc9_2_460x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Regarding possibly wrong answers in answer sheet",
+      "id": 210405,
+      "title": "Regarding possibly wrong answers in answer sheet",
+      "slug": "regarding-possibly-wrong-answers-in-answer-sheet",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2026-07-21T19:07:23.725Z",
+      "last_posted_at": "2026-07-29T18:32:55.897Z",
+      "bumped": true,
+      "bumped_at": "2026-07-29T18:32:55.897Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 285,
+          "name": "quiz-1",
+          "slug": "quiz-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 51,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 46480,
+            "username": "sakshamftw",
+            "name": "saksham singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sakshamftw/{size}/140046_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 56294,
+            "username": "Aryanr",
+            "name": "Aryanraj sinha",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/91b2a8/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "This is about marks obtained in Quiz -2",
+      "id": 192479,
+      "title": "This is about marks obtained in Quiz -2",
+      "slug": "this-is-about-marks-obtained-in-quiz-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2025-11-29T16:17:30.809Z",
+      "last_posted_at": "2025-11-30T06:13:25.256Z",
+      "bumped": true,
+      "bumped_at": "2025-11-30T06:13:25.256Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 38,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 46050,
+            "username": "25f1002501",
+            "name": "Neetu Srivastava ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1002501/{size}/120147_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 24605,
+            "username": "23f3002782",
+            "name": "Agrim Srivastava",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002782/{size}/108844_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Statistics-2 Quiz-1 16 Jul 23",
+      "id": 95957,
+      "title": "Statistics-2 Quiz-1 16 Jul 23",
+      "slug": "statistics-2-quiz-1-16-jul-23",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/b/e/bee11d55f3c3ea210537e7ff39242352b039ea1d.jpeg",
+      "created_at": "2023-07-20T13:21:13.849Z",
+      "last_posted_at": "2023-07-20T13:21:14.062Z",
+      "bumped": true,
+      "bumped_at": "2023-07-20T13:21:14.062Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 46,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 12663,
+            "username": "22f2000507",
+            "name": "Avaneesh Kumar Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2000507/{size}/30829_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Quiz1 statistics score came wrong i got 38/40 which isn&rsquo;t 80% pls verify the result i got wrong result this is second time and nobody is taking action",
+      "id": 96067,
+      "title": "Quiz1 statistics score came wrong i got 38/40 which isn't 80% pls verify the result i got wrong result this is second time and nobody is taking action",
+      "slug": "quiz1-statistics-score-came-wrong-i-got-38-40-which-isnt-80-pls-verify-the-result-i-got-wrong-result-this-is-second-time-and-nobody-is-taking-action",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-07-21T12:09:49.020Z",
+      "last_posted_at": "2023-07-22T12:17:10.140Z",
+      "bumped": true,
+      "bumped_at": "2023-07-22T12:17:10.140Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 188,
+          "name": "course-portal",
+          "slug": "course-portal"
+        },
+        {
+          "id": 35,
+          "name": "error",
+          "slug": "error"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 104,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 18914,
+            "username": "23f2002166",
+            "name": "Anirudh Pabbaraju",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002166/{size}/66949_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 17669,
+            "username": "RajatShenoi",
+            "name": "Rajat Shenoi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rajatshenoi/{size}/66910_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17080,
+            "username": "keertityagi",
+            "name": "Keerti Tyagi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/keertityagi/{size}/73689_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Marks not awarded for correct answer in quiz 1 statistics 2",
+      "id": 183338,
+      "title": "Marks not awarded for correct answer in quiz 1 statistics 2",
+      "slug": "marks-not-awarded-for-correct-answer-in-quiz-1-statistics-2",
+      "posts_count": 6,
+      "reply_count": 3,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2025-07-27T10:15:29.654Z",
+      "last_posted_at": "2025-07-28T03:52:09.847Z",
+      "bumped": true,
+      "bumped_at": "2025-07-28T03:52:09.847Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 285,
+          "name": "quiz-1",
+          "slug": "quiz-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 43,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42319,
+            "username": "24f3003710",
+            "name": "pawan gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3003710/{size}/120348_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 35762,
+            "username": "PrernaGupta",
+            "name": "Prerna Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prernagupta/{size}/111856_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 43831,
+            "username": "24f3003773",
+            "name": "Misfar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3003773/{size}/146364_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 691761,
+      "username": "PrernaGupta",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prernagupta/{size}/111856_2.png",
+      "created_at": "2025-10-28T10:08:52.986Z",
+      "cooked": "<p>Hi <a class=\"mention\" href=\"/u/25f2007210\">@25f2007210</a>,<br>\nWe have already provided questions of such format in GA for your practice. Unfortunately, we will not be able to offer any additional help at this stage.</p>",
+      "post_number": 2,
+      "topic_id": 190190,
+      "url": "/t/request-for-reconsideration-statistics-2-quiz-1/190190/2",
+      "accepter_username": "MursleenK"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 50583,
+        "username": "25f2007210",
+        "name": "Rishwanth S V",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007210/{size}/111610_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 35762,
+        "username": "PrernaGupta",
+        "name": "Prerna Gupta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prernagupta/{size}/111856_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      }
+    ],
+    "created_by": {
+      "id": 50583,
+      "username": "25f2007210",
+      "name": "Rishwanth S V",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007210/{size}/111610_2.png"
+    },
+    "last_poster": {
+      "id": 50583,
+      "username": "25f2007210",
+      "name": "Rishwanth S V",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2007210/{size}/111610_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

@@ -1,0 +1,930 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 766108,
+        "name": "Abe No Seimei",
+        "username": "Abe_No_Seimei",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/abe_no_seimei/{size}/134856_2.png",
+        "created_at": "2026-05-05T07:48:43.331Z",
+        "cooked": "<p>How much do the mock tests of Q1, Q2 &amp; End exams contribute toward the final score evaluation?<br>\nDoes weekly mocks specific to stats also contribute toward the evaluation for stats? If so, by how much?<br>\nThank you for reading.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2026-05-05T07:49:29.628Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 55,
+        "readers_count": 54,
+        "score": 16.0,
+        "yours": false,
+        "topic_id": 203204,
+        "topic_slug": "mock-tests-contribution-towards-the-final-score",
+        "display_username": "Abe No Seimei",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 49414,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/mock-tests-contribution-towards-the-final-score/203204/1",
+        "can_assign": false,
+        "user_cakedate": "2025-06-12",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 766109,
+        "name": "toxic_cupcake",
+        "username": "Priyanshi_Dixit",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/priyanshi_dixit/{size}/169932_2.png",
+        "created_at": "2026-05-05T07:53:33.696Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"Abe_No_Seimei\" data-post=\"1\" data-topic=\"203204\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/abe_no_seimei/48/134856_2.png\" class=\"avatar\"> Abe_No_Seimei:</div>\n<blockquote>\n<p>How much do the mock tests of Q1, Q2 &amp; End exams contribute toward the final score evaluation</p>\n</blockquote>\n</aside>\n<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/3/833cf8cfaf9610171cdb762a10c2a1a7ddd0bbe6.png\" alt=\"image\" data-base62-sha1=\"iIZbbjwGAj7cbErIZJTdRA6ZVKC\" width=\"690\" height=\"40\" data-dominant-color=\"303132\"></p>\n<p>uh will get 2 marks as bonus for mocks and 5 marks for extra activity so a total of 7 marks as bonus will be awarded</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2026-05-05T07:54:54.426Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 50,
+        "readers_count": 49,
+        "score": 40.0,
+        "yours": false,
+        "topic_id": 203204,
+        "topic_slug": "mock-tests-contribution-towards-the-final-score",
+        "display_username": "toxic_cupcake",
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 891,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50546,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/mock-tests-contribution-towards-the-final-score/203204/2",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      766108,
+      766109
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      129
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    },
+    {
+      "id": 145,
+      "name": "mock",
+      "slug": "mock"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Mock tests&rsquo; Contribution towards the Final Score",
+  "id": 203204,
+  "title": "Mock tests' Contribution towards the Final Score",
+  "posts_count": 2,
+  "created_at": "2026-05-05T07:48:43.165Z",
+  "views": 59,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2026-05-05T07:53:33.696Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "mock-tests-contribution-towards-the-final-score",
+  "category_id": 24,
+  "word_count": 94,
+  "deleted_at": null,
+  "user_id": 49414,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_203204",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Regarding the mock",
+      "id": 94917,
+      "title": "Regarding the mock",
+      "slug": "regarding-the-mock",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-07-12T09:12:09.268Z",
+      "last_posted_at": "2023-07-12T12:36:46.815Z",
+      "bumped": true,
+      "bumped_at": "2023-07-12T12:36:46.815Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 36,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 17408,
+            "username": "23f2000266",
+            "name": "sara",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000266/{size}/77884_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 11816,
+            "username": "lakshmi_07",
+            "name": "Lakshmi V Pai",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lakshmi_07/{size}/228_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Weekly Mock Test",
+      "id": 93214,
+      "title": "Weekly Mock Test",
+      "slug": "weekly-mock-test",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-06-26T12:34:24.575Z",
+      "last_posted_at": "2023-06-27T07:01:16.441Z",
+      "bumped": true,
+      "bumped_at": "2023-06-27T07:01:16.441Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 18,
+          "name": "stats-1",
+          "slug": "stats-1"
+        },
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 36,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 19325,
+            "username": "Shrey30",
+            "name": "Shreyash",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shrey30/{size}/66836_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11816,
+            "username": "lakshmi_07",
+            "name": "Lakshmi V Pai",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lakshmi_07/{size}/228_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Regarding weekly mock and mock for quizes",
+      "id": 182820,
+      "title": "Regarding weekly mock and mock for quizes",
+      "slug": "regarding-weekly-mock-and-mock-for-quizes",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/e/6e7b738f961a87ece537f473da62784e79fc9ce8_2_576x1024.jpeg",
+      "created_at": "2025-07-21T12:49:01.845Z",
+      "last_posted_at": "2025-07-21T12:53:16.512Z",
+      "bumped": true,
+      "bumped_at": "2025-07-21T12:53:16.512Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 23,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 42149,
+            "username": "24f3000616",
+            "name": "Prince ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3000616/{size}/121368_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 49634,
+            "username": "404mode",
+            "name": "Madhav",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/4/85f322/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Mock test fir end term",
+      "id": 100367,
+      "title": "Mock test fir end term",
+      "slug": "mock-test-fir-end-term",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-08-31T12:51:19.745Z",
+      "last_posted_at": "2023-08-31T14:41:49.523Z",
+      "bumped": true,
+      "bumped_at": "2023-08-31T14:41:49.523Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 188,
+          "name": "course-portal",
+          "slug": "course-portal"
+        },
+        {
+          "id": 122,
+          "name": "end-term-exam",
+          "slug": "end-term-exam"
+        },
+        {
+          "id": 233,
+          "name": "term1-2023",
+          "slug": "term1-2023"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 30,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 19174,
+            "username": "23f2002724",
+            "name": "shivangi singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2002724/{size}/120800_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 11816,
+            "username": "lakshmi_07",
+            "name": "Lakshmi V Pai",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/lakshmi_07/{size}/228_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Weekly mock tests",
+      "id": 93183,
+      "title": "Weekly mock tests",
+      "slug": "weekly-mock-tests",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2023-06-26T07:23:09.375Z",
+      "last_posted_at": "2023-06-26T20:18:35.465Z",
+      "bumped": true,
+      "bumped_at": "2023-06-26T20:18:35.465Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 96,
+      "category_id": 19,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 18517,
+            "username": "Miruthul",
+            "name": "Miruthul N V",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/miruthul/{size}/101638_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 16394,
+            "username": "22f3002004",
+            "name": "G Shashank Reddy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002004/{size}/67729_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 769,
+            "username": "vikash",
+            "name": "Vikash Ram Mahuri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vikash/{size}/165852_2.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 766109,
+      "username": "Priyanshi_Dixit",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/priyanshi_dixit/{size}/169932_2.png",
+      "created_at": "2026-05-05T07:53:33.696Z",
+      "cooked": "<aside class=\"quote group-ds-students\" data-username=\"Abe_No_Seimei\" data-post=\"1\" data-topic=\"203204\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/abe_no_seimei/48/134856_2.png\" class=\"avatar\"> Abe_No_Seimei:</div>\n<blockquote>\n<p>How much do the mock tests of Q1, Q2 &amp; End exams contribute toward the final score evaluation</p>\n</blockquote>\n</aside>\n<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/8/3/833cf8cfaf9610171cdb762a10c2a1a7ddd0bbe6.png\" alt=\"image\" data-base62-sha1=\"iIZbbjwGAj7cbErIZJTdRA6ZVKC\" width=\"690\" height=\"40\" data-dominant-color=\"303132\"></p>\n<p>uh will get 2 marks as bonus for mocks and 5 marks for extra activity so a total of 7 marks as bonus will be awarded</p>",
+      "post_number": 2,
+      "topic_id": 203204,
+      "url": "/t/mock-tests-contribution-towards-the-final-score/203204/2",
+      "accepter_username": "Abe_No_Seimei"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 49414,
+        "username": "Abe_No_Seimei",
+        "name": "Abe No Seimei",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/abe_no_seimei/{size}/134856_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 50546,
+        "username": "Priyanshi_Dixit",
+        "name": "toxic_cupcake",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/priyanshi_dixit/{size}/169932_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "aws-activity-group",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 891,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 49414,
+      "username": "Abe_No_Seimei",
+      "name": "Abe No Seimei",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/abe_no_seimei/{size}/134856_2.png"
+    },
+    "last_poster": {
+      "id": 50546,
+      "username": "Priyanshi_Dixit",
+      "name": "toxic_cupcake",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/priyanshi_dixit/{size}/169932_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

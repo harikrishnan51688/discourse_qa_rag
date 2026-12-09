@@ -1,0 +1,21 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+env/
+venv/
+.venv/
+
+# Environment & secrets
+.env
+
+# Legacy local vector DB
+chroma_db/
+
+# Caches & logs
+.huggingface/
+hf_cache/
+*.log
+.DS_Store

@@ -1,0 +1,2538 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 678655,
+        "name": "Neer The Rain",
+        "username": "NeerTheRain",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/neertherain/{size}/179055_2.png",
+        "created_at": "2025-09-28T02:15:02.945Z",
+        "cooked": "<p>I was doing this CT assignment of week 1, and in the very first question, solution would be from score dataset. While I was reading scores card, the card seq. no. 11 is not there.<br>\nand also in the question A will be incremented when the score will be exactly above 250, right?<span class=\"spoiler\"> ( means 250 will not be considered in this condition true), asking because 250 is not included in any of the A, B, &amp; C</span><br>\nI want to know if the card Seq. no. 11 in Scores data is missing or it is how it is?<br>\nthe <a href=\"https://drive.google.com/drive/folders/1UoP9V3OPk4OetlY9I83PuSn1rXFkYMFs\" rel=\"noopener nofollow ugc\">Link</a></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:52:04.380Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 140,
+        "readers_count": 139,
+        "score": 43.0,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Neer The Rain",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/drive/folders/1UoP9V3OPk4OetlY9I83PuSn1rXFkYMFs",
+            "internal": false,
+            "reflection": false,
+            "clicks": 5
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/weekly-graded-assaignment-1st-question-in-scores-data-set-grade-card-12-is-missing-in-google-drive/187948/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Weekly graded assaignment , 1st question in scores data set , grade card 12 is missing in google drive",
+            "clicks": 1
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/grade-card-12-missing-in-common-dataset-scores-folder/188299/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Grade card - 12 missing in common dataset \"Scores\" folder",
+            "clicks": 0
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/common-dataset-for-graded-assignment-of-ct/188236/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Common Dataset for graded assignment of CT",
+            "clicks": 0
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/how-do-i-access-the-various-datasets-on-the-basis-of-which-questions-have-been-set-in-the-quizzes/188512/2",
+            "internal": true,
+            "reflection": true,
+            "title": "How do I access the various datasets on the basis of which questions have been set in the quizzes?",
+            "clicks": 0
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/week-1-graded-assignment-1/188086/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Week 1 graded assignment 1",
+            "clicks": 0
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/doubt-in-assignment/188229/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Doubt in assignment",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 53055,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/1",
+        "can_assign": false,
+        "user_cakedate": "2025-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 678780,
+        "name": "Kshitij ",
+        "username": "Kshitij_21",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png",
+        "created_at": "2025-09-28T09:46:06.369Z",
+        "cooked": "<p>Use this format of dataset marked in the below screenshot:</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72.jpeg\" data-download-href=\"/uploads/short-url/yy6Ncw3Olz7SoF1gZXeeDjrINB8.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_690x369.jpeg\" alt=\"image\" data-base62-sha1=\"yy6Ncw3Olz7SoF1gZXeeDjrINB8\" width=\"690\" height=\"369\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_690x369.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_1035x553.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_1380x738.jpeg 2x\" data-dominant-color=\"F1F2F2\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1552×832 183 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Check out this post for that GA Q1 doubt:</p>\n<aside class=\"quote group-course_support\" data-username=\"PiyushW\" data-post=\"5\" data-topic=\"132867\" data-full=\"true\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/48/7225_2.png\" class=\"avatar\"><a href=\"/t/132867/5\">On another topic</a></div>\n<blockquote>\n<p>This is graded assignment question, we cannot discuss before deadline. There is no ambiguity in the question. It is correct only.</p>\n<p>See the below example</p>\n<p>For eg, We have a condition<br>\nX &lt; 100… we only update the value if this condition is true.</p>\n<p>If the value of X is 90, then X&lt; 100 is true, will update value.<br>\nIf the value of X is 110, then X&lt; 100 is false, will not do anything<br>\nIf the value of X is 100, then X &lt; 100 is false, and will not do anything.</p>\n<p>I hope this helps</p>\n</blockquote>\n</aside>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-28T10:02:45.401Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 109,
+        "readers_count": 108,
+        "score": 36.8,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Kshitij ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 5,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/ambiguity-in-graded-assignment-week-1-question-1/132867/5",
+            "internal": true,
+            "reflection": false,
+            "title": "Ambiguity in Graded Assignment week 1, question 1",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 46098,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/2",
+        "can_assign": false,
+        "user_cakedate": "2025-05-06",
+        "user_birthdate": "1904-05-21",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 679281,
+        "name": "Puneeth D P",
+        "username": "25f3003057",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3003057/{size}/121368_2.png",
+        "created_at": "2025-09-27T06:02:33.092Z",
+        "cooked": "<p>My specific doubt is on the topic:  Graded assaignment of week 1</p>\n<p>My doubt is: regarding 1st question scores data set grade card 12 missing issue , so answer will be 1 card less in A or B or C .</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt:</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.690Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 76,
+        "readers_count": 75,
+        "score": 15.2,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Puneeth D P",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 52814,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/3",
+        "can_assign": false,
+        "user_cakedate": "2025-09-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678359,
+        "name": "Puneeth D P",
+        "username": "25f3003057",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3003057/{size}/121368_2.png",
+        "created_at": "2025-09-27T06:18:34.297Z",
+        "cooked": "<p>In weekly Practice Graded Assignment  , Answers for A,B,C = totally sums up to 30 , so will in Weekly Graded assignment total scores data set will be taken as 29 or 30 ?</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.816Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 97,
+        "readers_count": 96,
+        "score": 24.4,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Puneeth D P",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 52814,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/4",
+        "can_assign": false,
+        "user_cakedate": "2025-09-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678362,
+        "name": "Kshitij ",
+        "username": "Kshitij_21",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png",
+        "created_at": "2025-09-27T06:19:39.174Z",
+        "cooked": "<p>Use this format of dataset marked in the below screenshot:<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72.jpeg\" data-download-href=\"/uploads/short-url/yy6Ncw3Olz7SoF1gZXeeDjrINB8.jpeg?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_690x369.jpeg\" alt=\"image\" data-base62-sha1=\"yy6Ncw3Olz7SoF1gZXeeDjrINB8\" width=\"690\" height=\"369\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_690x369.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_1035x553.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/2/f224fcd854468b53f3845f27d4d73a008ce59d72_2_1380x738.jpeg 2x\" data-dominant-color=\"F1F2F2\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1552×832 183 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.863Z",
+        "reply_count": 2,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 90,
+        "readers_count": 89,
+        "score": 43.0,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Kshitij ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 46098,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/5",
+        "can_assign": false,
+        "user_cakedate": "2025-05-06",
+        "user_birthdate": "1904-05-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678364,
+        "name": "Puneeth D P",
+        "username": "25f3003057",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3003057/{size}/121368_2.png",
+        "created_at": "2025-09-27T06:28:07.275Z",
+        "cooked": "<p>Yeah , but the answer given in A,B,C values of Weekly PA is given 9,10,11 = which adds up to total 30 score cards , so what should i write the answer ? i mean correct answer is given wrong, i mean if 29 cards are given then A,B,C values total value  should be 29 .</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.866Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 79,
+        "readers_count": 78,
+        "score": 20.8,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Puneeth D P",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 46098,
+          "username": "Kshitij_21",
+          "name": "Kshitij ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 52814,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/6",
+        "can_assign": false,
+        "user_cakedate": "2025-09-20",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678365,
+        "name": "Kshitij ",
+        "username": "Kshitij_21",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png",
+        "created_at": "2025-09-27T06:29:32.140Z",
+        "cooked": "<p>There are 30 cards in the scores dataset, not 29.</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.869Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 77,
+        "readers_count": 76,
+        "score": 30.4,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Kshitij ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 52814,
+          "username": "25f3003057",
+          "name": "Puneeth D P",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3003057/{size}/121368_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 46098,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/7",
+        "can_assign": false,
+        "user_cakedate": "2025-05-06",
+        "user_birthdate": "1904-05-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678793,
+        "name": "Ashwath",
+        "username": "Ashwath1204",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/bc8723/{size}.png",
+        "created_at": "2025-09-28T10:12:37.780Z",
+        "cooked": "<p>From where can I access these pdf or just share the link for google drive</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.873Z",
+        "reply_count": 2,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 64,
+        "readers_count": 63,
+        "score": 22.8,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Ashwath",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 46098,
+          "username": "Kshitij_21",
+          "name": "Kshitij ",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 54165,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/8",
+        "can_assign": false,
+        "user_cakedate": "2025-09-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678796,
+        "name": "Gurkirat Singh",
+        "username": "Gurkirat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "created_at": "2025-09-28T10:14:03.412Z",
+        "cooked": "<p>These are given in CT course in common datasets.</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.876Z",
+        "reply_count": 0,
+        "reply_to_post_number": 8,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 61,
+        "readers_count": 60,
+        "score": 27.2,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Gurkirat Singh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 54165,
+          "username": "Ashwath1204",
+          "name": "Ashwath",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/bc8723/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39529,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/9",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 678838,
+        "name": "Kshitij ",
+        "username": "Kshitij_21",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png",
+        "created_at": "2025-09-28T12:02:17.798Z",
+        "cooked": "<p>Here: <a href=\"https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q\" rel=\"noopener nofollow ugc\">Common Dataset</a></p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:50:34.880Z",
+        "reply_count": 0,
+        "reply_to_post_number": 8,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 60,
+        "readers_count": 59,
+        "score": 12.0,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Kshitij ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q",
+            "internal": false,
+            "reflection": false,
+            "clicks": 2
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 54165,
+          "username": "Ashwath1204",
+          "name": "Ashwath",
+          "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/bc8723/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 46098,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/10",
+        "can_assign": false,
+        "user_cakedate": "2025-05-06",
+        "user_birthdate": "1904-05-21",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 679284,
+        "name": "Abhiram M. Kotennavar",
+        "username": "25f3000958",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000958/{size}/119583_2.png",
+        "created_at": "2025-09-29T08:19:03.511Z",
+        "cooked": "<p>My specific doubt is on the topic: Scored data set uploaded on google drive contains only 29 cards, answers given with respect to 30</p>\n<p>My doubt is: Concerned please rectify</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt:</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:51:15.048Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 51,
+        "readers_count": 50,
+        "score": 10.2,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Abhiram M. Kotennavar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 54127,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/11",
+        "can_assign": false,
+        "user_cakedate": "2025-09-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 679197,
+        "name": "Riya",
+        "username": "25f3000590",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000590/{size}/120025_2.png",
+        "created_at": "2025-09-29T12:55:24.867Z",
+        "cooked": "<p>There are 30 cards starting with zero….at first I was also confused but later I realised that the zeroth card is the 30th card.</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:51:15.185Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 54,
+        "readers_count": 53,
+        "score": 15.8,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Riya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51631,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/12",
+        "can_assign": false,
+        "user_cakedate": "2025-09-18",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 679263,
+        "name": "Abhiram M. Kotennavar",
+        "username": "25f3000958",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000958/{size}/119583_2.png",
+        "created_at": "2025-09-29T15:19:05.467Z",
+        "cooked": "<p>nah blud theres a card missing, seq no 12 ig</p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:51:15.189Z",
+        "reply_count": 2,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 47,
+        "readers_count": 46,
+        "score": 19.4,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Abhiram M. Kotennavar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 51631,
+          "username": "25f3000590",
+          "name": "Riya",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000590/{size}/120025_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 54127,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/13",
+        "can_assign": false,
+        "user_cakedate": "2025-09-26",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 679269,
+        "name": "Riya",
+        "username": "25f3000590",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000590/{size}/120025_2.png",
+        "created_at": "2025-09-29T15:33:04.576Z",
+        "cooked": "<p>I think you opened wrong dataset.use this👇</p><aside class=\"onebox googledrive\" data-onebox-src=\"https://drive.google.com/file/d/1qqSaNis8RQPcRsVYp5Na0OOy6Tm5WaEr/view?usp=drivesdk\">\n  <header class=\"source\">\n\n      <a href=\"https://drive.google.com/file/d/1qqSaNis8RQPcRsVYp5Na0OOy6Tm5WaEr/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\">drive.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n      <a href=\"https://drive.google.com/file/d/1qqSaNis8RQPcRsVYp5Na0OOy6Tm5WaEr/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\"><span class=\"googledocs-onebox-logo g-drive-logo\"></span></a>\n\n\n\n<h3><a href=\"https://drive.google.com/file/d/1qqSaNis8RQPcRsVYp5Na0OOy6Tm5WaEr/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener nofollow ugc\">Scores.pdf</a></h3>\n\n<p>Google Drive file.</p>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+        "post_number": 14,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:51:15.192Z",
+        "reply_count": 0,
+        "reply_to_post_number": 13,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 47,
+        "readers_count": 46,
+        "score": 9.4,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Riya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/file/d/1qqSaNis8RQPcRsVYp5Na0OOy6Tm5WaEr/view?usp=drivesdk",
+            "internal": false,
+            "reflection": false,
+            "clicks": 7
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 54127,
+          "username": "25f3000958",
+          "name": "Abhiram M. Kotennavar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000958/{size}/119583_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51631,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/14",
+        "can_assign": false,
+        "user_cakedate": "2025-09-18",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 679271,
+        "name": "Shri Krishna Pandey",
+        "username": "shri_krishna_pandey",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shri_krishna_pandey/{size}/135190_2.png",
+        "created_at": "2025-09-29T15:33:23.358Z",
+        "cooked": "<p>Please use the pdf named <code>Scores.pdf</code> , given in the Common Data folder: <a href=\"https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q\">https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q</a>  for all the seq number details.</p>",
+        "post_number": 15,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-09-29T15:51:15.197Z",
+        "reply_count": 0,
+        "reply_to_post_number": 13,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 48,
+        "readers_count": 47,
+        "score": 9.6,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Shri Krishna Pandey",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q",
+            "internal": false,
+            "reflection": false,
+            "clicks": 7
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/about-the-dataset-of-scores-in-week-1-of-ct/188172/2",
+            "internal": true,
+            "reflection": true,
+            "title": "About the dataset of scores in week 1 of CT",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 54127,
+          "username": "25f3000958",
+          "name": "Abhiram M. Kotennavar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000958/{size}/119583_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39399,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/15",
+        "can_assign": false,
+        "user_cakedate": "2024-10-03",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 684573,
+        "name": "Sakshi Ghyar",
+        "username": "_Sakshiiii",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/_/bcef8e/{size}.png",
+        "created_at": "2025-10-01T14:36:19.296Z",
+        "cooked": "<p>Many students are not able to find the common dataset for the wek 1 graded assignment of CT, sept 2025 batch. Even in struggled to find it.</p>\n<p>Where to find it: Go to the week 1 practice assignment, at the top its written, Click here to view the data used. You’ll find  it there.</p>\n<p>For ease I’m giving the link for the same:</p>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q?usp=drive_link\">\n  <header class=\"source\">\n      <img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/0/b/0bccd9ec69dfe94c5e936d7dbff8edc6fa432189.png\" class=\"site-icon\" alt=\"\" data-dominant-color=\"76956E\" width=\"32\" height=\"32\">\n\n      <a href=\"https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q?usp=drive_link\" target=\"_blank\" rel=\"noopener nofollow ugc\">Google Drive</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    \n\n<h3><a href=\"https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q?usp=drive_link\" target=\"_blank\" rel=\"noopener nofollow ugc\">Common Data - Google Drive</a></h3>\n\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+        "post_number": 17,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-10-09T08:23:30.237Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 6.2,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Sakshi Ghyar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q?usp=drive_link",
+            "internal": false,
+            "reflection": false,
+            "clicks": 1
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 53082,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/17",
+        "can_assign": false,
+        "user_cakedate": "2025-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 684576,
+        "name": "Ilfa",
+        "username": "ilfa_km",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ilfa_km/{size}/115059_2.png",
+        "created_at": "2025-10-02T09:48:56.792Z",
+        "cooked": "<p>We are supposed to use the “Scores” dataset in this question. I used the folder “Scores”  to answer this question. The grade card 12 jpg file is missing in the folder (CardNo: 11, Score:281). I did not notice it then, I only realised it when I saw the correct answer. Since I used the “Scores” folder instead of the pdf file with the table, I got the answer 5 (since one grade card with score &gt; 250 was missing in the folder). Please correct it.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/d/fd437564f54b1614f3612a4c994ca5514f2ce72d.jpeg\" data-download-href=\"/uploads/short-url/A8tkq0CfEvgZlEmiwuwvwamnBb7.jpeg?dl=1\" title=\"Image 02-10-25 at 15.02\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/d/fd437564f54b1614f3612a4c994ca5514f2ce72d_2_665x500.jpeg\" alt=\"Image 02-10-25 at 15.02\" data-base62-sha1=\"A8tkq0CfEvgZlEmiwuwvwamnBb7\" width=\"665\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/d/fd437564f54b1614f3612a4c994ca5514f2ce72d_2_665x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/d/fd437564f54b1614f3612a4c994ca5514f2ce72d_2_997x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/d/fd437564f54b1614f3612a4c994ca5514f2ce72d_2_1330x1000.jpeg 2x\" data-dominant-color=\"F2F1F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Image 02-10-25 at 15.02</span><span class=\"informations\">1958×1470 281 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<hr>",
+        "post_number": 18,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-10-09T08:24:43.629Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 11.6,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Ilfa",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50880,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/18",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 680386,
+        "name": "Vansi",
+        "username": "25f3001212",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3001212/{size}/120436_2.png",
+        "created_at": "2025-10-03T06:15:18.802Z",
+        "cooked": "<p>Ya even i faced the same thing. Please correct it</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/c/9/c9428601c371cf3086117a28de4db9043325c916.png\" data-download-href=\"/uploads/short-url/sIquQ6pjFOw75macCodcpiphqM6.png?dl=1\" title=\"Screenshot 2025-10-03 114432\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/9/c9428601c371cf3086117a28de4db9043325c916_2_690x368.png\" alt=\"Screenshot 2025-10-03 114432\" data-base62-sha1=\"sIquQ6pjFOw75macCodcpiphqM6\" width=\"690\" height=\"368\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/9/c9428601c371cf3086117a28de4db9043325c916_2_690x368.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/9/c9428601c371cf3086117a28de4db9043325c916_2_1035x552.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/c/9/c9428601c371cf3086117a28de4db9043325c916_2_1380x736.png 2x\" data-dominant-color=\"F6F6F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2025-10-03 114432</span><span class=\"informations\">1400×747 51.1 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 19,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-10-09T08:24:43.758Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 55,
+        "readers_count": 54,
+        "score": 11.0,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Vansi",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 52378,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/19",
+        "can_assign": false,
+        "user_cakedate": "2025-09-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 680421,
+        "name": "Ilfa",
+        "username": "ilfa_km",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ilfa_km/{size}/115059_2.png",
+        "created_at": "2025-10-03T07:20:17.219Z",
+        "cooked": "<p>Please add the missing card file in “Scores” folder. I got my answer wrong because of that. <a class=\"mention\" href=\"/u/piyushw\">@PiyushW</a></p>",
+        "post_number": 20,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-10-09T08:24:43.770Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 50,
+        "readers_count": 49,
+        "score": 15.0,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Ilfa",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 50880,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/20",
+        "can_assign": false,
+        "user_cakedate": "2025-09-16",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 680441,
+        "name": "Piyush Wairale",
+        "username": "PiyushW",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "created_at": "2025-10-03T07:35:39.638Z",
+        "cooked": "<p>Yes, we are looking into this issue.</p>\n<p>You have to use the data from scores.pdf file to solve this ques.</p>",
+        "post_number": 21,
+        "post_type": 1,
+        "posts_count": 26,
+        "updated_at": "2025-10-09T08:24:43.778Z",
+        "reply_count": 0,
+        "reply_to_post_number": 20,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 50,
+        "readers_count": 49,
+        "score": 10.0,
+        "yours": false,
+        "topic_id": 188003,
+        "topic_slug": "missing-data-in-assignment-dataset-week-1",
+        "display_username": "Piyush Wairale",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 50880,
+          "username": "ilfa_km",
+          "name": "Ilfa",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ilfa_km/{size}/115059_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 43,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/missing-data-in-assignment-dataset-week-1/188003/21",
+        "can_assign": false,
+        "user_cakedate": "2021-04-28",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      678655,
+      678780,
+      679281,
+      678359,
+      678362,
+      678364,
+      678365,
+      678793,
+      678796,
+      678838,
+      679284,
+      679197,
+      679263,
+      679269,
+      679271,
+      684573,
+      684576,
+      680386,
+      680421,
+      680441,
+      684579,
+      681668,
+      684587,
+      679760,
+      780951,
+      780972
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      437
+    ],
+    [
+      3,
+      438
+    ],
+    [
+      8,
+      437
+    ],
+    [
+      11,
+      436
+    ],
+    [
+      16,
+      434
+    ],
+    [
+      17,
+      433
+    ],
+    [
+      18,
+      432
+    ],
+    [
+      21,
+      431
+    ],
+    [
+      23,
+      434
+    ],
+    [
+      25,
+      174
+    ],
+    [
+      26,
+      173
+    ]
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Missing Data in Assignment Dataset Week 1",
+  "id": 188003,
+  "title": "Missing Data in Assignment Dataset Week 1",
+  "posts_count": 26,
+  "created_at": "2025-09-28T02:15:02.734Z",
+  "views": 180,
+  "reply_count": 2,
+  "like_count": 4,
+  "last_posted_at": "2026-06-19T02:06:17.493Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "missing-data-in-assignment-dataset-week-1",
+  "category_id": 20,
+  "word_count": 1066,
+  "deleted_at": null,
+  "user_id": 53055,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_188003",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 27,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 18,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": null,
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 679271,
+      "username": "shri_krishna_pandey",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shri_krishna_pandey/{size}/135190_2.png",
+      "created_at": "2025-09-29T15:33:23.358Z",
+      "cooked": "<p>Please use the pdf named <code>Scores.pdf</code> , given in the Common Data folder: <a href=\"https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q\">https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q</a>  for all the seq number details.</p>",
+      "post_number": 15,
+      "topic_id": 188003,
+      "url": "/t/missing-data-in-assignment-dataset-week-1/188003/15"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 46098,
+        "username": "Kshitij_21",
+        "name": "Kshitij ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kshitij_21/{size}/142124_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 52814,
+        "username": "25f3003057",
+        "name": "Puneeth D P",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3003057/{size}/121368_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 54127,
+        "username": "25f3000958",
+        "name": "Abhiram M. Kotennavar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000958/{size}/119583_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 51631,
+        "username": "25f3000590",
+        "name": "Riya",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3000590/{size}/120025_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 50880,
+        "username": "ilfa_km",
+        "name": "Ilfa",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ilfa_km/{size}/115059_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 53532,
+        "username": "thinkingpearl",
+        "name": "Soumi Sarkar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/thinkingpearl/{size}/119245_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 53581,
+        "username": "25f3003760",
+        "name": "Sanchitha",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3003760/{size}/122103_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 39399,
+        "username": "shri_krishna_pandey",
+        "name": "Shri Krishna Pandey",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shri_krishna_pandey/{size}/135190_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 61143,
+        "username": "26f2002659",
+        "name": "Jyohtir Adithya",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2002659/{size}/119253_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 38268,
+        "username": "dwaidatta",
+        "name": "Dwaipayan Datta",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/dwaidatta/{size}/144346_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 39529,
+        "username": "Gurkirat",
+        "name": "Gurkirat Singh",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/g/49beb7/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 52776,
+        "username": "Jay_Miyani",
+        "name": "Jay Miyani",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/j/7ab992/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "mg-students",
+        "flair_name": "mg-students",
+        "flair_url": "life-ring",
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 975,
+        "trust_level": 1
+      },
+      {
+        "id": 53055,
+        "username": "NeerTheRain",
+        "name": "Neer The Rain",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/neertherain/{size}/179055_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 53082,
+        "username": "_Sakshiiii",
+        "name": "Sakshi Ghyar",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/_/bcef8e/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 59064,
+        "username": "Manishchhimpa",
+        "name": "Manish_HR",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manishchhimpa/{size}/165709_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 43,
+        "username": "PiyushW",
+        "name": "Piyush Wairale",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/piyushw/{size}/7225_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 52378,
+        "username": "25f3001212",
+        "name": "Vansi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f3001212/{size}/120436_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 54165,
+        "username": "Ashwath1204",
+        "name": "Ashwath",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/bc8723/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      }
+    ],
+    "created_by": {
+      "id": 53055,
+      "username": "NeerTheRain",
+      "name": "Neer The Rain",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/neertherain/{size}/179055_2.png"
+    },
+    "last_poster": {
+      "id": 59064,
+      "username": "Manishchhimpa",
+      "name": "Manish_HR",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manishchhimpa/{size}/165709_2.png"
+    },
+    "links": [
+      {
+        "url": "https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 9,
+        "user_id": 39399,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1qqSaNis8RQPcRsVYp5Na0OOy6Tm5WaEr/view?usp=drivesdk",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 7,
+        "user_id": 51631,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      },
+      {
+        "url": "https://drive.google.com/drive/folders/1UoP9V3OPk4OetlY9I83PuSn1rXFkYMFs",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 5,
+        "user_id": 53055,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      },
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/weekly-graded-assaignment-1st-question-in-scores-data-set-grade-card-12-is-missing-in-google-drive/187948/2",
+        "title": "Weekly graded assaignment , 1st question in scores data set , grade card 12 is missing in google drive",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 1,
+        "user_id": 39399,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      },
+      {
+        "url": "https://drive.google.com/drive/folders/1JBRSlac2hxKgfYLcoII7pGEd8g3fFi_q?usp=drive_link",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 53082,
+        "domain": "drive.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

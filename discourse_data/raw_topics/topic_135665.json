@@ -1,0 +1,836 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 486001,
+        "name": "Mitul",
+        "username": "Mitul24",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mitul24/{size}/67775_2.png",
+        "created_at": "2024-06-21T13:13:56.606Z",
+        "cooked": "<p>My specific doubt is on the topic: Binning</p>\n<p>My doubt is: Help me in a practice assignment question<br>\nQuestion is <img src=\"https://emoji.discourse-cdn.com/google/point_down.png?v=12\" title=\":point_down:\" class=\"emoji\" alt=\":point_down:\" loading=\"lazy\" width=\"20\" height=\"20\"></p>\n<p>We distribute the 20 objects into bins of equal size. How many bins should we choose to make the least number of comparisons overall?</p>\n<p>Answer is 10 bins… how is it done? What is the formula used??</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-07-03T06:41:12.134Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 4.4,
+        "yours": false,
+        "topic_id": 135665,
+        "topic_slug": "doubt-in-ct-1-week-4",
+        "display_username": "Mitul",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 34447,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-1-week-4/135665/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-20",
+        "user_birthdate": "1904-08-24",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 486176,
+        "name": "B R GIRI SUBRAHMANYA",
+        "username": "23f2000573",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000573/{size}/68306_2.png",
+        "created_at": "2024-06-22T04:09:39.056Z",
+        "cooked": "<p>formula:</p>\n<blockquote>\n<p>number of pair-wise comparisons for <strong><span class=\"math\">n</span></strong> objects =<span class=\"math\">\\frac{(n)(n-1)}{2}</span></p>\n</blockquote>\n<p>let the number of bins be x</p>\n<p>no of objects in every bin is equal.</p>\n<p>let there be k objects in every bin</p>\n<p>so, 20=k*x</p>\n<p>as you can see, 20 should be divisible by x. 20 should be a multiple of x. x should be a factor of 20.</p>\n<p>factors of 20: 1,2 4,5,10,20</p>\n<p>no,</p>\n<ul>\n<li>1 bin: 20 objects in the bin, so <span class=\"math\">\\frac{20\\times (20-1)}{2} </span> comparisons, which is 190 comparisons</li>\n<li>2 bins: 10 objects in each  bin, so <span class=\"math\">\\frac{10\\times (10-1)}{2} </span> comparisons for one bin, which is 45 comparisons per bin. There are 2 bins. so 45*2=90 comparisons</li>\n<li>4 bins: 5 objects in each  bin, so <span class=\"math\">\\frac{5\\times (5-1)}{2} </span> comparisons for one bin, which is 10 comparisons per bin. There are 4 bins. so 10*4=40 comparisons</li>\n<li>5 bins: 4 objects in each  bin, so <span class=\"math\">\\frac{4\\times (4-1)}{2} </span> comparisons for one bin, which is 6 comparisons per bin. There are 5 bins. so 6*5=30 comparisons</li>\n<li>10 bins: 2 objects in each  bin, so <span class=\"math\">\\frac{2\\times (2-1)}{2} </span> comparison for one bin, which is 1 comparison per bin. There are 10 bins. so 1*10=10 comparisons</li>\n<li>20 bins: 1 object per bin. If there is only one object in a bin, then there is no other object to compare with. So this option is not possible</li>\n</ul>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-06-22T04:09:39.056Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 14,
+        "readers_count": 13,
+        "score": 32.8,
+        "yours": false,
+        "topic_id": 135665,
+        "topic_slug": "doubt-in-ct-1-week-4",
+        "display_username": "B R GIRI SUBRAHMANYA",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 17736,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-ct-1-week-4/135665/2",
+        "can_assign": false,
+        "user_cakedate": "2023-06-03",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      486001,
+      486176
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      901
+    ],
+    [
+      2,
+      900
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in CT-1 Week 4",
+  "id": 135665,
+  "title": "Doubt in CT-1 Week 4",
+  "posts_count": 2,
+  "created_at": "2024-06-21T13:13:56.393Z",
+  "views": 31,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2024-06-22T04:09:39.056Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-ct-1-week-4",
+  "category_id": 20,
+  "word_count": 313,
+  "deleted_at": null,
+  "user_id": 34447,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_135665",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in binning",
+      "id": 119873,
+      "title": "Doubt in binning",
+      "slug": "doubt-in-binning",
+      "posts_count": 5,
+      "reply_count": 3,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2024-02-20T08:01:36.283Z",
+      "last_posted_at": "2024-02-20T09:50:48.802Z",
+      "bumped": true,
+      "bumped_at": "2024-02-20T09:50:48.802Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 23,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 23068,
+            "username": "23f3001811",
+            "name": "Saket kumar ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3001811/{size}/66999_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15556,
+            "username": "kumarpa",
+            "name": "Pradeep Kumar P",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/kumarpa/{size}/68254_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 4 L4.4 AQ 1",
+      "id": 153260,
+      "title": "Week 4 L4.4 AQ 1",
+      "slug": "week-4-l4-4-aq-1",
+      "posts_count": 8,
+      "reply_count": 6,
+      "highest_post_number": 8,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/2/82e9ef44f098ca5c6183e3e29edce1d1dff91bcd_2_1024x477.png",
+      "created_at": "2024-10-22T06:53:09.849Z",
+      "last_posted_at": "2024-10-22T09:47:49.560Z",
+      "bumped": true,
+      "bumped_at": "2024-10-22T09:47:49.560Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 13,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 31233,
+            "username": "23f2003155",
+            "name": "ASHUTOSH kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003155/{size}/66820_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 30846,
+            "username": "24f2002843",
+            "name": "Loading... ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47774/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 4: AQ4 Q3",
+      "id": 28531,
+      "title": "Week 4: AQ4 Q3",
+      "slug": "week-4-aq4-q3",
+      "posts_count": 11,
+      "reply_count": 8,
+      "highest_post_number": 13,
+      "image_url": null,
+      "created_at": "2022-01-16T13:04:25.782Z",
+      "last_posted_at": "2024-07-04T11:40:03.037Z",
+      "bumped": true,
+      "bumped_at": "2024-07-04T11:40:03.037Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 88,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 8449,
+            "username": "arjun_pukale",
+            "name": "Arjun Pukale",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/arjun_pukale/{size}/14252_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 30,
+            "username": "Omkar_Joshi",
+            "name": "Omkar Joshi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/omkar_joshi/{size}/1245_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 7943,
+            "username": "UtkarshJM",
+            "name": "Utkarsh  Mishra",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/u/6de8d8/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 31280,
+            "username": "devam_07",
+            "name": "Devam Shah",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/devam_07/{size}/110908_2.png",
+            "flair_name": "moderator_CourseTA",
+            "flair_url": "handshake-angle",
+            "flair_group_id": 232,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 33501,
+            "username": "Ananya42",
+            "name": "Ananya Ananth ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ananya42/{size}/109803_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "AQ4.4 question 3",
+      "id": 93784,
+      "title": "AQ4.4 question 3",
+      "slug": "aq4-4-question-3",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/8/a85bf671288a5a393d8d93a78e1e33441532e386_2_1023x49.png",
+      "created_at": "2023-07-02T01:06:36.350Z",
+      "last_posted_at": "2023-07-02T02:42:08.771Z",
+      "bumped": true,
+      "bumped_at": "2023-07-02T02:42:08.771Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 28,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 17408,
+            "username": "23f2000266",
+            "name": "sara",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000266/{size}/77884_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18699,
+            "username": "23f2001614",
+            "name": "Harsh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001614/{size}/69494_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": -1,
+            "username": "system",
+            "name": "system",
+            "avatar_template": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/1X/d0988fb0a41c4d4a461fb3b436a91070f23e866e.jpeg",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Activity Question 4.4 - Binning",
+      "id": 66690,
+      "title": "Activity Question 4.4 - Binning",
+      "slug": "activity-question-4-4-binning",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/2/f/2fe2168d46a7760a555257ffea47a984b1e7d192_2_1024x357.png",
+      "created_at": "2022-10-05T12:26:14.497Z",
+      "last_posted_at": "2022-10-05T15:58:44.926Z",
+      "bumped": true,
+      "bumped_at": "2022-10-05T15:58:44.926Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 26,
+          "name": "week4",
+          "slug": "week4"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 38,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 14218,
+            "username": "22f2001465",
+            "name": "Saravana Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001465/{size}/45325_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 486176,
+      "username": "23f2000573",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000573/{size}/68306_2.png",
+      "created_at": "2024-06-22T04:09:39.056Z",
+      "cooked": "<p>formula:</p>\n<blockquote>\n<p>number of pair-wise comparisons for <strong><span class=\"math\">n</span></strong> objects =<span class=\"math\">\\frac{(n)(n-1)}{2}</span></p>\n</blockquote>\n<p>let the number of bins be x</p>\n<p>no of objects in every bin is equal.</p>\n<p>let there be k objects in every bin</p>\n<p>so, 20=k*x</p>\n<p>as you can see, 20 should be divisible by x. 20 should be a multiple of x. x should be a factor of 20.</p>\n<p>factors of 20: 1,2 4,5,10,20</p>\n<p>no,</p>\n<ul>\n<li>1 bin: 20 objects in the bin, so <span class=\"math\">\\frac{20\\times (20-1)}{2} </span> comparisons, which is 190 comparisons</li>\n<li>2 bins: 10 objects in each  bin, so <span class=\"math\">\\frac{10\\times (10-1)}{2} </span> comparisons for one bin, which is 45 comparisons per bin. There are 2 bins. so 45*2=90 comparisons</li>\n<li>4 bins: 5 objects in each  bin, so <span class=\"math\">\\frac{5\\times (5-1)}{2} </span> comparisons for one bin, which is 10 comparisons per bin. There are 4 bins. so 10*4=40 comparisons</li>\n<li>5 bins: 4 objects in each  bin, so <span class=\"math\">\\frac{4\\times (4-1)}{2} </span> comparisons for one bin, which is 6 comparisons per bin. There are 5 bins. so 6*5=30 comparisons</li>\n<li>10 bins: 2 objects in each  bin, so <span class=\"math\">\\frac{2\\times (2-1)}{2} </span> comparison for one bin, which is 1 comparison per bin. There are 10 bins. so 1*10=10 comparisons</li>\n<li>20 bins: 1 object per bin. If there is only one object in a bin, then there is no other object to compare with. So this option is not possible</li>\n</ul>",
+      "post_number": 2,
+      "topic_id": 135665,
+      "url": "/t/doubt-in-ct-1-week-4/135665/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 34447,
+        "username": "Mitul24",
+        "name": "Mitul",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mitul24/{size}/67775_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 17736,
+        "username": "23f2000573",
+        "name": "B R GIRI SUBRAHMANYA",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000573/{size}/68306_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 34447,
+      "username": "Mitul24",
+      "name": "Mitul",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mitul24/{size}/67775_2.png"
+    },
+    "last_poster": {
+      "id": 17736,
+      "username": "23f2000573",
+      "name": "B R GIRI SUBRAHMANYA",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000573/{size}/68306_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

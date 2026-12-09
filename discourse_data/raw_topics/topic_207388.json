@@ -1,0 +1,996 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 790026,
+        "name": "Shikhar ",
+        "username": "Sh1khar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sh1khar/{size}/119762_2.png",
+        "created_at": "2026-06-30T11:13:16.807Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb.png\" data-download-href=\"/uploads/short-url/966JdeC10WmW8XBj7VyowGHC7i3.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb_2_461x500.png\" alt=\"image\" data-base62-sha1=\"966JdeC10WmW8XBj7VyowGHC7i3\" width=\"461\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb_2_461x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb_2_691x750.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb.png 2x\" data-dominant-color=\"F8F8F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">832×902 87.4 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nI was practicing for the upcoming quiz and I came across this question.</p>\n<p>The first option is wrong (the algo counts the total number..) as you can see.<br>\nAccording to my understanding, an ordered pair is a set of two numbers, where the order matters, i.e., (a,b) is different than (b,a). The given algo will only count a pair of students once, for example, (student x1, student x2) will be counted, and (student x2, student x1) will not be counted. So according to this logic the first option should be right, correct?</p>\n<p>Sorry in advance for the vague heading.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-06-30T11:13:16.807Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 34,
+        "readers_count": 33,
+        "score": 6.8,
+        "yours": false,
+        "topic_id": 207388,
+        "topic_slug": "clarification-needed",
+        "display_username": "Shikhar ",
+        "primary_group_name": "mg-students",
+        "flair_name": "mg-students",
+        "flair_url": "life-ring",
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 975,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60215,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/clarification-needed/207388/1",
+        "can_assign": false,
+        "user_cakedate": "2026-06-09",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 790219,
+        "name": "Prerna Sharma",
+        "username": "25f2008695",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008695/{size}/179523_2.png",
+        "created_at": "2026-06-30T17:05:42.991Z",
+        "cooked": "<p>Let’s make it really concrete. Forget the pseudocode for a second.</p>\n<p>Suppose you have 3 friends: A, B, C.</p>\n<p><strong>Question:</strong> How many different <em>pairs</em> of friends can you make (where order doesn’t matter — “A and B” is the same pair as “B and A”)?</p>\n<p>Answer: {A,B}, {A,C}, {B,C} → 3 pairs. This is called an <strong>unordered pair</strong> count.</p>\n<p>Now if order <em>did</em> matter — meaning (A,B) and (B,A) are counted as two different things — you’d have:<br>\n(A,B), (B,A), (A,C), (C,A), (B,C), (C,B) → 6 pairs total. This is an <strong>ordered pair</strong> count.</p>\n<p>Notice: ordered pair count is always double the unordered pair count (when no pair repeats the same element).</p>\n<hr>\n<p>Now back to the algorithm. I traced through it by hand with 3 students r1, r2, r3, and the comparisons it actually does are:</p>\n<p>(r1,r2), (r1,r3), (r2,r3)</p>\n<p>That’s it. Only 3 comparisons. It never separately does (r2,r1) again as a new comparison.</p>\n<p>So the algorithm is doing the <strong>first kind</strong> — unordered pairs, where each pair of students is checked exactly once, not twice.</p>\n<p>The first option claims it’s counting <strong>ordered pairs</strong>. If that were true, with 3 students it should produce 6 comparisons (like the ordered list above), not 3. Since it actually only produces 3 (the unordered version), the option is false.</p>\n<p>The trap is the word “ordered” — it sounds like it’s talking about “the order things happen in the code” (which is true, X is read before Y), but in math, “ordered pair” specifically means counting (a,b) and (b,a) as two different things. The algorithm doesn’t do that — it treats {r1,r2} as a single pair to check, only once. So it’s counting unordered pairs (option 2), not ordered pairs (option 1).</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-06-30T17:05:42.991Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 24.2,
+        "yours": false,
+        "topic_id": 207388,
+        "topic_slug": "clarification-needed",
+        "display_username": "Prerna Sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51249,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/clarification-needed/207388/2",
+        "can_assign": false,
+        "user_cakedate": "2025-09-17",
+        "user_birthdate": "1904-03-28",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 790323,
+        "name": "Shikhar ",
+        "username": "Sh1khar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sh1khar/{size}/119762_2.png",
+        "created_at": "2026-07-01T04:51:59.626Z",
+        "cooked": "<p>Thanks for the solution.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-07-01T04:51:59.626Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 17.6,
+        "yours": false,
+        "topic_id": 207388,
+        "topic_slug": "clarification-needed",
+        "display_username": "Shikhar ",
+        "primary_group_name": "mg-students",
+        "flair_name": "mg-students",
+        "flair_url": "life-ring",
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 975,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 51249,
+          "username": "25f2008695",
+          "name": "Prerna Sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008695/{size}/179523_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 60215,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/clarification-needed/207388/3",
+        "can_assign": false,
+        "user_cakedate": "2026-06-09",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      790026,
+      790219,
+      790323
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      162
+    ],
+    [
+      3,
+      161
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 366,
+      "name": "term2-2026",
+      "slug": "term2-2026"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Clarification needed",
+  "id": 207388,
+  "title": "Clarification needed",
+  "posts_count": 3,
+  "created_at": "2026-06-30T11:13:16.636Z",
+  "views": 43,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2026-07-01T04:51:59.626Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "clarification-needed",
+  "category_id": 20,
+  "word_count": 417,
+  "deleted_at": null,
+  "user_id": 60215,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_207388",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 832,
+      "height": 902,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/f/3fc45618a1f10074b96f9d17f92487d1f9e8ebbb.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "PA Q5 I feel like option a and c are same, can someone explain me the difference?",
+      "id": 51854,
+      "title": "PA Q5 I feel like option a and c are same, can someone explain me the difference?",
+      "slug": "pa-q5-i-feel-like-option-a-and-c-are-same-can-someone-explain-me-the-difference",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/d/adb0754ea77238bf8df9cb566b4cb2e6f111e57b_2_1024x384.png",
+      "created_at": "2022-06-03T14:49:28.372Z",
+      "last_posted_at": "2022-06-03T15:23:14.895Z",
+      "bumped": true,
+      "bumped_at": "2022-06-03T15:23:14.895Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 26,
+          "name": "week4",
+          "slug": "week4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 21,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 12078,
+            "username": "22f1001762",
+            "name": "Soumyadeep Dhali ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1001762/{size}/95849_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 13446,
+            "username": "22f1001866",
+            "name": "Shreya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1001866/{size}/13381_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Graded Assignment - 3: Question 2",
+      "id": 180393,
+      "title": "Graded Assignment - 3: Question 2",
+      "slug": "graded-assignment-3-question-2",
+      "posts_count": 7,
+      "reply_count": 1,
+      "highest_post_number": 8,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/8/f/8f659f8b9bb0906ef5e8da1ba22789d939bbc192_2_1024x736.png",
+      "created_at": "2025-06-27T13:47:39.975Z",
+      "last_posted_at": "2025-07-02T02:43:55.014Z",
+      "bumped": true,
+      "bumped_at": "2025-07-02T20:15:36.033Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        },
+        {
+          "id": 5,
+          "name": "week-3",
+          "slug": "week-3"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 48,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 49448,
+            "username": "25f2001993",
+            "name": "Hariharan N",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001993/{size}/111185_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 23320,
+            "username": "23f3002696",
+            "name": "Subhradeep Bhowmik",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002696/{size}/82832_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 49676,
+            "username": "Saksham_Verma",
+            "name": "Saksham Verma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/saksham_verma/{size}/122013_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 48198,
+            "username": "25f2003994",
+            "name": "DIYA DINI",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/dec6dc/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 39132,
+            "username": "H.BHASKAR_934",
+            "name": "HARSH BHASKAR",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/h.bhaskar_934/{size}/112475_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Graded Assignment - 10: Questions 4 &amp; 5",
+      "id": 184860,
+      "title": "Graded Assignment - 10: Questions 4 & 5",
+      "slug": "graded-assignment-10-questions-4-5",
+      "posts_count": 6,
+      "reply_count": 3,
+      "highest_post_number": 7,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/5/2514d637c4bbbdc81b6fa7eb42e319e31f9b958b.png",
+      "created_at": "2025-08-14T09:31:37.783Z",
+      "last_posted_at": "2025-08-14T10:14:26.365Z",
+      "bumped": true,
+      "bumped_at": "2025-08-14T09:38:37.216Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 30,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 49585,
+            "username": "25F2001321",
+            "name": "Anish Vikranth K",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001321/{size}/119416_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 48069,
+            "username": "25f2004017",
+            "name": "Udbhas Sarkar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2004017/{size}/134369_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt regarding Q5 of AQ4.4",
+      "id": 218727,
+      "title": "Doubt regarding Q5 of AQ4.4",
+      "slug": "doubt-regarding-q5-of-aq4-4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/9/8/98bd121139bcdb702c3372cbfac06e8c81e803cc_2_1024x576.png",
+      "created_at": "2026-10-30T06:18:35.221Z",
+      "last_posted_at": "2026-10-30T06:26:16.441Z",
+      "bumped": true,
+      "bumped_at": "2026-10-30T06:26:16.441Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 17,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63643,
+            "username": "26f3000331",
+            "name": "RUDRAKSHA DWIVEDI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f3000331/{size}/181764_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 59506,
+            "username": "26f1001914",
+            "name": "Krishna Kumar Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Practice assignment 3- q9",
+      "id": 93852,
+      "title": "Practice assignment 3- q9",
+      "slug": "practice-assignment-3-q9",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/2/5/257ac16528309e638c005507840a42548b541d5b_2_1024x523.png",
+      "created_at": "2023-07-02T15:50:03.266Z",
+      "last_posted_at": "2023-07-03T06:33:03.902Z",
+      "bumped": true,
+      "bumped_at": "2023-07-03T06:33:03.902Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 34,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 21113,
+            "username": "23f2003341",
+            "name": "shaliniprasad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003341/{size}/69967_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 17532,
+            "username": "23f2000493",
+            "name": "Rohith R",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000493/{size}/68127_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": -1,
+            "username": "system",
+            "name": "system",
+            "avatar_template": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/1X/d0988fb0a41c4d4a461fb3b436a91070f23e866e.jpeg",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 790219,
+      "username": "25f2008695",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008695/{size}/179523_2.png",
+      "created_at": "2026-06-30T17:05:42.991Z",
+      "cooked": "<p>Let’s make it really concrete. Forget the pseudocode for a second.</p>\n<p>Suppose you have 3 friends: A, B, C.</p>\n<p><strong>Question:</strong> How many different <em>pairs</em> of friends can you make (where order doesn’t matter — “A and B” is the same pair as “B and A”)?</p>\n<p>Answer: {A,B}, {A,C}, {B,C} → 3 pairs. This is called an <strong>unordered pair</strong> count.</p>\n<p>Now if order <em>did</em> matter — meaning (A,B) and (B,A) are counted as two different things — you’d have:<br>\n(A,B), (B,A), (A,C), (C,A), (B,C), (C,B) → 6 pairs total. This is an <strong>ordered pair</strong> count.</p>\n<p>Notice: ordered pair count is always double the unordered pair count (when no pair repeats the same element).</p>\n<hr>\n<p>Now back to the algorithm. I traced through it by hand with 3 students r1, r2, r3, and the comparisons it actually does are:</p>\n<p>(r1,r2), (r1,r3), (r2,r3)</p>\n<p>That’s it. Only 3 comparisons. It never separately does (r2,r1) again as a new comparison.</p>\n<p>So the algorithm is doing the <strong>first kind</strong> — unordered pairs, where each pair of students is checked exactly once, not twice.</p>\n<p>The first option claims it’s counting <strong>ordered pairs</strong>. If that were true, with 3 students it should produce 6 comparisons (like the ordered list above), not 3. Since it actually only produces 3 (the unordered version), the option is false.</p>\n<p>The trap is the word “ordered” — it sounds like it’s talking about “the order things happen in the code” (which is true, X is read before Y), but in math, “ordered pair” specifically means counting (a,b) and (b,a) as two different things. The algorithm doesn’t do that — it treats {r1,r2} as a single pair to check, only once. So it’s counting unordered pairs (option 2), not ordered pairs (option 1).</p>",
+      "post_number": 2,
+      "topic_id": 207388,
+      "url": "/t/clarification-needed/207388/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 60215,
+        "username": "Sh1khar",
+        "name": "Shikhar ",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sh1khar/{size}/119762_2.png",
+        "post_count": 2,
+        "primary_group_name": "mg-students",
+        "flair_name": "mg-students",
+        "flair_url": "life-ring",
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 975,
+        "trust_level": 1
+      },
+      {
+        "id": 51249,
+        "username": "25f2008695",
+        "name": "Prerna Sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008695/{size}/179523_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 60215,
+      "username": "Sh1khar",
+      "name": "Shikhar ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sh1khar/{size}/119762_2.png"
+    },
+    "last_poster": {
+      "id": 60215,
+      "username": "Sh1khar",
+      "name": "Shikhar ",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sh1khar/{size}/119762_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

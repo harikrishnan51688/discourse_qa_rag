@@ -1,0 +1,1555 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 617668,
+        "name": "JOGI SYAMANTH",
+        "username": "24f2000073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png",
+        "created_at": "2025-04-10T05:49:16.543Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b.png\" data-download-href=\"/uploads/short-url/46WAXyNiidaNsc4YTwLlIImQGVR.png?dl=1\" title=\"Screenshot 2025-04-09 111855\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b_2_690x175.png\" alt=\"Screenshot 2025-04-09 111855\" data-base62-sha1=\"46WAXyNiidaNsc4YTwLlIImQGVR\" width=\"690\" height=\"175\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b_2_690x175.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b.png 2x\" data-dominant-color=\"EAEAEA\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2025-04-09 111855</span><span class=\"informations\">895×228 31.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1a5138af5b0dab10c8b66521e2714641aca8f4a5_2_690x40.png\" alt=\"Screenshot 2025-04-09 112018\" data-base62-sha1=\"3KOqGczACjBtEfzZJ4KnjDcGDKl\" width=\"690\" height=\"40\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/a/1a5138af5b0dab10c8b66521e2714641aca8f4a5_2_690x40.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/a/1a5138af5b0dab10c8b66521e2714641aca8f4a5.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/a/1a5138af5b0dab10c8b66521e2714641aca8f4a5.png 2x\" data-dominant-color=\"ECECEC\"></p>\n<p>here,<br>\nthis is two sample Z test, we reject null hypothesis if  | X - Y | &gt; c, given p-value = 0.05. so alpha = 0.05, need to find out ‘n’, number of samples of second Method-Y,<br>\nX - Y follows normal (u1 - u2 , sq.root ( 100/50 + 144/n ) )<br>\neverything is good, but critical value C is not given in question, what to do in such a case ?<br>\nto find the value of ‘c’, we need the value of ‘n’ which we need to find out</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-10T05:50:16.343Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 48,
+        "readers_count": 47,
+        "score": 9.6,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "JOGI SYAMANTH",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30084,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 617799,
+        "name": "Sujal Raj Pradhan",
+        "username": "23f2004759",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+        "created_at": "2025-04-10T10:01:42.939Z",
+        "cooked": "<p>Could you please ask this in the TA session tomorrow morning?</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-10T10:01:42.939Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 12.4,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "Sujal Raj Pradhan",
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22623,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/2",
+        "can_assign": false,
+        "user_cakedate": "2023-09-25",
+        "user_birthdate": "1904-11-28",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 617933,
+        "name": "JOGI SYAMANTH",
+        "username": "24f2000073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png",
+        "created_at": "2025-04-10T15:32:56.940Z",
+        "cooked": "<p>I’m not sure sir whether I’ll be able to attend session. I’ll try my best to attend and ask.<br>\nthank you for your reply sir.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-10T15:32:56.940Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 26.4,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "JOGI SYAMANTH",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22623,
+          "username": "23f2004759",
+          "name": "Sujal Raj Pradhan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30084,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 618009,
+        "name": "Aaditya Tiwari",
+        "username": "aadi.o7",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aadi.o7/{size}/124813_2.png",
+        "created_at": "2025-04-10T18:06:38.522Z",
+        "cooked": "<p>Given, <span class=\"math\">H_0:\\mu_1=\\mu_2,\\ H_A:\\mu_1\\ne\\mu_2,\\ \\bar{X_1}=57,\\ \\bar{X_2}=51,\\ n_1=50,\\ n_2=n,\\ \\sigma_1 = 10,\\ \\sigma_2 = 12</span></p>\n<p><span class=\"math\">T = \\bar{X_1} - \\bar{X_2}</span>, test: reject <span class=\"math\">H_0</span> if <span class=\"math\">|T| &gt; c</span></p>\n<p><span class=\"math\">\\alpha = P(|T| &gt; c) = P(|\\frac{T}{\\sigma_T}| &gt; |\\frac{\\bar{X_1} - \\bar{X_2}}{\\sigma_T}|)=2F_z(\\frac{-|\\bar{X_1} - \\bar{X_2}|}{\\sigma_T})=2F_z(\\frac{-6}{\\sigma_T})</span></p>\n<p><span class=\"math\">F^{-1}_{Z}(\\frac{0.05}{2}) = -1.96 = \\frac{-6}{\\sigma_T}</span></p>\n<p><span class=\"math\">\\sigma_T = \\frac{-6}{-1.96} = \\frac{6}{1.96};\\ \\sigma_T^2 = (\\frac{6}{1.96})^2 \\approx 9.36</span></p>\n<p><span class=\"math\">\\sigma_T^2 = \\frac{100}{50}+\\frac{144}{n}=2+\\frac{144}{n}</span></p>\n<p><span class=\"math\">2+\\frac{144}{n} = 9.36 \\implies n = \\frac{144}{9.36-2} \\approx 19.56 \\implies n = 20</span></p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-10T18:07:22.819Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 10.2,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "Aaditya Tiwari",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30084,
+          "username": "24f2000073",
+          "name": "JOGI SYAMANTH",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36094,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/4",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "user_birthdate": "1904-10-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 618018,
+        "name": "JOGI SYAMANTH",
+        "username": "24f2000073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png",
+        "created_at": "2025-04-10T18:40:45.903Z",
+        "cooked": "<p>Thank you for the solution sir,<br>\nI have a doubt here, why do we consider the critical value ‘c’ = X1 - X2</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-10T18:40:45.903Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 25,
+        "readers_count": 24,
+        "score": 10.0,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "JOGI SYAMANTH",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 36094,
+          "username": "aadi.o7",
+          "name": "Aaditya Tiwari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aadi.o7/{size}/124813_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30084,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/5",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 618115,
+        "name": "Aaditya Tiwari",
+        "username": "aadi.o7",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aadi.o7/{size}/124813_2.png",
+        "created_at": "2025-04-11T05:57:40.497Z",
+        "cooked": "<p>P-value is the lowest significance value (<span class=\"math\">\\alpha</span>) at which <span class=\"math\">H_0</span> is rejected for a given test sample.</p>\n<p>For us, the test statistic is sample mean (<span class=\"math\">\\bar{X}</span>) and the test is that we reject <span class=\"math\">H_0</span> if <span class=\"math\">|T|</span>, i.e., <span class=\"math\">|\\bar{X_1}-\\bar{X_2}|</span>, is greater than <span class=\"math\">c</span>.</p>\n<p>Since we have been given the P-value (<span class=\"math\">\\alpha</span>), we can replace <span class=\"math\">c</span> with the test sample and calculate <span class=\"math\">n</span> from there.</p>\n<p>From this, we can say <span class=\"math\">\\alpha = P(|T| &gt; c) = P(|T| &gt; |\\bar{X_1}-\\bar{X_2}|) = 2F_Z(\\frac{-|\\bar{X_1}-\\bar{X_2}|}{\\sigma_T})</span>.</p>\n<p>The gist of it is that for questions of P-value, we replace the critical value with the given sample and from there we solve for P-value or in this case the value <span class=\"math\">n</span></p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-11T05:57:40.497Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 24.2,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "Aaditya Tiwari",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 30084,
+          "username": "24f2000073",
+          "name": "JOGI SYAMANTH",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36094,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/6",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "user_birthdate": "1904-10-04",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 618126,
+        "name": "JOGI SYAMANTH",
+        "username": "24f2000073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png",
+        "created_at": "2025-04-11T06:14:36.556Z",
+        "cooked": "<p>Got it now, thanks a lot!</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2025-04-11T06:14:36.556Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 18,
+        "readers_count": 17,
+        "score": 3.6,
+        "yours": false,
+        "topic_id": 172312,
+        "topic_slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+        "display_username": "JOGI SYAMANTH",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 36094,
+          "username": "aadi.o7",
+          "name": "Aaditya Tiwari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aadi.o7/{size}/124813_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30084,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/7",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      617668,
+      617799,
+      617933,
+      618009,
+      618018,
+      618115,
+      618126
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      519
+    ],
+    [
+      6,
+      518
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Two sample Z test without critical value &lsquo;c&rsquo; and number of samples &lsquo;n&rsquo;",
+  "id": 172312,
+  "title": "Two sample Z test without critical value 'c' and number of samples 'n'",
+  "posts_count": 7,
+  "created_at": "2025-04-10T05:49:16.311Z",
+  "views": 74,
+  "reply_count": 5,
+  "like_count": 2,
+  "last_posted_at": "2025-04-11T06:14:36.556Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "two-sample-z-test-without-critical-value-c-and-number-of-samples-n",
+  "category_id": 24,
+  "word_count": 417,
+  "deleted_at": null,
+  "user_id": 30084,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_172312",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 7,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 895,
+      "height": 228,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/c/1cd1acd78d385ca5ae4f86a461b88f565828766b.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "AQ10.5 Question 3",
+      "id": 41290,
+      "title": "AQ10.5 Question 3",
+      "slug": "aq10-5-question-3",
+      "posts_count": 12,
+      "reply_count": 10,
+      "highest_post_number": 12,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/a/6a997ce5f6e79b6cebfa69592e743ed700fe9964_2_1024x425.jpeg",
+      "created_at": "2022-03-23T07:53:49.423Z",
+      "last_posted_at": "2022-08-03T07:02:08.309Z",
+      "bumped": true,
+      "bumped_at": "2022-08-03T07:02:08.309Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 12,
+          "name": "week-10",
+          "slug": "week-10"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 77,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 2200,
+            "username": "Nimish",
+            "name": "Nimish Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nimish/{size}/14723_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6596,
+            "username": "21f2001522",
+            "name": "Vedanshi  Tewari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001522/{size}/346_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 3617,
+            "username": "Nivi",
+            "name": "Nibedita Chakraborty",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nivi/{size}/72471_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8308,
+            "username": "21f3002985",
+            "name": "Ajsal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002985/{size}/12643_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in AQ 11.6 Q1,2",
+      "id": 58616,
+      "title": "Doubt in AQ 11.6 Q1,2",
+      "slug": "doubt-in-aq-11-6-q1-2",
+      "posts_count": 40,
+      "reply_count": 36,
+      "highest_post_number": 42,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_472x1024.jpeg",
+      "created_at": "2022-07-22T11:47:40.983Z",
+      "last_posted_at": "2025-12-14T12:56:30.778Z",
+      "bumped": true,
+      "bumped_at": "2025-12-14T12:56:30.778Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 13,
+          "name": "week-11",
+          "slug": "week-11"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 36,
+      "views": 729,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6234,
+            "username": "21f200858_MananT",
+            "name": "Manan Tilwani",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Accepted Answer",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 11620,
+            "username": "Rajeev_kumar_bhagat",
+            "name": "Rajeev ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 11308,
+            "username": "Rockey_Prabhakaran",
+            "name": "Prabhakaran K",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 22851,
+            "username": "23f2004661",
+            "name": "Tarang",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "A problem on Z-Test",
+      "id": 143588,
+      "title": "A problem on Z-Test",
+      "slug": "a-problem-on-z-test",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/0/a053280efb7cbca8bf73d8262ad7245d6ae175ce_2_1024x576.jpeg",
+      "created_at": "2024-08-21T15:40:15.160Z",
+      "last_posted_at": "2024-08-24T13:31:44.081Z",
+      "bumped": true,
+      "bumped_at": "2024-08-24T13:31:44.081Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 50,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 26549,
+            "username": "ItsMeShyam14",
+            "name": "S. Shyam Sunder ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/i/91b2a8/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16396,
+            "username": "23f1000578",
+            "name": "Mishkat",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000578/{size}/67639_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Graded assignment 11 Question 11",
+      "id": 99813,
+      "title": "Graded assignment 11 Question 11",
+      "slug": "graded-assignment-11-question-11",
+      "posts_count": 9,
+      "reply_count": 6,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/e/2e7ad4cd840ac050d72df5fdc21b6f7541fc8f65.png",
+      "created_at": "2023-08-26T08:13:50.186Z",
+      "last_posted_at": "2023-09-02T15:04:55.693Z",
+      "bumped": true,
+      "bumped_at": "2023-09-02T15:04:55.693Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 78,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 5035,
+            "username": "Shyamiit",
+            "name": "Shyam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shyamiit/{size}/68_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16029,
+            "username": "aradhana",
+            "name": "Aradhana",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16339,
+            "username": "HimanshuSaini",
+            "name": "Himanshu Saini",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/b5a626/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Activity Question 10.7 Q2",
+      "id": 21039,
+      "title": "Activity Question 10.7 Q2",
+      "slug": "activity-question-10-7-q2",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/2X/0/0b92fa4ce06322964e5c13448ab5bde99d35eec1_2_1024x965.jpeg",
+      "created_at": "2021-11-14T10:54:40.255Z",
+      "last_posted_at": "2022-07-22T03:07:10.437Z",
+      "bumped": true,
+      "bumped_at": "2022-07-22T03:10:43.033Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 12,
+          "name": "week-10",
+          "slug": "week-10"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 275,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 1586,
+            "username": "SATVIK_29",
+            "name": "SATVIK CHANDRAKAR ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/satvik_29/{size}/713_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 12250,
+            "username": "Yash_Kavaiya",
+            "name": "KAVAIYA YASHKUMAR AMRUTLAL",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/yash_kavaiya/{size}/60168_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 8140,
+            "username": "21f3002073",
+            "name": "Atul_Goswami",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 618009,
+      "username": "aadi.o7",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aadi.o7/{size}/124813_2.png",
+      "created_at": "2025-04-10T18:06:38.522Z",
+      "cooked": "<p>Given, <span class=\"math\">H_0:\\mu_1=\\mu_2,\\ H_A:\\mu_1\\ne\\mu_2,\\ \\bar{X_1}=57,\\ \\bar{X_2}=51,\\ n_1=50,\\ n_2=n,\\ \\sigma_1 = 10,\\ \\sigma_2 = 12</span></p>\n<p><span class=\"math\">T = \\bar{X_1} - \\bar{X_2}</span>, test: reject <span class=\"math\">H_0</span> if <span class=\"math\">|T| &gt; c</span></p>\n<p><span class=\"math\">\\alpha = P(|T| &gt; c) = P(|\\frac{T}{\\sigma_T}| &gt; |\\frac{\\bar{X_1} - \\bar{X_2}}{\\sigma_T}|)=2F_z(\\frac{-|\\bar{X_1} - \\bar{X_2}|}{\\sigma_T})=2F_z(\\frac{-6}{\\sigma_T})</span></p>\n<p><span class=\"math\">F^{-1}_{Z}(\\frac{0.05}{2}) = -1.96 = \\frac{-6}{\\sigma_T}</span></p>\n<p><span class=\"math\">\\sigma_T = \\frac{-6}{-1.96} = \\frac{6}{1.96};\\ \\sigma_T^2 = (\\frac{6}{1.96})^2 \\approx 9.36</span></p>\n<p><span class=\"math\">\\sigma_T^2 = \\frac{100}{50}+\\frac{144}{n}=2+\\frac{144}{n}</span></p>\n<p><span class=\"math\">2+\\frac{144}{n} = 9.36 \\implies n = \\frac{144}{9.36-2} \\approx 19.56 \\implies n = 20</span></p>",
+      "post_number": 4,
+      "topic_id": 172312,
+      "url": "/t/two-sample-z-test-without-critical-value-c-and-number-of-samples-n/172312/4",
+      "accepter_username": "24f2000073"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 30084,
+        "username": "24f2000073",
+        "name": "JOGI SYAMANTH",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png",
+        "post_count": 4,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 36094,
+        "username": "aadi.o7",
+        "name": "Aaditya Tiwari",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aadi.o7/{size}/124813_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22623,
+        "username": "23f2004759",
+        "name": "Sujal Raj Pradhan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004759/{size}/145706_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 30084,
+      "username": "24f2000073",
+      "name": "JOGI SYAMANTH",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png"
+    },
+    "last_poster": {
+      "id": 30084,
+      "username": "24f2000073",
+      "name": "JOGI SYAMANTH",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2000073/{size}/81183_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

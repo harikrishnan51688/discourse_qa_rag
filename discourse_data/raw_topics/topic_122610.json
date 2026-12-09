@@ -1,0 +1,1060 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 441482,
+        "name": "Devanshu Bhatnagar",
+        "username": "23f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+        "created_at": "2024-03-01T06:36:51.850Z",
+        "cooked": "<p>So I was watching lecture 5.1 of Statistics 2, week 5 and I faced a problem in understanding things. (I’m pasting the SS here)<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006.png\" data-download-href=\"/uploads/short-url/7yfgJKXCQFg2aSjmqHyAivKrSey.png?dl=1\" title=\"Screenshot 2024-03-01 115040\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006_2_690x491.png\" alt=\"Screenshot 2024-03-01 115040\" data-base62-sha1=\"7yfgJKXCQFg2aSjmqHyAivKrSey\" width=\"690\" height=\"491\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006_2_690x491.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006.png 2x\" data-dominant-color=\"F8F7F8\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot 2024-03-01 115040</span><span class=\"informations\">700×499 96.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>Please can anyone clarify how<br>\nfor y ∈ [0,1] Fy = 2√y/4<br>\nand for y ∈ [0,1] Fy = (1+√y)/4??<br>\nand how the CDF table is made?<br>\nI’ve practiced and understood all topics till week 4 really well but…<br>\nPlease if someone can clear it?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-03-01T06:36:51.850Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 11.4,
+        "yours": false,
+        "topic_id": 122610,
+        "topic_slug": "doubt-from-lecture-5-1",
+        "display_username": "Devanshu Bhatnagar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006.png",
+            "internal": false,
+            "reflection": false,
+            "title": "34ee3f3108e011e024dcead7dfd403a6a7eae006.png",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21643,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-from-lecture-5-1/122610/1",
+        "can_assign": false,
+        "user_cakedate": "2023-09-18",
+        "user_birthdate": "1904-02-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 441501,
+        "name": "Prashant Sharma",
+        "username": "Prashant2",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+        "created_at": "2024-03-01T07:56:28.216Z",
+        "cooked": "<p>Please rewatch the week-5 open session. We have discussed the same question in the session. May be, that will help you.<br>\nI’m attaching the youtube link for the same below:<br>\n<a href=\"https://www.google.com/url?q=https://www.youtube.com/watch?v%3DQd_7VGhJSE0&amp;sa=D&amp;source=calendar&amp;ust=1709665658116146&amp;usg=AOvVaw3m_d9pHeMQHdUvNTzQI2JV\">https://www.youtube.com/watch?v=Qd_7VGhJSE0</a></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-03-01T07:56:28.216Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 25,
+        "readers_count": 24,
+        "score": 20.0,
+        "yours": false,
+        "topic_id": 122610,
+        "topic_slug": "doubt-from-lecture-5-1",
+        "display_username": "Prashant Sharma",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://www.google.com/url?q=https://www.youtube.com/watch?v%3DQd_7VGhJSE0&sa=D&source=calendar&ust=1709665658116146&usg=AOvVaw3m_d9pHeMQHdUvNTzQI2JV",
+            "internal": false,
+            "reflection": false,
+            "title": "Redirecting",
+            "clicks": 4
+          }
+        ],
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "group_moderator": true,
+        "user_id": 6131,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-from-lecture-5-1/122610/2",
+        "can_assign": false,
+        "user_cakedate": "2021-07-07",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 441633,
+        "name": "JAI SUBIKSHA T",
+        "username": "23f2001696",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001696/{size}/68091_2.png",
+        "created_at": "2024-03-01T17:02:54.550Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea.jpeg\" data-download-href=\"/uploads/short-url/weudPgN73vvoq5y03acg72Qs8oq.jpeg?dl=1\" title=\"statistics01\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_353x500.jpeg\" alt=\"statistics01\" data-base62-sha1=\"weudPgN73vvoq5y03acg72Qs8oq\" width=\"353\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_353x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_529x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_706x1000.jpeg 2x\" data-dominant-color=\"F9F9FC\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">statistics01</span><span class=\"informations\">1654×2338 282 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2024-03-01T17:02:54.550Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 19,
+        "readers_count": 18,
+        "score": 18.8,
+        "yours": false,
+        "topic_id": 122610,
+        "topic_slug": "doubt-from-lecture-5-1",
+        "display_username": "JAI SUBIKSHA T",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "e1e8cf3ec8f884b150f060d428ab7bb967d809ea.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 19399,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-from-lecture-5-1/122610/3",
+        "can_assign": false,
+        "user_cakedate": "2023-06-09",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      441482,
+      441501,
+      441633
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      924
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt from lecture, 5.1",
+  "id": 122610,
+  "title": "Doubt from lecture, 5.1",
+  "posts_count": 3,
+  "created_at": "2024-03-01T06:36:51.651Z",
+  "views": 36,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2024-03-01T17:02:54.550Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-from-lecture-5-1",
+  "category_id": 24,
+  "word_count": 148,
+  "deleted_at": null,
+  "user_id": 21643,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_122610",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 700,
+      "height": 499,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/4/34ee3f3108e011e024dcead7dfd403a6a7eae006.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Doubt in lec 5.1 week 5",
+      "id": 94712,
+      "title": "Doubt in lec 5.1 week 5",
+      "slug": "doubt-in-lec-5-1-week-5",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/5/e5caeb88e85e083dd3734fcf872887679a249c4f.jpeg",
+      "created_at": "2023-07-10T13:53:15.121Z",
+      "last_posted_at": "2023-07-11T09:29:36.395Z",
+      "bumped": true,
+      "bumped_at": "2023-07-11T09:29:36.395Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 29,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 24397,
+            "username": "PRABAGARAN_NAMRUTHA",
+            "name": "PRABAGARAN NAMRUTHA",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prabagaran_namrutha/{size}/66792_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in lecture 5.1",
+      "id": 52555,
+      "title": "Doubt in lecture 5.1",
+      "slug": "doubt-in-lecture-5-1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/b/bb347f59e1476117128670271ae754ff42041e4b_2_1024x575.jpeg",
+      "created_at": "2022-06-08T13:38:55.238Z",
+      "last_posted_at": "2022-06-09T17:07:04.589Z",
+      "bumped": true,
+      "bumped_at": "2022-06-09T17:07:04.589Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 59,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 977,
+            "username": "Rajnish",
+            "name": "Rajnish Kumar Pandey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rajnish/{size}/656_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 9248,
+            "username": "21f3001237",
+            "name": "Aakanksha Chandrashekhar Dixit",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001237/{size}/14204_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Activity questions 5.1",
+      "id": 79794,
+      "title": "Activity questions 5.1",
+      "slug": "activity-questions-5-1",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2023-03-02T17:37:15.903Z",
+      "last_posted_at": "2023-03-03T07:35:25.782Z",
+      "bumped": true,
+      "bumped_at": "2023-03-03T07:35:25.782Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 6,
+      "views": 124,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7931,
+            "username": "21f2000859",
+            "name": "Manash Pratim Gohain",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000859/{size}/13691_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 16102,
+            "username": "22f3001517",
+            "name": "Anant Kumar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001517/{size}/56886_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15651,
+            "username": "Jivraj",
+            "name": "Jivraj Singh Shekhawat",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/jivraj/{size}/135985_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 5 lecture 1 functions of continuous random variables",
+      "id": 94287,
+      "title": "Week 5 lecture 1 functions of continuous random variables",
+      "slug": "week-5-lecture-1-functions-of-continuous-random-variables",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/b/1b0d6dc8b8ddd62ec12bbdbfc14b05ec9205f7d3_2_1024x749.jpeg",
+      "created_at": "2023-07-06T20:10:39.753Z",
+      "last_posted_at": "2023-07-09T20:20:06.889Z",
+      "bumped": true,
+      "bumped_at": "2023-07-09T20:20:06.889Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 61,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 16389,
+            "username": "Pragya1",
+            "name": "Sharma Pragya ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pragya1/{size}/56169_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15826,
+            "username": "iitmanupam",
+            "name": "Anupam Chandra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitmanupam/{size}/56694_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 4 A.Q 4.5 Q8",
+      "id": 66586,
+      "title": "Week 4 A.Q 4.5 Q8",
+      "slug": "week-4-a-q-4-5-q8",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/5/e5d4219cb69f87b9dd622445c830909b4d3a355e.png",
+      "created_at": "2022-10-04T09:21:39.605Z",
+      "last_posted_at": "2022-10-04T10:55:18.935Z",
+      "bumped": true,
+      "bumped_at": "2022-10-04T10:55:18.935Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7518,
+            "username": "21f3000766",
+            "name": "Syed Yousuf Quli",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3000766/{size}/12385_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 2608,
+            "username": "Babita",
+            "name": "Dr Babita Tyagi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/babita/{size}/743_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 441633,
+      "username": "23f2001696",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001696/{size}/68091_2.png",
+      "created_at": "2024-03-01T17:02:54.550Z",
+      "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea.jpeg\" data-download-href=\"/uploads/short-url/weudPgN73vvoq5y03acg72Qs8oq.jpeg?dl=1\" title=\"statistics01\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_353x500.jpeg\" alt=\"statistics01\" data-base62-sha1=\"weudPgN73vvoq5y03acg72Qs8oq\" width=\"353\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_353x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_529x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/1/e1e8cf3ec8f884b150f060d428ab7bb967d809ea_2_706x1000.jpeg 2x\" data-dominant-color=\"F9F9FC\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">statistics01</span><span class=\"informations\">1654×2338 282 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+      "post_number": 3,
+      "topic_id": 122610,
+      "url": "/t/doubt-from-lecture-5-1/122610/3",
+      "accepter_username": "23f2004399"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 19399,
+        "username": "23f2001696",
+        "name": "JAI SUBIKSHA T",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001696/{size}/68091_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 21643,
+        "username": "23f2004399",
+        "name": "Devanshu Bhatnagar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 6131,
+        "username": "Prashant2",
+        "name": "Prashant Sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+        "post_count": 1,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      }
+    ],
+    "created_by": {
+      "id": 21643,
+      "username": "23f2004399",
+      "name": "Devanshu Bhatnagar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png"
+    },
+    "last_poster": {
+      "id": 19399,
+      "username": "23f2001696",
+      "name": "JAI SUBIKSHA T",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001696/{size}/68091_2.png"
+    },
+    "links": [
+      {
+        "url": "https://www.google.com/url?q=https://www.youtube.com/watch?v%3DQd_7VGhJSE0&sa=D&source=calendar&ust=1709665658116146&usg=AOvVaw3m_d9pHeMQHdUvNTzQI2JV",
+        "title": "Redirecting",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 4,
+        "user_id": 6131,
+        "domain": "www.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

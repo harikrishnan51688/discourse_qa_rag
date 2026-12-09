@@ -1,0 +1,1252 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 536734,
+        "name": "sudhan",
+        "username": "24f2006186",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/{size}/123676_2.png",
+        "created_at": "2024-10-06T11:10:58.903Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f.png\" data-download-href=\"/uploads/short-url/nHrptGMG2g3UJQO5aDiRzJIwksn.png?dl=1\" title=\"breakThisDown\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f_2_690x469.png\" alt=\"breakThisDown\" data-base62-sha1=\"nHrptGMG2g3UJQO5aDiRzJIwksn\" width=\"690\" height=\"469\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f_2_690x469.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f.png 2x\" data-dominant-color=\"F8F6F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">breakThisDown</span><span class=\"informations\">1020×694 102 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\ncan some one break this down for me</p>\n<p>have they used this<br>\n\\sum_{n=0}^{\\infty} \\frac{\\lambda^n}{n!} = e^{\\lambda}<br>\n?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-06T11:10:58.903Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 9.8,
+        "yours": false,
+        "topic_id": 151364,
+        "topic_slug": "poisson-number-of-coin-toss",
+        "display_username": "sudhan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39411,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/poisson-number-of-coin-toss/151364/1",
+        "can_assign": false,
+        "user_cakedate": "2024-10-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 536737,
+        "name": "sudhan",
+        "username": "24f2006186",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/{size}/123676_2.png",
+        "created_at": "2024-10-06T11:14:22.255Z",
+        "cooked": "<aside class=\"quote group-ds-students\" data-username=\"24f2006186\" data-post=\"1\" data-topic=\"151364\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/48/123676_2.png\" class=\"avatar\"> 24f2006186:</div>\n<blockquote>\n<p>sum_{n=0}^{\\infty} \\frac{\\lambda^n}{n!} = e^{\\lambda}</p>\n</blockquote>\n</aside>\n<div class=\"math\">\nsum_{n=0}^{\\infty} \\frac{\\lambda^n}{n!} = e^{\\lambda} \n</div>\n",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-06T11:14:22.255Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 8.4,
+        "yours": false,
+        "topic_id": 151364,
+        "topic_slug": "poisson-number-of-coin-toss",
+        "display_username": "sudhan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39411,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/poisson-number-of-coin-toss/151364/2",
+        "can_assign": false,
+        "user_cakedate": "2024-10-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 536811,
+        "name": "Tarun Kumar Chaudhary",
+        "username": "24f2002600",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002600/{size}/102351_2.png",
+        "created_at": "2024-10-06T12:32:12.574Z",
+        "cooked": "<p>What do you want to understand? I didn’t get your question.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-06T12:32:12.574Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 14,
+        "readers_count": 13,
+        "score": 7.8,
+        "yours": false,
+        "topic_id": 151364,
+        "topic_slug": "poisson-number-of-coin-toss",
+        "display_username": "Tarun Kumar Chaudhary",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 39411,
+          "username": "24f2006186",
+          "name": "sudhan",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/{size}/123676_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30541,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/poisson-number-of-coin-toss/151364/3",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 536813,
+        "name": "sudhan",
+        "username": "24f2006186",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/{size}/123676_2.png",
+        "created_at": "2024-10-06T12:34:10.476Z",
+        "cooked": "<p>the transition from step 3 to step 4 (Second last to last step)  What formulas are used is little unclear to me</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-06T12:34:10.476Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 13,
+        "readers_count": 12,
+        "score": 2.6,
+        "yours": false,
+        "topic_id": 151364,
+        "topic_slug": "poisson-number-of-coin-toss",
+        "display_username": "sudhan",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 30541,
+          "username": "24f2002600",
+          "name": "Tarun Kumar Chaudhary",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002600/{size}/102351_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 39411,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/poisson-number-of-coin-toss/151364/4",
+        "can_assign": false,
+        "user_cakedate": "2024-10-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 537444,
+        "name": "S.Vignesh",
+        "username": "S.Vignesh",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/s.vignesh/{size}/110831_2.png",
+        "created_at": "2024-10-07T01:21:33.893Z",
+        "cooked": "<p>The summation, <span class=\"math\"> \\sum\\limits_{n=k}^\\infty \\dfrac{\\lambda^{n-k}}{(n-k)!2^{n-k}}</span> can be rewritten by replacing <span class=\"math\">n</span> with <span class=\"math\">n+k</span> in the summation and adjusting the range of summation accordingly to <span class=\"math\">n=0</span> to <span class=\"math\">\\infty</span>. After adjustment, the summation will become <span class=\"math\">\\sum\\limits_{n=0}^\\infty \\dfrac{\\lambda^n}{n!2^n}</span>.</p>\n<p>Since <span class=\"math\">\\lambda</span> and <span class=\"math\">2</span> have the same power they can be considered together in the numerator with factorial remaining in the denominator.</p>\n<p><span class=\"math\">\\sum\\limits_{n=0}^\\infty \\dfrac{(\\lambda/2)^n}{n!}</span></p>\n<p>This is nothing but the Maclaurin series expansion of <span class=\"math\">e^{\\lambda/2}</span>.</p>\n<p><span class=\"math\">\\sum\\limits_{n=0}^\\infty \\dfrac{(\\lambda/2)^n}{n!} =e^{\\lambda/2}</span></p>\n<p>Substitute this into the original expression and simplify.</p>\n<p><span class=\"math\"> \\dfrac{e^{-\\lambda} \\lambda^k}{k!2^k}e^{\\lambda/2}</span></p>\n<p>Once again <span class=\"math\">\\lambda</span> and <span class=\"math\">2</span> have the same power and can be considered together in the numerator. The product of <span class=\"math\">e^{-\\lambda}</span> and <span class=\"math\">e^{\\lambda/2}</span> will simplify to</p>\n<p><span class=\"math\"> e^{-\\lambda}e^{\\lambda/2} = e^{-\\lambda+\\lambda/2}=e^{-\\lambda/2}</span></p>\n<p>Thus, after all the simplifications we are left with</p>\n<p><span class=\"math\">\\dfrac{e^{-\\lambda/2}(\\lambda/2)^k}{k!}</span></p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2024-10-07T01:21:33.893Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 8,
+        "readers_count": 7,
+        "score": 16.6,
+        "yours": false,
+        "topic_id": 151364,
+        "topic_slug": "poisson-number-of-coin-toss",
+        "display_username": "S.Vignesh",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 36215,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/poisson-number-of-coin-toss/151364/6",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      536734,
+      536737,
+      536811,
+      536813,
+      537444
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      705
+    ],
+    [
+      5,
+      704
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Poisson number of coin toss",
+  "id": 151364,
+  "title": "Poisson number of coin toss",
+  "posts_count": 5,
+  "created_at": "2024-10-06T11:10:58.691Z",
+  "views": 32,
+  "reply_count": 3,
+  "like_count": 1,
+  "last_posted_at": "2024-10-07T01:21:33.893Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "poisson-number-of-coin-toss",
+  "category_id": 24,
+  "word_count": 279,
+  "deleted_at": null,
+  "user_id": 39411,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_151364",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1020,
+      "height": 694,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/6/a61b244765dc8634063ce0d44028694c48e5a58f.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Week 1.4 lecture",
+      "id": 25198,
+      "title": "Week 1.4 lecture",
+      "slug": "week-1-4-lecture",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-01-01T07:45:50.912Z",
+      "last_posted_at": "2022-01-19T02:36:17.224Z",
+      "bumped": true,
+      "bumped_at": "2022-01-19T02:36:17.224Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 8,
+      "views": 55,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 2486,
+            "username": "Paramitaghosh",
+            "name": "Paramita",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/paramitaghosh/{size}/136_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 4299,
+            "username": "AnkitAnil",
+            "name": "Ankit K A",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankitanil/{size}/41563_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Lecture 7.5",
+      "id": 20346,
+      "title": "Lecture 7.5",
+      "slug": "lecture-7-5",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/2X/9/93d8ab3d93497bd9cb2e46450315cb8a461fd9de.jpeg",
+      "created_at": "2021-11-06T11:08:24.065Z",
+      "last_posted_at": "2022-03-09T15:57:25.812Z",
+      "bumped": true,
+      "bumped_at": "2022-03-09T15:57:25.812Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 9,
+          "name": "week-7",
+          "slug": "week-7"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 54,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 298,
+            "username": "Rovsh",
+            "name": "Pratyush",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rovsh/{size}/27530_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 4299,
+            "username": "AnkitAnil",
+            "name": "Ankit K A",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankitanil/{size}/41563_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in finding expectation",
+      "id": 66855,
+      "title": "Doubt in finding expectation",
+      "slug": "doubt-in-finding-expectation",
+      "posts_count": 10,
+      "reply_count": 5,
+      "highest_post_number": 10,
+      "image_url": null,
+      "created_at": "2022-10-07T08:30:46.912Z",
+      "last_posted_at": "2022-10-08T17:33:20.907Z",
+      "bumped": true,
+      "bumped_at": "2022-10-08T17:33:20.907Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 85,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 7966,
+            "username": "Hari_Prapan_f3002087",
+            "name": "Hari Prapan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hari_prapan_f3002087/{size}/106107_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14026,
+            "username": "22f2000945",
+            "name": "Kabilan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2000945/{size}/12402_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 12206,
+            "username": "Prs.Sh",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prs.sh/{size}/13710_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Lecture 2.10",
+      "id": 16245,
+      "title": "Lecture 2.10",
+      "slug": "lecture-2-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2021-09-20T12:44:06.967Z",
+      "last_posted_at": "2021-09-20T14:41:10.520Z",
+      "bumped": true,
+      "bumped_at": "2021-09-20T14:41:10.520Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 40,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 3083,
+            "username": "21f100",
+            "name": "Drishti",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f100/{size}/12968_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 29,
+            "username": "Ankur_POD",
+            "name": "Ankur POD",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankur_pod/{size}/25_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in Week 2 Lecture 10",
+      "id": 15917,
+      "title": "Doubt in Week 2 Lecture 10",
+      "slug": "doubt-in-week-2-lecture-10",
+      "posts_count": 6,
+      "reply_count": 3,
+      "highest_post_number": 6,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/2X/1/1544ef2952190bc406214fce4b95ea4feb6af1ba.png",
+      "created_at": "2021-09-17T12:07:58.448Z",
+      "last_posted_at": "2021-09-18T09:36:47.550Z",
+      "bumped": true,
+      "bumped_at": "2021-09-18T09:36:47.550Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 4,
+          "name": "week-2",
+          "slug": "week-2"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 37,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7353,
+            "username": "Ansh_Mahajan",
+            "name": "Ansh Mahajan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ansh_mahajan/{size}/12661_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 2926,
+            "username": "SJ188",
+            "name": "Shubham Johri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sj188/{size}/8433_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 537444,
+      "username": "S.Vignesh",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/s.vignesh/{size}/110831_2.png",
+      "created_at": "2024-10-07T01:21:33.893Z",
+      "cooked": "<p>The summation, <span class=\"math\"> \\sum\\limits_{n=k}^\\infty \\dfrac{\\lambda^{n-k}}{(n-k)!2^{n-k}}</span> can be rewritten by replacing <span class=\"math\">n</span> with <span class=\"math\">n+k</span> in the summation and adjusting the range of summation accordingly to <span class=\"math\">n=0</span> to <span class=\"math\">\\infty</span>. After adjustment, the summation will become <span class=\"math\">\\sum\\limits_{n=0}^\\infty \\dfrac{\\lambda^n}{n!2^n}</span>.</p>\n<p>Since <span class=\"math\">\\lambda</span> and <span class=\"math\">2</span> have the same power they can be considered together in the numerator with factorial remaining in the denominator.</p>\n<p><span class=\"math\">\\sum\\limits_{n=0}^\\infty \\dfrac{(\\lambda/2)^n}{n!}</span></p>\n<p>This is nothing but the Maclaurin series expansion of <span class=\"math\">e^{\\lambda/2}</span>.</p>\n<p><span class=\"math\">\\sum\\limits_{n=0}^\\infty \\dfrac{(\\lambda/2)^n}{n!} =e^{\\lambda/2}</span></p>\n<p>Substitute this into the original expression and simplify.</p>\n<p><span class=\"math\"> \\dfrac{e^{-\\lambda} \\lambda^k}{k!2^k}e^{\\lambda/2}</span></p>\n<p>Once again <span class=\"math\">\\lambda</span> and <span class=\"math\">2</span> have the same power and can be considered together in the numerator. The product of <span class=\"math\">e^{-\\lambda}</span> and <span class=\"math\">e^{\\lambda/2}</span> will simplify to</p>\n<p><span class=\"math\"> e^{-\\lambda}e^{\\lambda/2} = e^{-\\lambda+\\lambda/2}=e^{-\\lambda/2}</span></p>\n<p>Thus, after all the simplifications we are left with</p>\n<p><span class=\"math\">\\dfrac{e^{-\\lambda/2}(\\lambda/2)^k}{k!}</span></p>",
+      "post_number": 6,
+      "topic_id": 151364,
+      "url": "/t/poisson-number-of-coin-toss/151364/6",
+      "accepter_username": "24f2006186"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 39411,
+        "username": "24f2006186",
+        "name": "sudhan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/{size}/123676_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 36215,
+        "username": "S.Vignesh",
+        "name": "S.Vignesh",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/s.vignesh/{size}/110831_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 30541,
+        "username": "24f2002600",
+        "name": "Tarun Kumar Chaudhary",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2002600/{size}/102351_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 39411,
+      "username": "24f2006186",
+      "name": "sudhan",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006186/{size}/123676_2.png"
+    },
+    "last_poster": {
+      "id": 36215,
+      "username": "S.Vignesh",
+      "name": "S.Vignesh",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/s.vignesh/{size}/110831_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

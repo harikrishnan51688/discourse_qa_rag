@@ -1,0 +1,930 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 767763,
+        "name": "Shital",
+        "username": "26f1000912",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47c2d/{size}.png",
+        "created_at": "2026-05-09T01:40:17.281Z",
+        "cooked": "<p>My specific doubt is on the topic:</p>\n<p>Can someone pls help to understand end term mock Q14.</p>\n<p>My doubt is:</p>\n<hr>\n<p>Recommended:<br>\nMention what you have done till now to find clarification on the doubt:</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-05-09T01:40:17.281Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 14.4,
+        "yours": false,
+        "topic_id": 203543,
+        "topic_slug": "end-term-mock-q14",
+        "display_username": "Shital",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 58760,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-mock-q14/203543/1",
+        "can_assign": false,
+        "user_cakedate": "2026-02-12",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 767808,
+        "name": "Devanshu Bhatnagar",
+        "username": "23f2004399",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+        "created_at": "2026-05-09T04:04:49.504Z",
+        "cooked": "<p>Our goal is to figure out the error in code, so always keep this in mind the error that we’ve to find can be syntactical as well as logical.</p>\n<p>Firstly while reading the code you’ll noticde line 6 calls a procedure <code>updateDict(Dict, Card)</code>if you go and check this procedure in line 21 you’ll find this statement <code>if(not member(D, Z.Category)</code>. If you look carefully member is a method which is used to check whether some element is a member of a list or not but here D is a dictionary so this is a syntax error.</p>\n<p>Okk now lets consider that this line 21 correctly checks member within a list so then we move to line 22 and see that we append a category to a list <code>D[Y.ShopName] = D[Y.ShopName] ++ [Z.Category]</code>but wait, if we go back to line 5 and see that we were saying - if the given card’s shopname is not yet a key in the dictionary A then we call the procedure <code>updateDict</code> but if the shopname is not yet a key in dictionary how can we append a new element to its value? which our procedure is doing.. That’s logical error in line 5. It should have been <code>if(iskey(A, X.shopname))</code>.</p>\n<p>Therefore we can say line 5 and 21 have errors. Rest all other lines doesn’t have any syntax or logical errors.</p>\n<p>Hope it helps.</p>\n<p>Also if you want to get discussion of the whole mock do join today’s Instructor Session</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-05-09T04:04:49.504Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 19,
+        "readers_count": 18,
+        "score": 3.8,
+        "yours": false,
+        "topic_id": 203543,
+        "topic_slug": "end-term-mock-q14",
+        "display_username": "Devanshu Bhatnagar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 21643,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-mock-q14/203543/2",
+        "can_assign": false,
+        "user_cakedate": "2023-09-18",
+        "user_birthdate": "1904-02-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 767830,
+        "name": "Shital",
+        "username": "26f1000912",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47c2d/{size}.png",
+        "created_at": "2026-05-09T05:24:06.357Z",
+        "cooked": "<p>Thank you so much sir</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-05-09T05:24:06.357Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 16,
+        "readers_count": 15,
+        "score": 3.2,
+        "yours": false,
+        "topic_id": 203543,
+        "topic_slug": "end-term-mock-q14",
+        "display_username": "Shital",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 58760,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/end-term-mock-q14/203543/3",
+        "can_assign": false,
+        "user_cakedate": "2026-02-12",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      767763,
+      767808,
+      767830
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      214
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "End term mock Q14",
+  "id": 203543,
+  "title": "End term mock Q14",
+  "posts_count": 3,
+  "created_at": "2026-05-09T01:40:17.130Z",
+  "views": 26,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2026-05-09T05:24:06.357Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "end-term-mock-q14",
+  "category_id": 20,
+  "word_count": 301,
+  "deleted_at": null,
+  "user_id": 58760,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_203543",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Graded Assignment 8 please explain the error in line 10 and 14",
+      "id": 98014,
+      "title": "Graded Assignment 8 please explain the error in line 10 and 14",
+      "slug": "graded-assignment-8-please-explain-the-error-in-line-10-and-14",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2023-08-05T06:07:51.278Z",
+      "last_posted_at": "2023-08-07T05:36:16.472Z",
+      "bumped": true,
+      "bumped_at": "2023-08-07T05:36:16.472Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 21,
+          "name": "compthink",
+          "slug": "compthink"
+        },
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        },
+        {
+          "id": 10,
+          "name": "week-8",
+          "slug": "week-8"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 57,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 19086,
+            "username": "ekanika",
+            "name": "Ekanika",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ekanika/{size}/72890_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18977,
+            "username": "23f2000206",
+            "name": "Diya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000206/{size}/67290_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3230,
+            "username": "shriaviator",
+            "name": "Srinivas Chilukuri",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/59ef9b/{size}.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "CT End Term AN Session Question 8",
+      "id": 215632,
+      "title": "CT End Term AN Session Question 8",
+      "slug": "ct-end-term-an-session-question-8",
+      "posts_count": 5,
+      "reply_count": 2,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2026-09-16T12:33:51.999Z",
+      "last_posted_at": "2026-09-17T16:00:16.439Z",
+      "bumped": true,
+      "bumped_at": "2026-09-17T16:00:16.439Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 64,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 57231,
+            "username": "25f3005033",
+            "name": "Dishani",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e0b2c6/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 59506,
+            "username": "26f1001914",
+            "name": "Krishna Kumar Gupta",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f1001914/{size}/179236_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 61073,
+            "username": "26f2002795",
+            "name": "Shahzamaan Qadir",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2002795/{size}/119298_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 61099,
+            "username": "26f2002384",
+            "name": "Kaushal Ram",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2002384/{size}/119982_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Clarification of the correct options in the answer key of quiz 2",
+      "id": 192111,
+      "title": "Clarification of the correct options in the answer key of quiz 2",
+      "slug": "clarification-of-the-correct-options-in-the-answer-key-of-quiz-2",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2025-11-24T13:20:59.359Z",
+      "last_posted_at": "2025-11-25T06:58:49.739Z",
+      "bumped": true,
+      "bumped_at": "2025-11-25T06:58:49.739Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 41,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 52013,
+            "username": "anugrah_kaushik",
+            "name": "Anugrah Kaushik",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anugrah_kaushik/{size}/119416_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 21643,
+            "username": "23f2004399",
+            "name": "Devanshu Bhatnagar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "END TERM EXAM Ambiguity regarding Question 8 Question Id : 6406532279627 (Pseudocode Mistakes)",
+      "id": 215616,
+      "title": "END TERM EXAM Ambiguity regarding Question 8 Question Id : 6406532279627 (Pseudocode Mistakes)",
+      "slug": "end-term-exam-ambiguity-regarding-question-8-question-id-6406532279627-pseudocode-mistakes",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-16T09:07:16.985Z",
+      "last_posted_at": "2026-09-16T10:21:14.820Z",
+      "bumped": true,
+      "bumped_at": "2026-09-16T10:21:14.820Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 60,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 61807,
+            "username": "26f2000726",
+            "name": "Naga Arjun N",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/26f2000726/{size}/166299_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 21643,
+            "username": "23f2004399",
+            "name": "Devanshu Bhatnagar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Could not understand the procedure update dict and how line 21 is incorrect conditional statement",
+      "id": 127778,
+      "title": "Could not understand the procedure update dict and how line 21 is incorrect conditional statement",
+      "slug": "could-not-understand-the-procedure-update-dict-and-how-line-21-is-incorrect-conditional-statement",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/0/e07d43bce4ddb13e8092a4d5e640c915407e3a93_2_460x1024.jpeg",
+      "created_at": "2024-04-27T17:28:16.240Z",
+      "last_posted_at": "2024-04-27T17:28:16.405Z",
+      "bumped": true,
+      "bumped_at": "2024-04-27T17:28:16.405Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 31,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 24933,
+            "username": "23f3004221",
+            "name": "Akshansh Aryan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004221/{size}/66730_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 767808,
+      "username": "23f2004399",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+      "created_at": "2026-05-09T04:04:49.504Z",
+      "cooked": "<p>Our goal is to figure out the error in code, so always keep this in mind the error that we’ve to find can be syntactical as well as logical.</p>\n<p>Firstly while reading the code you’ll noticde line 6 calls a procedure <code>updateDict(Dict, Card)</code>if you go and check this procedure in line 21 you’ll find this statement <code>if(not member(D, Z.Category)</code>. If you look carefully member is a method which is used to check whether some element is a member of a list or not but here D is a dictionary so this is a syntax error.</p>\n<p>Okk now lets consider that this line 21 correctly checks member within a list so then we move to line 22 and see that we append a category to a list <code>D[Y.ShopName] = D[Y.ShopName] ++ [Z.Category]</code>but wait, if we go back to line 5 and see that we were saying - if the given card’s shopname is not yet a key in the dictionary A then we call the procedure <code>updateDict</code> but if the shopname is not yet a key in dictionary how can we append a new element to its value? which our procedure is doing.. That’s logical error in line 5. It should have been <code>if(iskey(A, X.shopname))</code>.</p>\n<p>Therefore we can say line 5 and 21 have errors. Rest all other lines doesn’t have any syntax or logical errors.</p>\n<p>Hope it helps.</p>\n<p>Also if you want to get discussion of the whole mock do join today’s Instructor Session</p>",
+      "post_number": 2,
+      "topic_id": 203543,
+      "url": "/t/end-term-mock-q14/203543/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 58760,
+        "username": "26f1000912",
+        "name": "Shital",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47c2d/{size}.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 21643,
+        "username": "23f2004399",
+        "name": "Devanshu Bhatnagar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004399/{size}/104696_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 58760,
+      "username": "26f1000912",
+      "name": "Shital",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47c2d/{size}.png"
+    },
+    "last_poster": {
+      "id": 58760,
+      "username": "26f1000912",
+      "name": "Shital",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/e47c2d/{size}.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

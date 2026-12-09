@@ -1,0 +1,963 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 488760,
+        "name": "Kiran",
+        "username": "24f1002526",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png",
+        "created_at": "2024-06-25T06:17:31.306Z",
+        "cooked": "<p>mam what is symmetric random variable ?<br>\nit’s given in the tutorial</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-06-25T06:17:31.306Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 7,
+        "readers_count": 6,
+        "score": 1.4,
+        "yours": false,
+        "topic_id": 136357,
+        "topic_slug": "doubt-in-tutorial",
+        "display_username": "Kiran",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30769,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-tutorial/136357/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 488771,
+        "name": "Rajat Goel",
+        "username": "22f3002293",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+        "created_at": "2024-06-25T06:31:23.446Z",
+        "cooked": "<p>A symmetric random variable is a type of random variable that has a probability distribution symmetric about a central value, usually the mean or median. In other words, if you draw a vertical line at the center of the distribution (the mean or median), the two halves of the distribution are mirror images of each other.</p>\n<p>Formally, a random variable <span class=\"math\">X</span> is said to be symmetric about a point <span class=\"math\">a</span> if for all <span class=\"math\">x</span>,<br>\n<span class=\"math\"> P(X \\leq a + x) = P(X \\geq a - x). </span></p>\n<p>Common examples of symmetric random variables include:</p>\n<ul>\n<li><strong>Normal Distribution:</strong> The normal (or Gaussian) distribution is symmetric about its mean.</li>\n<li><strong>Uniform Distribution:</strong> A uniform distribution on the interval <span class=\"math\">[a, b]</span> is symmetric about its midpoint <span class=\"math\">\\dfrac{a + b}{2}</span>.</li>\n<li><strong>Laplace Distribution:</strong> The Laplace distribution is symmetric about its mean.</li>\n</ul>\n<p>Symmetry in random variables is an important property in statistical analysis and probability theory, simplifying many calculations and inferences.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2024-06-25T06:31:23.446Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 7,
+        "readers_count": 6,
+        "score": 1.4,
+        "yours": false,
+        "topic_id": 136357,
+        "topic_slug": "doubt-in-tutorial",
+        "display_username": "Rajat Goel",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 15475,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-tutorial/136357/2",
+        "can_assign": false,
+        "user_cakedate": "2023-01-23",
+        "user_birthdate": "1904-05-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      488760,
+      488771
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      808
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 201,
+      "name": "course-selection",
+      "slug": "course-selection"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in tutorial",
+  "id": 136357,
+  "title": "Doubt in tutorial",
+  "posts_count": 2,
+  "created_at": "2024-06-25T06:17:31.140Z",
+  "views": 7,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2024-06-25T06:31:23.446Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-tutorial",
+  "category_id": 24,
+  "word_count": 163,
+  "deleted_at": null,
+  "user_id": 30769,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_136357",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Question Number : 222 Quiz1",
+      "id": 95881,
+      "title": "Question Number : 222 Quiz1",
+      "slug": "question-number-222-quiz1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2023-07-19T16:24:15.374Z",
+      "last_posted_at": "2023-07-19T16:58:49.609Z",
+      "bumped": true,
+      "bumped_at": "2023-07-19T16:58:49.609Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 82,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 1348,
+            "username": "SubhiArjaria",
+            "name": "Subhi Arjaria",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/subhiarjaria/{size}/108_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 7795,
+            "username": "Yogesh1",
+            "name": "Yogesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/yogesh1/{size}/32697_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "End Term, 5/1/2023, Question Number : 339",
+      "id": 144134,
+      "title": "End Term, 5/1/2023, Question Number : 339",
+      "slug": "end-term-5-1-2023-question-number-339",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/6/f623412d30ada5bcac460fb8da4af4f79dec6be6.png",
+      "created_at": "2024-08-27T09:02:59.033Z",
+      "last_posted_at": "2024-08-27T09:34:29.221Z",
+      "bumped": true,
+      "bumped_at": "2024-08-27T09:34:29.221Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 146,
+          "name": "miscellaneous",
+          "slug": "miscellaneous"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 23632,
+            "username": "23ds3000232",
+            "name": "Devesh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds3000232/{size}/70467_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 119,
+            "username": "SahuUtkarsh03",
+            "name": "Utkarsh Sahu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sahuutkarsh03/{size}/115915_2.png",
+            "flair_name": "24t2_ms4001",
+            "flair_group_id": 404,
+            "primary_group_name": "24t2_ms4001",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Re: Question2 graded assignment 1",
+      "id": 68203,
+      "title": "Re: Question2 graded assignment 1",
+      "slug": "re-question2-graded-assignment-1",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2022-10-19T18:39:37.876Z",
+      "last_posted_at": "2022-10-24T16:14:09.416Z",
+      "bumped": true,
+      "bumped_at": "2022-10-24T16:14:09.416Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 111,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 5244,
+            "username": "21f1_002624",
+            "name": "Tanu Prasad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1_002624/{size}/476_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 6144,
+            "username": "Milo",
+            "name": "Dr. Malolan Sundararaman",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/milo/{size}/7889_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 294,
+            "username": "cacklouncle",
+            "name": "पीयूष अग्रवाल / Piyush Agrawal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/cacklouncle/{size}/61608_2.png",
+            "flair_name": "Alumni_Students",
+            "flair_url": "code-branch",
+            "flair_group_id": 580,
+            "primary_group_name": "Alumni_Students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8776,
+            "username": "Indraneel",
+            "name": "Indraneel Dey",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/indraneel/{size}/30803_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in Graded Assignment 1 Q2",
+      "id": 80206,
+      "title": "Doubt in Graded Assignment 1 Q2",
+      "slug": "doubt-in-graded-assignment-1-q2",
+      "posts_count": 6,
+      "reply_count": 3,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2023-03-05T18:58:42.629Z",
+      "last_posted_at": "2023-03-06T17:20:43.551Z",
+      "bumped": true,
+      "bumped_at": "2023-03-06T17:20:43.551Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 104,
+      "category_id": 35,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 767,
+            "username": "Ala",
+            "name": ".",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ala/{size}/155_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6144,
+            "username": "Milo",
+            "name": "Dr. Malolan Sundararaman",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/milo/{size}/7889_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6141,
+            "username": "ram158",
+            "name": "Swaminathan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ram158/{size}/433_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 12985,
+            "username": "bharath_raghu",
+            "name": "Bharath Raghunathan (B)",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/bharath_raghu/{size}/30920_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "AQ 8.2 Question 1",
+      "id": 124241,
+      "title": "AQ 8.2 Question 1",
+      "slug": "aq-8-2-question-1",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/b/d/bd5a35ff1da9d14cbccba414134bfe25309e387d_2_1024x72.png",
+      "created_at": "2024-03-17T15:13:17.702Z",
+      "last_posted_at": "2024-03-21T05:42:08.333Z",
+      "bumped": true,
+      "bumped_at": "2024-03-21T05:42:08.333Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 10,
+          "name": "week-8",
+          "slug": "week-8"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 94,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 21673,
+            "username": "23f2005639",
+            "name": "Shreyas Namdeo",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005639/{size}/67327_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 14703,
+            "username": "Himanshu207",
+            "name": "Himanshu  Sharma",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/7feea3/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 19025,
+            "username": "23f1000485",
+            "name": "Parvinder",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000485/{size}/66927_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 488771,
+      "username": "22f3002293",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+      "created_at": "2024-06-25T06:31:23.446Z",
+      "cooked": "<p>A symmetric random variable is a type of random variable that has a probability distribution symmetric about a central value, usually the mean or median. In other words, if you draw a vertical line at the center of the distribution (the mean or median), the two halves of the distribution are mirror images of each other.</p>\n<p>Formally, a random variable <span class=\"math\">X</span> is said to be symmetric about a point <span class=\"math\">a</span> if for all <span class=\"math\">x</span>,<br>\n<span class=\"math\"> P(X \\leq a + x) = P(X \\geq a - x). </span></p>\n<p>Common examples of symmetric random variables include:</p>\n<ul>\n<li><strong>Normal Distribution:</strong> The normal (or Gaussian) distribution is symmetric about its mean.</li>\n<li><strong>Uniform Distribution:</strong> A uniform distribution on the interval <span class=\"math\">[a, b]</span> is symmetric about its midpoint <span class=\"math\">\\dfrac{a + b}{2}</span>.</li>\n<li><strong>Laplace Distribution:</strong> The Laplace distribution is symmetric about its mean.</li>\n</ul>\n<p>Symmetry in random variables is an important property in statistical analysis and probability theory, simplifying many calculations and inferences.</p>",
+      "post_number": 2,
+      "topic_id": 136357,
+      "url": "/t/doubt-in-tutorial/136357/2",
+      "accepter_username": "24f1002526"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 30769,
+        "username": "24f1002526",
+        "name": "Kiran",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 15475,
+        "username": "22f3002293",
+        "name": "Rajat Goel",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 30769,
+      "username": "24f1002526",
+      "name": "Kiran",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002526/{size}/66937_2.png"
+    },
+    "last_poster": {
+      "id": 15475,
+      "username": "22f3002293",
+      "name": "Rajat Goel",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002293/{size}/92210_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

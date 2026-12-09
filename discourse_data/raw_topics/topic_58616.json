@@ -1,0 +1,2660 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 219569,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-22T11:47:41.128Z",
+        "cooked": "<p>Unable to solve this question. How to approach such questions please help me.<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a.jpeg\" data-download-href=\"/uploads/short-url/czwDRy2LFdwkQjBvk86TAIFvAH8.jpeg?dl=1\" title=\"Screenshot_20220722_171158\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_230x500.jpeg\" alt=\"Screenshot_20220722_171158\" data-base62-sha1=\"czwDRy2LFdwkQjBvk86TAIFvAH8\" width=\"230\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_230x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_345x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_460x1000.jpeg 2x\" data-small-upload=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_10x10.png\"><div class=\"meta\">\n<svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Screenshot_20220722_171158</span><span class=\"informations\">1080×2340 255 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg>\n</div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T11:47:41.128Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 6,
+        "reads": 372,
+        "readers_count": 371,
+        "score": 104.4,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "581e29ec586ef66ad051a67bc4cb360a4953039a.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/1",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 219580,
+        "name": "Atul_Goswami",
+        "username": "21f3002073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png",
+        "created_at": "2022-07-22T12:23:03.387Z",
+        "cooked": "<p><a href=\"https://discourse.onlinedegree.iitm.ac.in/t/activity-question-10-7-q2/21039/4\">This is very similar question try to understand this</a></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T12:23:03.387Z",
+        "reply_count": 3,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 348,
+        "readers_count": 347,
+        "score": 84.6,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Atul_Goswami",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/activity-question-10-7-q2/21039/4",
+            "internal": true,
+            "reflection": false,
+            "title": "Activity Question 10.7 Q2",
+            "clicks": 114
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8140,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/2",
+        "can_assign": false,
+        "user_cakedate": "2021-12-29",
+        "user_birthdate": "1904-12-10",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219582,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-22T12:26:35.859Z",
+        "cooked": "<p>Not getting it can u please explain it to me for this particular question. I am not getting it. Please help me for this particular question.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T12:27:32.215Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 347,
+        "readers_count": 346,
+        "score": 84.4,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 8140,
+          "username": "21f3002073",
+          "name": "Atul_Goswami",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/3",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219584,
+        "name": "Atul_Goswami",
+        "username": "21f3002073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png",
+        "created_at": "2022-07-22T12:29:23.944Z",
+        "cooked": "<p>first read the question and then try to solve it</p>\n<aside class=\"quote group-ds-students\" data-username=\"21f3002073\" data-post=\"2\" data-topic=\"58616\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/48/38453_2.png\" class=\"avatar\"> 21f3002073:</div>\n<blockquote>\n<p>This is very similar question try to understand this</p>\n</blockquote>\n</aside>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T12:29:44.316Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 343,
+        "readers_count": 342,
+        "score": 73.6,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Atul_Goswami",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 6234,
+          "username": "21f200858_MananT",
+          "name": "Manan Tilwani",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8140,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/4",
+        "can_assign": false,
+        "user_cakedate": "2021-12-29",
+        "user_birthdate": "1904-12-10",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219587,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-22T12:48:42.408Z",
+        "cooked": "<p>I read the question but still I am not getting it. How to approach in this question. Please if u can post the solution for this question it would be helpful for me. I am not getting it. Please help me <img src=\"https://emoji.discourse-cdn.com/google/pray.png?v=12\" title=\":pray:\" class=\"emoji\" alt=\":pray:\" loading=\"lazy\" width=\"20\" height=\"20\">.</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T12:48:42.408Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 330,
+        "readers_count": 329,
+        "score": 71.0,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 8140,
+          "username": "21f3002073",
+          "name": "Atul_Goswami",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/5",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219590,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-22T12:59:06.783Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/nikita\">@Nikita</a> mam please help me in this question also. I am very much confused how this question will work because I am unable to interpret what is being asked in this question. So mam kindly help me in this.</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T12:59:06.783Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 328,
+        "readers_count": 327,
+        "score": 70.6,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/6",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219597,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-22T13:06:37.618Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/21f3002073\">@21f3002073</a> will u please help me to understand that solution which u shared for other question. I am not getting that solution also. I am facing problems in understanding this z-test, specially P-value. Please help me with this.</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T13:06:37.618Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 324,
+        "readers_count": 323,
+        "score": 64.8,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 6234,
+          "username": "21f200858_MananT",
+          "name": "Manan Tilwani",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/7",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219708,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-22T16:44:35.481Z",
+        "cooked": "<p>Please help me bro for this question. I am not getting solution for this question. Also I am not getting the solution which u have posted here.</p>",
+        "post_number": 8,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T16:44:35.481Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 331,
+        "readers_count": 330,
+        "score": 81.2,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 8140,
+          "username": "21f3002073",
+          "name": "Atul_Goswami",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/8",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219761,
+        "name": "Kanishka Sharma",
+        "username": "21f2000766",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000766/{size}/792_2.png",
+        "created_at": "2022-07-22T19:30:58.445Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a.jpeg\" data-download-href=\"/uploads/short-url/uVPgXDBnyspBRjKB7ZQLXJKawHw.jpeg?dl=1\" title=\"IMG_20220723_005605164\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a_2_347x500.jpeg\" alt=\"IMG_20220723_005605164\" data-base62-sha1=\"uVPgXDBnyspBRjKB7ZQLXJKawHw\" width=\"347\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a_2_347x500.jpeg, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a_2_520x750.jpeg 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a_2_694x1000.jpeg 2x\" data-small-upload=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a_2_10x10.png\"><div class=\"meta\">\n<svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">IMG_20220723_005605164</span><span class=\"informations\">1920×2762 358 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg>\n</div></a></div><br>\nHope it helps!</p>",
+        "post_number": 9,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-22T19:30:58.445Z",
+        "reply_count": 1,
+        "reply_to_post_number": 8,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 331,
+        "readers_count": 330,
+        "score": 141.2,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Kanishka Sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/8/d8caa22398d6c7d6ab40fd998c4508605594ff3a.jpeg",
+            "internal": false,
+            "reflection": false,
+            "title": "d8caa22398d6c7d6ab40fd998c4508605594ff3a.jpeg",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 6234,
+          "username": "21f200858_MananT",
+          "name": "Manan Tilwani",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 4,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 7689,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/9",
+        "can_assign": false,
+        "user_cakedate": "2021-10-05",
+        "user_birthdate": "1904-11-13",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 4
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 4,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219972,
+        "name": "Nupur Sharma",
+        "username": "21f3001360",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001360/{size}/12443_2.png",
+        "created_at": "2022-07-23T08:17:11.121Z",
+        "cooked": "<p>Can u please explain why we haven’t taken n in consideration while calculating  z value?<br>\nWhy z = (x-mu)/sigma<br>\nand not z = (x-mu)/sigma/sqrt(n)</p>",
+        "post_number": 10,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-23T08:18:29.740Z",
+        "reply_count": 0,
+        "reply_to_post_number": 9,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 313,
+        "readers_count": 312,
+        "score": 92.6,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Nupur Sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 7689,
+          "username": "21f2000766",
+          "name": "Kanishka Sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000766/{size}/792_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8402,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/10",
+        "can_assign": false,
+        "user_cakedate": "2021-12-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 219995,
+        "name": "Manan Tilwani",
+        "username": "21f200858_MananT",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "created_at": "2022-07-23T08:56:06.141Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/nikita\">@Nikita</a> mam could u please help me with this question. I am stuck here terribly. I don’t know how to proceed. Please help me ma’am.</p>",
+        "post_number": 11,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-23T08:56:06.141Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 5,
+        "reads": 320,
+        "readers_count": 319,
+        "score": 94.0,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Manan Tilwani",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 6234,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/11",
+        "can_assign": false,
+        "user_cakedate": "2021-09-06",
+        "user_birthdate": "1904-09-01",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 220093,
+        "name": "Nikita Kumari",
+        "username": "Nikita",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+        "created_at": "2022-07-23T12:14:33.258Z",
+        "cooked": "<p><span class=\"math\">H_0: p = 0.5</span><br>\n<span class=\"math\">H_0: p &gt; 0.5</span></p>\n<p>Take test statistic, <span class=\"math\">T= \\overline{X}</span><br>\nTest: Reject <span class=\"math\">H_0</span> if <span class=\"math\">T&gt;c</span>.</p>\n<p><span class=\"math\">0.05 = </span> <span class=\"math\">P(\\overline{X}&gt; c \\mid p=0.5)</span><br>\n<span class=\"math\">~~~~~~~~= P(Z&gt;((c-0.5)/\\sqrt{0.25/100}))</span><br>\n<span class=\"math\">~~~~~~~~= P(Z&gt;(c-0.5)/0.05) </span><br>\n<span class=\"math\">~~~~~~~~= 1-F_Z((c-0.5)/0.05) </span></p>\n<p><span class=\"math\">\\implies0.95= F_Z((c-0.5)/0.05) </span><br>\n<span class=\"math\">\\implies1.64= \\dfrac{(c-0.5)}{0.05} </span></p>\n<p><span class=\"math\">\\implies c= 1.64 \\times 0.05 +0.5= 0.582&gt; T</span>.</p>\n<p>Therefore, accept <span class=\"math\">H_0</span>. The answer is no.</p>\n<p>Hope it is clear.</p>",
+        "post_number": 12,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-28T10:22:18.377Z",
+        "reply_count": 8,
+        "reply_to_post_number": 11,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 320,
+        "readers_count": 319,
+        "score": 369.0,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Nikita Kumari",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/p-value/59977/2",
+            "internal": true,
+            "reflection": true,
+            "title": "P-value",
+            "clicks": 32
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/p-value-problems/59978/3",
+            "internal": true,
+            "reflection": true,
+            "title": "P value ( problems)",
+            "clicks": 17
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/can-somebody-please-help-me-with-aq-11-6-q3/60412/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Can somebody please help me with AQ 11.6 Q3?",
+            "clicks": 10
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/could-somebody-please-tell-how-to-solve-aq11-6-q1/60414/2",
+            "internal": true,
+            "reflection": true,
+            "title": "Could somebody please tell how to solve AQ11.6 Q1",
+            "clicks": 9
+          },
+          {
+            "url": "https://discourse.onlinedegree.iitm.ac.in/t/aq11-6-qestion-1-2/193438",
+            "internal": true,
+            "reflection": true,
+            "title": "AQ11.6 Qestion 1&2",
+            "clicks": 1
+          }
+        ],
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 6234,
+          "username": "21f200858_MananT",
+          "name": "Manan Tilwani",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 17,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/12",
+        "can_assign": false,
+        "user_cakedate": "2021-04-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 17
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 17,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 221713,
+        "name": "Nachiket Athavale",
+        "username": "IITMNA",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitmna/{size}/40024_2.png",
+        "created_at": "2022-07-27T08:40:43.226Z",
+        "cooked": "<p>From where 1.96 is coming? <a class=\"mention\" href=\"/u/nikita\">@Nikita</a></p>",
+        "post_number": 13,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-27T08:44:16.502Z",
+        "reply_count": 2,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 297,
+        "readers_count": 296,
+        "score": 69.4,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Nachiket Athavale",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 25,
+          "username": "Nikita",
+          "name": "Nikita Kumari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11996,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/13",
+        "can_assign": false,
+        "user_cakedate": "2022-04-29",
+        "user_birthdate": "1904-04-05",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 221772,
+        "name": "Atul_Goswami",
+        "username": "21f3002073",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png",
+        "created_at": "2022-07-27T11:49:41.319Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/iitmna\">@IITMNA</a></p>\n<aside class=\"quote group-course_support quote-modified\" data-username=\"Nikita\" data-post=\"12\" data-topic=\"58616\">\n<div class=\"title\">\n<div class=\"quote-controls\"></div>\n<img loading=\"lazy\" alt=\"\" width=\"24\" height=\"24\" src=\"https://dub1.discourse-cdn.com/flex013/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/48/772_2.png\" class=\"avatar\"> Nikita:</div>\n<blockquote>\n<p><span class=\"math\">0.95=F_Z​((c−0.5)/0.05)</span></p>\n</blockquote>\n</aside>\n<p>it’s little typo bro actually it should  be the following</p>\n<p><span class=\"math\">\\frac{(c-0.5)}{0.05}=F_z^{-1}(0.95)=1.6448</span></p>",
+        "post_number": 14,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-27T11:49:41.319Z",
+        "reply_count": 2,
+        "reply_to_post_number": 13,
+        "quote_count": 1,
+        "incoming_link_count": 0,
+        "reads": 287,
+        "readers_count": 286,
+        "score": 82.4,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Atul_Goswami",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 11996,
+          "username": "IITMNA",
+          "name": "Nachiket Athavale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitmna/{size}/40024_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8140,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/14",
+        "can_assign": false,
+        "user_cakedate": "2021-12-29",
+        "user_birthdate": "1904-12-10",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 222077,
+        "name": "Alex Joseph",
+        "username": "21f3001661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001661/{size}/13932_2.png",
+        "created_at": "2022-07-28T08:32:22.192Z",
+        "cooked": "<p>But Ma’am, even when calculating the value through python, I’m getting the value close to 1.6448. Is there anything that I am missing? This is a bit confusing.</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/e/4ef5facda6b177f0c09a8ac5eb0c23e375d2acc0.png\" alt=\"image\" data-base62-sha1=\"bgwfBOvcBogQG1jdLXdlu65OCpq\" width=\"357\" height=\"107\"></p>",
+        "post_number": 16,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-28T08:32:22.192Z",
+        "reply_count": 2,
+        "reply_to_post_number": 15,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 276,
+        "readers_count": 275,
+        "score": 65.2,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Alex Joseph",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 25,
+          "username": "Nikita",
+          "name": "Nikita Kumari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 8494,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/16",
+        "can_assign": false,
+        "user_cakedate": "2021-12-29",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 222124,
+        "name": "Nikita Kumari",
+        "username": "Nikita",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+        "created_at": "2022-07-28T10:19:48.465Z",
+        "cooked": "<p>Oh sorry, it should be 1.65. It’s actually a typo. I will edit my post.</p>",
+        "post_number": 17,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-28T10:19:48.465Z",
+        "reply_count": 0,
+        "reply_to_post_number": 13,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 262,
+        "readers_count": 261,
+        "score": 87.4,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Nikita Kumari",
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_bg_color": "0040ff",
+        "flair_color": "1affc6",
+        "flair_group_id": 41,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "Course_Team",
+        "title_is_group": true,
+        "reply_to_user": {
+          "id": 11996,
+          "username": "IITMNA",
+          "name": "Nachiket Athavale",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitmna/{size}/40024_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25,
+        "hidden": false,
+        "trust_level": 4,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/17",
+        "can_assign": false,
+        "user_cakedate": "2021-04-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 223054,
+        "name": "Prabhakaran K",
+        "username": "Rockey_Prabhakaran",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png",
+        "created_at": "2022-07-30T11:30:08.336Z",
+        "cooked": "<p>Dear all,<br>\n<img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/a/7a1d285ad65ec014f1c11a3b0406e1a57a4d3fac.png\" alt=\"image\" data-base62-sha1=\"hqgIIPZ46434dwtOkcwpGEJYg68\" width=\"232\" height=\"25\"></p>\n<p>Would anybody kindly explain how we calculated this?</p>\n<p><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/2/6/2616970a6a4a227adc3af65e4d7579842315c2b3.png\" alt=\"image\" data-base62-sha1=\"5qWxEgQueURk30hBTsf9pm4V4K7\" width=\"81\" height=\"26\"></p>\n<p>Thanks &amp; Regards,<br>\nPrabhakaran K</p>",
+        "post_number": 18,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-30T11:30:08.336Z",
+        "reply_count": 1,
+        "reply_to_post_number": 12,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 260,
+        "readers_count": 259,
+        "score": 72.0,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Prabhakaran K",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 25,
+          "username": "Nikita",
+          "name": "Nikita Kumari",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11308,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/18",
+        "can_assign": false,
+        "user_cakedate": "2022-01-10",
+        "user_birthdate": "1904-12-15",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 223233,
+        "name": "Rajeev ",
+        "username": "Rajeev_kumar_bhagat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+        "created_at": "2022-07-30T18:01:28.974Z",
+        "cooked": "<p>actually you what want to calculate c or alpha…</p>",
+        "post_number": 19,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-30T18:01:28.974Z",
+        "reply_count": 0,
+        "reply_to_post_number": 18,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 254,
+        "readers_count": 253,
+        "score": 65.8,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Rajeev ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 11308,
+          "username": "Rockey_Prabhakaran",
+          "name": "Prabhakaran K",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11620,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/19",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 223364,
+        "name": "Prabhakaran K",
+        "username": "Rockey_Prabhakaran",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png",
+        "created_at": "2022-07-31T05:31:30.205Z",
+        "cooked": "<p>My doubt is that,</p>\n<p>How we take the value <strong>sqrt of (0.25/100)</strong>?</p>\n<p>Thanks &amp; Regards,<br>\nPrabhakaran K</p>",
+        "post_number": 20,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-31T05:31:30.205Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 250,
+        "readers_count": 249,
+        "score": 55.0,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Prabhakaran K",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11308,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/20",
+        "can_assign": false,
+        "user_cakedate": "2022-01-10",
+        "user_birthdate": "1904-12-15",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 223402,
+        "name": "Rajeev ",
+        "username": "Rajeev_kumar_bhagat",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+        "created_at": "2022-07-31T06:36:28.724Z",
+        "cooked": "<p>Simply divide 0.25/100 =0.0025 then take square root of 0.0025 ie.0.05<br>\nHope this helps…</p>\n<p>Thanks</p>",
+        "post_number": 21,
+        "post_type": 1,
+        "posts_count": 40,
+        "updated_at": "2022-07-31T06:36:28.724Z",
+        "reply_count": 1,
+        "reply_to_post_number": 20,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 249,
+        "readers_count": 248,
+        "score": 69.8,
+        "yours": false,
+        "topic_id": 58616,
+        "topic_slug": "doubt-in-aq-11-6-q1-2",
+        "display_username": "Rajeev ",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 11308,
+          "username": "Rockey_Prabhakaran",
+          "name": "Prabhakaran K",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 11620,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-aq-11-6-q1-2/58616/21",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      219569,
+      219580,
+      219582,
+      219584,
+      219587,
+      219590,
+      219597,
+      219708,
+      219761,
+      219972,
+      219995,
+      220093,
+      221713,
+      221772,
+      222077,
+      222124,
+      223054,
+      223233,
+      223364,
+      223402,
+      223488,
+      223578,
+      226991,
+      226994,
+      227043,
+      227305,
+      227417,
+      227525,
+      318047,
+      318063,
+      366916,
+      367039,
+      412344,
+      412954,
+      518155,
+      708787,
+      708795,
+      708838,
+      708937,
+      708962
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      1512
+    ],
+    [
+      9,
+      1511
+    ],
+    [
+      13,
+      1507
+    ],
+    [
+      15,
+      1506
+    ],
+    [
+      17,
+      1504
+    ],
+    [
+      19,
+      1503
+    ],
+    [
+      23,
+      1498
+    ],
+    [
+      26,
+      1497
+    ],
+    [
+      29,
+      1241
+    ],
+    [
+      31,
+      1114
+    ],
+    [
+      33,
+      997
+    ],
+    [
+      34,
+      995
+    ],
+    [
+      35,
+      747
+    ],
+    [
+      36,
+      271
+    ]
+  ],
+  "tags": [
+    {
+      "id": 27,
+      "name": "activity-question",
+      "slug": "activity-question"
+    },
+    {
+      "id": 13,
+      "name": "week-11",
+      "slug": "week-11"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in AQ 11.6 Q1,2",
+  "id": 58616,
+  "title": "Doubt in AQ 11.6 Q1,2",
+  "posts_count": 40,
+  "created_at": "2022-07-22T11:47:40.983Z",
+  "views": 729,
+  "reply_count": 36,
+  "like_count": 36,
+  "last_posted_at": "2025-12-14T12:56:30.778Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-aq-11-6-q1-2",
+  "category_id": 24,
+  "word_count": 1440,
+  "deleted_at": null,
+  "user_id": 6234,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_472x1024.jpeg",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_58616",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 42,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 20,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1080,
+      "height": 2340,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a.jpeg"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 472,
+      "height": 1024,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/5/8/581e29ec586ef66ad051a67bc4cb360a4953039a_2_472x1024.jpeg"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": null,
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 220093,
+      "username": "Nikita",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+      "created_at": "2022-07-23T12:14:33.258Z",
+      "cooked": "<p><span class=\"math\">H_0: p = 0.5</span><br>\n<span class=\"math\">H_0: p &gt; 0.5</span></p>\n<p>Take test statistic, <span class=\"math\">T= \\overline{X}</span><br>\nTest: Reject <span class=\"math\">H_0</span> if <span class=\"math\">T&gt;c</span>.</p>\n<p><span class=\"math\">0.05 = </span> <span class=\"math\">P(\\overline{X}&gt; c \\mid p=0.5)</span><br>\n<span class=\"math\">~~~~~~~~= P(Z&gt;((c-0.5)/\\sqrt{0.25/100}))</span><br>\n<span class=\"math\">~~~~~~~~= P(Z&gt;(c-0.5)/0.05) </span><br>\n<span class=\"math\">~~~~~~~~= 1-F_Z((c-0.5)/0.05) </span></p>\n<p><span class=\"math\">\\implies0.95= F_Z((c-0.5)/0.05) </span><br>\n<span class=\"math\">\\implies1.64= \\dfrac{(c-0.5)}{0.05} </span></p>\n<p><span class=\"math\">\\implies c= 1.64 \\times 0.05 +0.5= 0.582&gt; T</span>.</p>\n<p>Therefore, accept <span class=\"math\">H_0</span>. The answer is no.</p>\n<p>Hope it is clear.</p>",
+      "post_number": 12,
+      "topic_id": 58616,
+      "url": "/t/doubt-in-aq-11-6-q1-2/58616/12",
+      "accepter_username": "21f200858_MananT"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 6234,
+        "username": "21f200858_MananT",
+        "name": "Manan Tilwani",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png",
+        "post_count": 8,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 2
+      },
+      {
+        "id": 11620,
+        "username": "Rajeev_kumar_bhagat",
+        "name": "Rajeev ",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/r/df705f/{size}.png",
+        "post_count": 5,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 11308,
+        "username": "Rockey_Prabhakaran",
+        "name": "Prabhakaran K",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rockey_prabhakaran/{size}/16186_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8140,
+        "username": "21f3002073",
+        "name": "Atul_Goswami",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3002073/{size}/38453_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8445,
+        "username": "Prajakta",
+        "name": "Prajakta Chinavalkar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prajakta/{size}/110280_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 25,
+        "username": "Nikita",
+        "name": "Nikita Kumari",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+        "post_count": 2,
+        "primary_group_name": "course_support",
+        "flair_name": "course_support",
+        "flair_url": "scale-balanced",
+        "flair_color": "1affc6",
+        "flair_bg_color": "0040ff",
+        "flair_group_id": 41,
+        "trust_level": 4
+      },
+      {
+        "id": 3102,
+        "username": "Ritvik",
+        "name": "Ritvik",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ritvik/{size}/973_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22453,
+        "username": "23f2003685",
+        "name": "Uma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2003685/{size}/146055_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22851,
+        "username": "23f2004661",
+        "name": "Tarang",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22224,
+        "username": "Sagan",
+        "name": "Sagandeep Kaur",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sagan/{size}/146753_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8527,
+        "username": "22f1000155",
+        "name": "Kirthi Kamath",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f1000155/{size}/14408_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 30681,
+        "username": "24ds2000065",
+        "name": "Arjun Pukale",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24ds2000065/{size}/66780_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 11996,
+        "username": "IITMNA",
+        "name": "Nachiket Athavale",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/iitmna/{size}/40024_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 16029,
+        "username": "aradhana",
+        "name": "Aradhana",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 31125,
+        "username": "MursleenK",
+        "name": "Mursleen Khan",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8402,
+        "username": "21f3001360",
+        "name": "Nupur Sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001360/{size}/12443_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 18128,
+        "username": "22f2001714",
+        "name": "Dibya Ranjan Sethi",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001714/{size}/68031_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 8494,
+        "username": "21f3001661",
+        "name": "Alex Joseph",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001661/{size}/13932_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 16603,
+        "username": "23ds1000045",
+        "name": "SUKANYA S",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23ds1000045/{size}/59444_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 7689,
+        "username": "21f2000766",
+        "name": "Kanishka Sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000766/{size}/792_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 6234,
+      "username": "21f200858_MananT",
+      "name": "Manan Tilwani",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f200858_manant/{size}/1103_2.png"
+    },
+    "last_poster": {
+      "id": 22851,
+      "username": "23f2004661",
+      "name": "Tarang",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+    },
+    "links": [
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/activity-question-10-7-q2/21039/4",
+        "title": "Activity Question 10.7 Q2",
+        "internal": true,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 114,
+        "user_id": 8140,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      },
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/p-value/59977/2",
+        "title": "P-value",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 32,
+        "user_id": 7689,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      },
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/p-value-problems/59978/3",
+        "title": "P value ( problems)",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 17,
+        "user_id": 7689,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      },
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/can-somebody-please-help-me-with-aq-11-6-q3/60412/2",
+        "title": "Can somebody please help me with AQ 11.6 Q3?",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 10,
+        "user_id": 18128,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      },
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/could-somebody-please-tell-how-to-solve-aq11-6-q1/60414/2",
+        "title": "Could somebody please tell how to solve AQ11.6 Q1",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 9,
+        "user_id": 7689,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      },
+      {
+        "url": "https://www.statskingdom.com/z_table.html",
+        "title": "Z table - with chart",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 5,
+        "user_id": 16603,
+        "domain": "www.statskingdom.com",
+        "root_domain": "statskingdom.com"
+      },
+      {
+        "url": "https://discourse.onlinedegree.iitm.ac.in/t/aq11-6-qestion-1-2/193438",
+        "title": "AQ11.6 Qestion 1&2",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 1,
+        "user_id": 17500,
+        "domain": "discourse.onlinedegree.iitm.ac.in",
+        "root_domain": "iitm.ac.in"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

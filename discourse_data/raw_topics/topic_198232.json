@@ -1,0 +1,1269 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 736778,
+        "name": "ginger garlic paste",
+        "username": "onu",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png",
+        "created_at": "2026-03-10T10:30:31.777Z",
+        "cooked": "<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f.png\" data-download-href=\"/uploads/short-url/wZwB45ZdInOXruqc7YK6COW7zS7.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f_2_685x500.png\" alt=\"image\" data-base62-sha1=\"wZwB45ZdInOXruqc7YK6COW7zS7\" width=\"685\" height=\"500\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f_2_685x500.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f.png 2x\" data-dominant-color=\"F2F2F4\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1014×740 83.7 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\nHere is my interpretation/understanding of the concept:</p>\n<ol>\n<li>A bernoulli random variable (let’s call it X), represents an event whose outcomes can only be success or failure.<br>\nSince X is an RV, it’s mapped to R, ie let us define Success=1 and failure =0<br>\nThen let P(X=success ie X=1) be p</li>\n</ol>\n<p>and P(X=failure)=1-p</p>\n<p>In the above screen shot, why is X able to take values before 0, between 1 and 0 and after 1?<br>\nIf X by definition, is a Bernoulli Random var, then it should only be able to take 2 values ie 1 and 0</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-03-10T10:30:31.777Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 29,
+        "readers_count": 28,
+        "score": 5.8,
+        "yours": false,
+        "topic_id": 198232,
+        "topic_slug": "stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var",
+        "display_username": "ginger garlic paste",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 45245,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var/198232/1",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 736782,
+        "name": "Lalitha A R",
+        "username": "24f2006078",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006078/{size}/118978_2.png",
+        "created_at": "2026-03-10T10:35:44.257Z",
+        "cooked": "<p>[ I realized it doesn’t serve as a good explanation, someone may explain it better ]</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-03-10T10:41:35.071Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 25,
+        "readers_count": 24,
+        "score": 25.0,
+        "yours": false,
+        "topic_id": 198232,
+        "topic_slug": "stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var",
+        "display_username": "Lalitha A R",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 5,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 35905,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var/198232/2",
+        "can_assign": false,
+        "user_cakedate": "2024-09-21",
+        "user_birthdate": "1904-12-30",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 736787,
+        "name": "ginger garlic paste",
+        "username": "onu",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png",
+        "created_at": "2026-03-10T10:40:12.122Z",
+        "cooked": "<p>Okay I understood the explanation.<br>\nBut all in all, according to me, it doesn’t <em>make sense</em> to describe a Bernoulli trial using a CDF.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-03-10T10:42:28.271Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 4.8,
+        "yours": false,
+        "topic_id": 198232,
+        "topic_slug": "stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var",
+        "display_username": "ginger garlic paste",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 35905,
+          "username": "24f2006078",
+          "name": "Lalitha A R",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006078/{size}/118978_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 45245,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var/198232/3",
+        "can_assign": false,
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 736791,
+        "name": "Srinidhi O K",
+        "username": "25f2009038",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2009038/{size}/148476_2.png",
+        "created_at": "2026-03-10T10:45:38.328Z",
+        "cooked": "<p>Bernoulli random variable can only take either 0 for failure (or) 1 for success as its value for a experiment. Therefore it is a <strong>discrete</strong> random variable, and not continuous random variable.</p>\n<p><span class=\"math\">CDF</span>  (or)  <span class=\"math\">F(a)</span> is just cumulative probability of a random variable X until the point a, that is,<br>\n<span class=\"math\">F(a) = P(X&lt;=a)</span>.</p>\n<p>Hence, we are just using CDF to check the cumulative probability of this simple discrete random variable, that is, Bernoulli random variable.</p>\n<p>But CDF will show its true power when we use it with continuous random variable.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-03-10T10:45:38.328Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 54.8,
+        "yours": false,
+        "topic_id": 198232,
+        "topic_slug": "stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var",
+        "display_username": "Srinidhi O K",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 3,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 52387,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var/198232/4",
+        "can_assign": false,
+        "user_cakedate": "2025-09-19",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 3
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 3,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 736792,
+        "name": "ginger garlic paste",
+        "username": "onu",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png",
+        "created_at": "2026-03-10T10:48:06.403Z",
+        "cooked": "<p>Thanks!<br>\nI guess they were just applying it on a Bernoulli trial for example’s sake! (not necessarily because it’s an intuitive thing to do)</p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 5,
+        "updated_at": "2026-03-10T10:48:06.403Z",
+        "reply_count": 0,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 22,
+        "readers_count": 21,
+        "score": 19.4,
+        "yours": false,
+        "topic_id": 198232,
+        "topic_slug": "stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var",
+        "display_username": "ginger garlic paste",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 52387,
+          "username": "25f2009038",
+          "name": "Srinidhi O K",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2009038/{size}/148476_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 45245,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var/198232/5",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      736778,
+      736782,
+      736787,
+      736791,
+      736792
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      185
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 365,
+      "name": "term1-2026",
+      "slug": "term1-2026"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Stats2, w4: Unable to understand CDF of Bernoulli random var",
+  "id": 198232,
+  "title": "Stats2, w4: Unable to understand CDF of Bernoulli random var",
+  "posts_count": 5,
+  "created_at": "2026-03-10T10:30:31.586Z",
+  "views": 29,
+  "reply_count": 2,
+  "like_count": 5,
+  "last_posted_at": "2026-03-10T10:48:06.403Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var",
+  "category_id": 24,
+  "word_count": 272,
+  "deleted_at": null,
+  "user_id": 45245,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_198232",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 5,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1014,
+      "height": 740,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/e/7/e73a048265390fcf7bbe1f210142f804d088bd4f.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Activity 4.3, Q1",
+      "id": 65978,
+      "title": "Activity 4.3, Q1",
+      "slug": "activity-4-3-q1",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/9/191c8f5a9cc34a9ce7208ed312d68d532e43f185_2_553x1024.jpeg",
+      "created_at": "2022-09-27T11:19:49.857Z",
+      "last_posted_at": "2022-10-01T11:02:15.541Z",
+      "bumped": true,
+      "bumped_at": "2022-10-01T11:02:15.541Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 31,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 14663,
+            "username": "22ds3000116",
+            "name": "Prateeksha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22ds3000116/{size}/13064_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6541,
+            "username": "21f2000997",
+            "name": "Pawan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000997/{size}/136_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Confusion on why P(X = x) is zero for continuous random variable",
+      "id": 138716,
+      "title": "Confusion on why P(X = x) is zero for continuous random variable",
+      "slug": "confusion-on-why-p-x-x-is-zero-for-continuous-random-variable",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2024-07-06T09:29:59.211Z",
+      "last_posted_at": "2024-07-06T10:30:16.008Z",
+      "bumped": true,
+      "bumped_at": "2024-07-06T10:30:16.008Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 17,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 30139,
+            "username": "24f1002643",
+            "name": "Samar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002643/{size}/151019_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 19426,
+            "username": "23f1000917",
+            "name": "Person",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/58956e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Doubt in CDF property",
+      "id": 198254,
+      "title": "Doubt in CDF property",
+      "slug": "doubt-in-cdf-property",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/7/4/744fb5eb6d970bea0600be65bcee9a079856ada9.png",
+      "created_at": "2026-03-10T14:44:57.806Z",
+      "last_posted_at": "2026-03-11T09:12:05.142Z",
+      "bumped": true,
+      "bumped_at": "2026-03-11T09:12:05.142Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 365,
+          "name": "term1-2026",
+          "slug": "term1-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 41,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 45245,
+            "username": "onu",
+            "name": "ginger garlic paste",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 52387,
+            "username": "25f2009038",
+            "name": "Srinidhi O K",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2009038/{size}/148476_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 22851,
+            "username": "23f2004661",
+            "name": "Tarang",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 24605,
+            "username": "23f3002782",
+            "name": "Agrim Srivastava",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3002782/{size}/108844_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Aq. 4.2 qn. 1",
+      "id": 107102,
+      "title": "Aq. 4.2 qn. 1",
+      "slug": "aq-4-2-qn-1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/5/d5eb6c67adca823e61ccc0a7c5b029f9ff474113.jpeg",
+      "created_at": "2023-10-20T01:20:59.632Z",
+      "last_posted_at": "2023-10-20T12:41:21.344Z",
+      "bumped": true,
+      "bumped_at": "2023-10-20T12:41:21.344Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 24,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 16373,
+            "username": "22f3002929",
+            "name": "Ganesh Eswar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3002929/{size}/88457_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 8189,
+            "username": "gNIKHIL",
+            "name": "🖥",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/gnikhil/{size}/96971_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Aq 4.2 q2",
+      "id": 19821,
+      "title": "Aq 4.2 q2",
+      "slug": "aq-4-2-q2",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2021-10-29T12:26:49.752Z",
+      "last_posted_at": "2022-06-01T08:10:34.237Z",
+      "bumped": true,
+      "bumped_at": "2022-06-01T08:10:34.237Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 102,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 423,
+            "username": "Poorneshrajeevamu",
+            "name": "U Poornesh Rajeevamu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/poorneshrajeevamu/{size}/647_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 31,
+            "username": "Nitin_Jha",
+            "name": "Nitin Kumar Jha",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nitin_jha/{size}/680_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8967,
+            "username": "21f3001501",
+            "name": "Shabnam Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001501/{size}/13822_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 12250,
+            "username": "Yash_Kavaiya",
+            "name": "KAVAIYA YASHKUMAR AMRUTLAL",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/yash_kavaiya/{size}/60168_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 736791,
+      "username": "25f2009038",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2009038/{size}/148476_2.png",
+      "created_at": "2026-03-10T10:45:38.328Z",
+      "cooked": "<p>Bernoulli random variable can only take either 0 for failure (or) 1 for success as its value for a experiment. Therefore it is a <strong>discrete</strong> random variable, and not continuous random variable.</p>\n<p><span class=\"math\">CDF</span>  (or)  <span class=\"math\">F(a)</span> is just cumulative probability of a random variable X until the point a, that is,<br>\n<span class=\"math\">F(a) = P(X&lt;=a)</span>.</p>\n<p>Hence, we are just using CDF to check the cumulative probability of this simple discrete random variable, that is, Bernoulli random variable.</p>\n<p>But CDF will show its true power when we use it with continuous random variable.</p>",
+      "post_number": 4,
+      "topic_id": 198232,
+      "url": "/t/stats2-w4-unable-to-understand-cdf-of-bernoulli-random-var/198232/4",
+      "accepter_username": "onu"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 45245,
+        "username": "onu",
+        "name": "ginger garlic paste",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 52387,
+        "username": "25f2009038",
+        "name": "Srinidhi O K",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2009038/{size}/148476_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 35905,
+        "username": "24f2006078",
+        "name": "Lalitha A R",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2006078/{size}/118978_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 45245,
+      "username": "onu",
+      "name": "ginger garlic paste",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png"
+    },
+    "last_poster": {
+      "id": 45245,
+      "username": "onu",
+      "name": "ginger garlic paste",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/onu/{size}/158139_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

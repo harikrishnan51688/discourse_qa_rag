@@ -1,0 +1,1175 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 430868,
+        "name": "MADHAV SHARMA",
+        "username": "23f3004142",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004142/{size}/68083_2.png",
+        "created_at": "2024-02-09T17:03:49.164Z",
+        "cooked": "<h2><a name=\"p-430868-my-doubt-is-activity-14-1-st-question-how-did-they-took-conditional-probability-there-2-how-to-identify-the-distribution-there-as-its-not-clear-of-1st-question-actually-the-entire-activity-is-critical-1\" class=\"anchor\" href=\"#p-430868-my-doubt-is-activity-14-1-st-question-how-did-they-took-conditional-probability-there-2-how-to-identify-the-distribution-there-as-its-not-clear-of-1st-question-actually-the-entire-activity-is-critical-1\" aria-label=\"Heading link\"></a>My doubt is: Activity 1.4 (1 st question how did they took conditional probability there?<br>\n2. How to identify the distribution there as it,s not clear of 1st question)<br>\nActually the entire activity is critical</h2>\n<p>I had watched several times the video even solved question related to binomial and Poisson distribution,but this question is something vague.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-02-09T17:03:49.164Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 41,
+        "readers_count": 40,
+        "score": 8.2,
+        "yours": false,
+        "topic_id": 118773,
+        "topic_slug": "activity-1-4",
+        "display_username": "MADHAV SHARMA",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25307,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/activity-1-4/118773/1",
+        "can_assign": false,
+        "user_cakedate": "2024-01-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 430875,
+        "name": "MADHAV SHARMA",
+        "username": "23f3004142",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004142/{size}/68083_2.png",
+        "created_at": "2024-02-09T17:16:15.390Z",
+        "cooked": "<p>Please help me with 1 to 3 only rest i had been able to solve.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-02-09T17:16:15.390Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 7.4,
+        "yours": false,
+        "topic_id": 118773,
+        "topic_slug": "activity-1-4",
+        "display_username": "MADHAV SHARMA",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25307,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/activity-1-4/118773/2",
+        "can_assign": false,
+        "user_cakedate": "2024-01-19",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 430900,
+        "name": "Aradhana",
+        "username": "aradhana",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+        "created_at": "2024-02-09T20:47:29.650Z",
+        "cooked": "<p>I think one good approach is to understand the problem as a general real-world scenario and then translate it into the language of probability and statistics.</p>\n<p>Let’s go through the problem step by step.</p>\n<blockquote>\n<p>The number of customers arriving at a shopping center in a one-hour interval is <span class=\"math\">N \\sim</span> Poisson <span class=\"math\">(20)</span>.</p>\n</blockquote>\n<p>We know that the Poisson Distribution is used to model the number of occurrences of some event over a specific interval.</p>\n<p>In <span class=\"math\">N \\sim</span> Poisson(<span class=\"math\">\\lambda</span>)</p>\n<ul>\n<li>\n<p><span class=\"math\">N</span> is a random variable that represents the number of occurrences of the event in the interval.</p>\n<p>We know from the problem already that in <span class=\"math\">N \\sim</span> Poisson <span class=\"math\">(20)</span>, <span class=\"math\">N</span> represents the number of customers visiting the shopping center in a one hour interval.</p>\n</li>\n<li>\n<p>The parameter <span class=\"math\">\\lambda</span> in <span class=\"math\">N \\sim</span> Poisson(<span class=\"math\">\\lambda</span>) is used to represent the <em>average number of occurrences</em> of the event the distribution is modeling.</p>\n<p>Therefore, <span class=\"math\">N \\sim</span> Poisson <span class=\"math\">(20)</span> also tells us that on average, <span class=\"math\">20</span> customers visit the shopping center in a one-hour interval.</p>\n</li>\n<li>\n<p>The range of a Poisson random variable is always <span class=\"math\">\\{0,1,2,...,\\infty\\}</span>.</p>\n<p>If we look at our problem, we can say that the minimum number of customers that can visit the shopping center is <span class=\"math\">0</span> and the maximum number of customers that can visit the shopping center is taken to be <span class=\"math\">\\infty</span> by convention because we cannot define an upper limit for an event like this.</p>\n</li>\n</ul>\n<p>Next part of the problem given:</p>\n<blockquote>\n<p>Assume that the probability of customer making a purchase is <span class=\"math\">0.4</span>, and that choice of purchase of customers is independent. Let <span class=\"math\">X</span> be the number of customers who are making a purchase.</p>\n</blockquote>\n<ul>\n<li>Here, notice that we are given the probability of a customer making a purchase. This is a Bernoulli trial.</li>\n<li>A Bernoulli trial is a random experiment with exactly two possible outcomes, “success” and “failure”. In our case, the success is a customer making a purchase and the failure is a customer not making a purchase. The probability of success is <span class=\"math\">p</span> and the probability of failure is <span class=\"math\">1-p</span>.</li>\n<li>The number of successes in a fixed number of Bernoulli trials has a Binomial distribution.</li>\n<li>The Binomial distribution is used to model the number of successes in a fixed number of Bernoulli trials, and the range for a Binomial random variable is <span class=\"math\">\\{0,1,2,...,n\\}</span> where <span class=\"math\">n</span> is the total number of trials.</li>\n<li>Here, we already have <span class=\"math\">N</span> as the total number of customers visiting in an hour. Of those <span class=\"math\">N</span> customers, we are now defining <span class=\"math\">X</span> as the number of customers who make a purchase. We are given that the probability of a customer making a purchase is <span class=\"math\">0.4</span>, and so <span class=\"math\">X \\sim</span> Binomial(<span class=\"math\">N, p=0.4</span>).</li>\n</ul>\n<p>It is crucial to remember the criteria and parameters for core distributions that we always work with so that given any problem, we can identify the distribution and its parameters.</p>\n<p>Using this information, I would like you to try and solve the problem.</p>\n<p>First answer this: What is the conditional distribution  <span class=\"math\">X|N=n</span> really?</p>\n<p>If you get stuck, I will be happy to help you out.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-02-10T13:58:21.983Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 21.6,
+        "yours": false,
+        "topic_id": 118773,
+        "topic_slug": "activity-1-4",
+        "display_username": "Aradhana",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16029,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/activity-1-4/118773/3",
+        "can_assign": false,
+        "user_cakedate": "2023-01-25",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 431082,
+        "name": "MADHAV SHARMA",
+        "username": "23f3004142",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004142/{size}/68083_2.png",
+        "created_at": "2024-02-10T10:01:42.581Z",
+        "cooked": "<p>Mam I would like to THANKYOU FOR YOUR Effort .Now I understood how One should approach and understand a problem .You made it crystal clear.Love from the bottom of my Heart☺️</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-02-10T10:01:42.581Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 24,
+        "readers_count": 23,
+        "score": 19.8,
+        "yours": false,
+        "topic_id": 118773,
+        "topic_slug": "activity-1-4",
+        "display_username": "MADHAV SHARMA",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 25307,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/activity-1-4/118773/4",
+        "can_assign": false,
+        "user_cakedate": "2024-01-19",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      430868,
+      430875,
+      430900,
+      431082
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      945
+    ],
+    [
+      3,
+      944
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 27,
+      "name": "activity-question",
+      "slug": "activity-question"
+    },
+    {
+      "id": 3,
+      "name": "week-1",
+      "slug": "week-1"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Activity 1.4",
+  "id": 118773,
+  "title": "Activity 1.4",
+  "posts_count": 4,
+  "created_at": "2024-02-09T17:03:48.976Z",
+  "views": 59,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2024-02-10T10:01:42.581Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "activity-1-4",
+  "category_id": 24,
+  "word_count": 631,
+  "deleted_at": null,
+  "user_id": 25307,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_118773",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Poisson distribution",
+      "id": 89773,
+      "title": "Poisson distribution",
+      "slug": "poisson-distribution",
+      "posts_count": 5,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2023-06-11T06:12:23.873Z",
+      "last_posted_at": "2023-06-14T03:41:49.873Z",
+      "bumped": true,
+      "bumped_at": "2023-06-14T03:41:49.873Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 19,
+          "name": "stats-2",
+          "slug": "stats-2"
+        },
+        {
+          "id": 100,
+          "name": "practice-material",
+          "slug": "practice-material"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 64,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 12899,
+            "username": "BalaM17",
+            "name": "Balasubramaniam",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/balam17/{size}/13869_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 16029,
+            "username": "aradhana",
+            "name": "Aradhana",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6616,
+            "username": "aaruni-kale",
+            "name": "‎ Aaruni Kale",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aaruni-kale/{size}/53900_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 769,
+            "username": "vikash",
+            "name": "Vikash Ram Mahuri",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/vikash/{size}/165852_2.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3230,
+            "username": "shriaviator",
+            "name": "Srinivas Chilukuri",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/59ef9b/{size}.png",
+            "flair_name": "Community-TA",
+            "flair_url": "handshake-angle",
+            "flair_bg_color": "717BF7",
+            "flair_color": "6BEE3D",
+            "flair_group_id": 89,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week 1, Activity 1.4, Question 4",
+      "id": 37116,
+      "title": "Week 1, Activity 1.4, Question 4",
+      "slug": "week-1-activity-1-4-question-4",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/0/a/0a5acea550e38e47e42b1daf8a2cf0673ef8bf51_2_1024x740.jpeg",
+      "created_at": "2022-03-03T04:02:15.243Z",
+      "last_posted_at": "2022-03-03T04:08:26.110Z",
+      "bumped": true,
+      "bumped_at": "2022-03-03T04:08:26.110Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 8,
+      "views": 93,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6718,
+            "username": "21f2001313",
+            "name": "Shrabana Basu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2001313/{size}/433_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7367,
+            "username": "21f2000399",
+            "name": "Anubhuti Priya",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000399/{size}/12612_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Practise Question- Stats 2 Week 01",
+      "id": 51930,
+      "title": "Practise Question- Stats 2 Week 01",
+      "slug": "practise-question-stats-2-week-01",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2022-06-04T02:44:00.065Z",
+      "last_posted_at": "2022-06-04T02:44:00.262Z",
+      "bumped": true,
+      "bumped_at": "2022-06-04T02:44:00.262Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 32,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 8999,
+            "username": "21f3001950",
+            "name": "Siddhant Jadhav",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/3ec8ea/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Activity question - Week 1 - poisson and binomial",
+      "id": 136927,
+      "title": "Activity question - Week 1 - poisson and binomial",
+      "slug": "activity-question-week-1-poisson-and-binomial",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/0/e/0ee2a69cf9e22eb26909cc49a9e4ac387aafe3cc.jpeg",
+      "created_at": "2024-06-27T08:55:25.593Z",
+      "last_posted_at": "2024-06-27T13:49:10.802Z",
+      "bumped": true,
+      "bumped_at": "2024-06-27T13:49:10.802Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        },
+        {
+          "id": 3,
+          "name": "week-1",
+          "slug": "week-1"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 30,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 12802,
+            "username": "22f2000553",
+            "name": "Pyari Kumaran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2000553/{size}/13064_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 30943,
+            "username": "24f1002751",
+            "name": "Srinivasan Rengasamy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f1002751/{size}/66790_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Stats2-AQ1.4-Q4",
+      "id": 144884,
+      "title": "Stats2-AQ1.4-Q4",
+      "slug": "stats2-aq1-4-q4",
+      "posts_count": 9,
+      "reply_count": 5,
+      "highest_post_number": 9,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/6/a/6a37832df2c300c22014a4cc3f5257c7f53486fd_2_1024x526.png",
+      "created_at": "2024-09-04T06:56:18.517Z",
+      "last_posted_at": "2024-09-06T14:38:52.800Z",
+      "bumped": true,
+      "bumped_at": "2024-09-06T14:49:33.344Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 66,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25608,
+            "username": "23f3004014",
+            "name": "Prasad (Chopperla Venkata Satya Prasada Babu)",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004014/{size}/77325_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 28025,
+            "username": "manoranjan",
+            "name": "Manoranjan Rout",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manoranjan/{size}/66985_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 16223,
+            "username": "22f3001166",
+            "name": "Dalyodh Singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f3001166/{size}/142932_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15651,
+            "username": "Jivraj",
+            "name": "Jivraj Singh Shekhawat",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/jivraj/{size}/135985_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 430900,
+      "username": "aradhana",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+      "created_at": "2024-02-09T20:47:29.650Z",
+      "cooked": "<p>I think one good approach is to understand the problem as a general real-world scenario and then translate it into the language of probability and statistics.</p>\n<p>Let’s go through the problem step by step.</p>\n<blockquote>\n<p>The number of customers arriving at a shopping center in a one-hour interval is <span class=\"math\">N \\sim</span> Poisson <span class=\"math\">(20)</span>.</p>\n</blockquote>\n<p>We know that the Poisson Distribution is used to model the number of occurrences of some event over a specific interval.</p>\n<p>In <span class=\"math\">N \\sim</span> Poisson(<span class=\"math\">\\lambda</span>)</p>\n<ul>\n<li>\n<p><span class=\"math\">N</span> is a random variable that represents the number of occurrences of the event in the interval.</p>\n<p>We know from the problem already that in <span class=\"math\">N \\sim</span> Poisson <span class=\"math\">(20)</span>, <span class=\"math\">N</span> represents the number of customers visiting the shopping center in a one hour interval.</p>\n</li>\n<li>\n<p>The parameter <span class=\"math\">\\lambda</span> in <span class=\"math\">N \\sim</span> Poisson(<span class=\"math\">\\lambda</span>) is used to represent the <em>average number of occurrences</em> of the event the distribution is modeling.</p>\n<p>Therefore, <span class=\"math\">N \\sim</span> Poisson <span class=\"math\">(20)</span> also tells us that on average, <span class=\"math\">20</span> customers visit the shopping center in a one-hour interval.</p>\n</li>\n<li>\n<p>The range of a Poisson random variable is always <span class=\"math\">\\{0,1,2,...,\\infty\\}</span>.</p>\n<p>If we look at our problem, we can say that the minimum number of customers that can visit the shopping center is <span class=\"math\">0</span> and the maximum number of customers that can visit the shopping center is taken to be <span class=\"math\">\\infty</span> by convention because we cannot define an upper limit for an event like this.</p>\n</li>\n</ul>\n<p>Next part of the problem given:</p>\n<blockquote>\n<p>Assume that the probability of customer making a purchase is <span class=\"math\">0.4</span>, and that choice of purchase of customers is independent. Let <span class=\"math\">X</span> be the number of customers who are making a purchase.</p>\n</blockquote>\n<ul>\n<li>Here, notice that we are given the probability of a customer making a purchase. This is a Bernoulli trial.</li>\n<li>A Bernoulli trial is a random experiment with exactly two possible outcomes, “success” and “failure”. In our case, the success is a customer making a purchase and the failure is a customer not making a purchase. The probability of success is <span class=\"math\">p</span> and the probability of failure is <span class=\"math\">1-p</span>.</li>\n<li>The number of successes in a fixed number of Bernoulli trials has a Binomial distribution.</li>\n<li>The Binomial distribution is used to model the number of successes in a fixed number of Bernoulli trials, and the range for a Binomial random variable is <span class=\"math\">\\{0,1,2,...,n\\}</span> where <span class=\"math\">n</span> is the total number of trials.</li>\n<li>Here, we already have <span class=\"math\">N</span> as the total number of customers visiting in an hour. Of those <span class=\"math\">N</span> customers, we are now defining <span class=\"math\">X</span> as the number of customers who make a purchase. We are given that the probability of a customer making a purchase is <span class=\"math\">0.4</span>, and so <span class=\"math\">X \\sim</span> Binomial(<span class=\"math\">N, p=0.4</span>).</li>\n</ul>\n<p>It is crucial to remember the criteria and parameters for core distributions that we always work with so that given any problem, we can identify the distribution and its parameters.</p>\n<p>Using this information, I would like you to try and solve the problem.</p>\n<p>First answer this: What is the conditional distribution  <span class=\"math\">X|N=n</span> really?</p>\n<p>If you get stuck, I will be happy to help you out.</p>",
+      "post_number": 3,
+      "topic_id": 118773,
+      "url": "/t/activity-1-4/118773/3",
+      "accepter_username": "23f3004142"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 25307,
+        "username": "23f3004142",
+        "name": "MADHAV SHARMA",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004142/{size}/68083_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 16029,
+        "username": "aradhana",
+        "name": "Aradhana",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/a/2bfe46/{size}.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 25307,
+      "username": "23f3004142",
+      "name": "MADHAV SHARMA",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004142/{size}/68083_2.png"
+    },
+    "last_poster": {
+      "id": 25307,
+      "username": "23f3004142",
+      "name": "MADHAV SHARMA",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3004142/{size}/68083_2.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

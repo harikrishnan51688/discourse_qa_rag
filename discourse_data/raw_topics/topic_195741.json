@@ -1,0 +1,1591 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 719707,
+        "name": "Taniya",
+        "username": "25f2008992",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png",
+        "created_at": "2026-02-09T04:19:52.076Z",
+        "cooked": "<p>Can someone please provide the spreadsheet for statistics 2 TA session of previous term??</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T04:19:52.076Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 57,
+        "readers_count": 56,
+        "score": 36.4,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "Taniya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51298,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/1",
+        "can_assign": false,
+        "user_cakedate": "2025-09-17",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 719726,
+        "name": "-",
+        "username": "25f2001205",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001205/{size}/177985_2.png",
+        "created_at": "2026-02-09T05:12:54.072Z",
+        "cooked": "<p>TA sessions are not recorded, but you can watch instructor sessions from the previous term because they are recorded and easily available on YouTube.</p>\n<p>If you want to watch instructor session, then this link will be very helpful : <a href=\"https://www.youtube.com/watch?v=0f76kWM13Wg&amp;list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs\" rel=\"noopener nofollow ugc\">https://www.youtube.com/watch?v=0f76kWM13Wg&amp;list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs</a></p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T05:12:54.072Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 52,
+        "readers_count": 51,
+        "score": 30.4,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "-",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://www.youtube.com/watch?v=0f76kWM13Wg&list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs",
+            "internal": false,
+            "reflection": false,
+            "clicks": 6
+          }
+        ],
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 47966,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/2",
+        "can_assign": false,
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 719749,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2026-02-09T06:04:41.013Z",
+        "cooked": "<p>TA sessions are recorded if you want to access them then you need to do the following:</p>\n<p>(We do not have a full list of recordings of all the TA sessions from the previous term in a spreadsheet)</p>\n<ol>\n<li>\n<p>go to the calender page:<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/a/4/a4894fd132130173eac879f9194409127aee601b.png\" data-download-href=\"/uploads/short-url/ntyuE533KiQWrh4f1CtL5pNwdKj.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/4/a4894fd132130173eac879f9194409127aee601b_2_690x319.png\" alt=\"image\" data-base62-sha1=\"ntyuE533KiQWrh4f1CtL5pNwdKj\" width=\"690\" height=\"319\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/4/a4894fd132130173eac879f9194409127aee601b_2_690x319.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/4/a4894fd132130173eac879f9194409127aee601b_2_1035x478.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/a/4/a4894fd132130173eac879f9194409127aee601b_2_1380x638.png 2x\" data-dominant-color=\"F4F4F5\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1904×883 163 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n</li>\n<li>\n<p>make sure Stats2 is added, then let us say that i want to access the session recorded on 4th of dec then I will click there and will get something like this</p>\n</li>\n</ol>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/d/a/da3204944d92d914913e539288abed2bb45d4200.png\" data-download-href=\"/uploads/short-url/v8ffAkVz3E4JuxRpgOVsKZ03Pig.png?dl=1\" title=\"image\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/a/da3204944d92d914913e539288abed2bb45d4200_2_690x399.png\" alt=\"image\" data-base62-sha1=\"v8ffAkVz3E4JuxRpgOVsKZ03Pig\" width=\"690\" height=\"399\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/a/da3204944d92d914913e539288abed2bb45d4200_2_690x399.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/a/da3204944d92d914913e539288abed2bb45d4200_2_1035x598.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/d/a/da3204944d92d914913e539288abed2bb45d4200_2_1380x798.png 2x\" data-dominant-color=\"EBEEF3\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1487×860 139 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<ol start=\"3\">\n<li>click on the sessions by TAs and you will have your recording from there if you do not have the permission to watch the lecture then let us know in this thread itself</li>\n</ol>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T06:04:41.013Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 27.4,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 47966,
+          "username": "25f2001205",
+          "name": "-",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001205/{size}/177985_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/3",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 719753,
+        "name": "Taniya",
+        "username": "25f2008992",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png",
+        "created_at": "2026-02-09T06:09:38.927Z",
+        "cooked": "<p>Actually I have stats 2 this term so theres no videos available there. And I have heard from many people that live sessions are better than the videos in the course and they have scored s/a only by watching those session and solving the pa ,ga and pyq. So I thought it would be better if I start early.It will be really kind of u if u could provide the prev term spreadsheet link :).</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T06:09:38.927Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 11.2,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "Taniya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51298,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/4",
+        "can_assign": false,
+        "user_cakedate": "2025-09-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 719757,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2026-02-09T06:14:30.384Z",
+        "cooked": "<p>you can still access the stats 2 TA session recordings of the previous term even if you did not have it in the prev term. just follow the steps I mentioned above</p>\n<p>This is the playlist of the sessions by Instructors for the prev term: <a href=\"https://www.youtube.com/watch?v=0f76kWM13Wg&amp;list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs\" rel=\"noopener nofollow ugc\">https://www.youtube.com/watch?v=0f76kWM13Wg&amp;list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs</a></p>",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T06:14:56.887Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 26.4,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://www.youtube.com/watch?v=0f76kWM13Wg&list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs",
+            "internal": false,
+            "reflection": false,
+            "clicks": 5
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 51298,
+          "username": "25f2008992",
+          "name": "Taniya",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/5",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 719760,
+        "name": "Taniya",
+        "username": "25f2008992",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png",
+        "created_at": "2026-02-09T06:19:24.892Z",
+        "cooked": "<p>But its denying the access T-T</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/1/8/1840813c79cd83e09b0efc7bbcb46621433a04c8.png\" data-download-href=\"/uploads/short-url/3sxEVZY8xkiYkRycK8t146HhgHS.png?dl=1\" title=\"Dcv2fUHqw2\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/8/1840813c79cd83e09b0efc7bbcb46621433a04c8_2_690x388.png\" alt=\"Dcv2fUHqw2\" data-base62-sha1=\"3sxEVZY8xkiYkRycK8t146HhgHS\" width=\"690\" height=\"388\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/8/1840813c79cd83e09b0efc7bbcb46621433a04c8_2_690x388.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/8/1840813c79cd83e09b0efc7bbcb46621433a04c8_2_1035x582.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/8/1840813c79cd83e09b0efc7bbcb46621433a04c8_2_1380x776.png 2x\" data-dominant-color=\"262424\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">Dcv2fUHqw2</span><span class=\"informations\">1920×1080 294 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/4/a/4a3c703c98b28d828480d0a31aaf970fefb66923.png\" data-download-href=\"/uploads/short-url/aAIOW0aV8wy15KsDTjhguyvCaoH.png?dl=1\" title=\"chrome_WfQdfCvycZ\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/a/4a3c703c98b28d828480d0a31aaf970fefb66923_2_690x330.png\" alt=\"chrome_WfQdfCvycZ\" data-base62-sha1=\"aAIOW0aV8wy15KsDTjhguyvCaoH\" width=\"690\" height=\"330\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/a/4a3c703c98b28d828480d0a31aaf970fefb66923_2_690x330.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/a/4a3c703c98b28d828480d0a31aaf970fefb66923_2_1035x495.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/4/a/4a3c703c98b28d828480d0a31aaf970fefb66923_2_1380x660.png 2x\" data-dominant-color=\"FAFBFB\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">chrome_WfQdfCvycZ</span><span class=\"informations\">1920×919 48.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T06:19:24.892Z",
+        "reply_count": 1,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 32,
+        "readers_count": 31,
+        "score": 11.4,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "Taniya",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22851,
+          "username": "23f2004661",
+          "name": "Tarang",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 51298,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/6",
+        "can_assign": false,
+        "user_cakedate": "2025-09-17",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 719765,
+        "name": "Tarang",
+        "username": "23f2004661",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "created_at": "2026-02-09T06:31:00.952Z",
+        "cooked": "<p>you are trying it for the Math-II instructor session please try it for a stats2 TA session and let me know what happens</p>",
+        "post_number": 7,
+        "post_type": 1,
+        "posts_count": 7,
+        "updated_at": "2026-02-09T06:31:14.384Z",
+        "reply_count": 0,
+        "reply_to_post_number": 6,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 21.2,
+        "yours": false,
+        "topic_id": 195741,
+        "topic_slug": "statistic-2-ta-session-playlist",
+        "display_username": "Tarang",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 51298,
+          "username": "25f2008992",
+          "name": "Taniya",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22851,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/statistic-2-ta-session-playlist/195741/7",
+        "can_assign": false,
+        "user_cakedate": "2023-09-29",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      719707,
+      719726,
+      719749,
+      719753,
+      719757,
+      719760,
+      719765
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      214
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    },
+    {
+      "id": 245,
+      "name": "foundation-level",
+      "slug": "foundation-level"
+    },
+    {
+      "id": 364,
+      "name": "term3-2025",
+      "slug": "term3-2025"
+    },
+    {
+      "id": 44,
+      "name": "extra-resources",
+      "slug": "extra-resources"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Statistic 2 ta session playlist",
+  "id": 195741,
+  "title": "Statistic 2 ta session playlist",
+  "posts_count": 7,
+  "created_at": "2026-02-09T04:19:51.938Z",
+  "views": 111,
+  "reply_count": 5,
+  "like_count": 5,
+  "last_posted_at": "2026-02-09T06:31:00.952Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "statistic-2-ta-session-playlist",
+  "category_id": 24,
+  "word_count": 353,
+  "deleted_at": null,
+  "user_id": 51298,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_195741",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 7,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Previous term ta session",
+      "id": 135204,
+      "title": "Previous term ta session",
+      "slug": "previous-term-ta-session",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2024-06-17T12:35:17.379Z",
+      "last_posted_at": "2024-10-02T20:14:31.278Z",
+      "bumped": true,
+      "bumped_at": "2024-10-02T20:14:31.278Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 31,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 26485,
+            "username": "23f3003624",
+            "name": "23f3003624",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f3003624/{size}/123352_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 30734,
+            "username": "rawfiul",
+            "name": "Rahul",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/rawfiul/{size}/113280_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Regarding TS seesion access",
+      "id": 180305,
+      "title": "Regarding TS seesion access",
+      "slug": "regarding-ts-seesion-access",
+      "posts_count": 21,
+      "reply_count": 15,
+      "highest_post_number": 21,
+      "image_url": null,
+      "created_at": "2025-06-26T13:58:23.199Z",
+      "last_posted_at": "2025-07-05T02:00:00.885Z",
+      "bumped": true,
+      "bumped_at": "2025-07-05T02:00:00.885Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 115,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 46089,
+            "username": "25f1002455",
+            "name": "Neeru Goyal ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f1002455/{size}/121803_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 6131,
+            "username": "Prashant2",
+            "name": "Prashant Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant2/{size}/1329_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 39630,
+            "username": "24f3000936",
+            "name": "BHAVEN",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3000936/{size}/110916_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23318,
+            "username": "23f2001123",
+            "name": "Anshu Rajbhar ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001123/{size}/110382_2.png",
+            "flair_name": "aws-activity-group",
+            "flair_group_id": 891,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 22837,
+            "username": "Hermione_V",
+            "name": "Sneha Sarkar ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/hermione_v/{size}/165822_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Recording of Live of statistics - II",
+      "id": 211173,
+      "title": "Recording of Live of statistics - II",
+      "slug": "recording-of-live-of-statistics-ii",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-07-27T21:44:53.186Z",
+      "last_posted_at": "2026-07-28T04:36:28.983Z",
+      "bumped": true,
+      "bumped_at": "2026-07-28T04:36:28.983Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 34,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 50206,
+            "username": "Xyz",
+            "name": "Rohan Jha ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/xyz/{size}/120822_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 51249,
+            "username": "25f2008695",
+            "name": "Prerna Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008695/{size}/163818_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 12026,
+            "username": "AnkitS",
+            "name": "Ankit Sharma",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankits/{size}/156256_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Link TA Session videos please - Statistics 2",
+      "id": 189316,
+      "title": "Link TA Session videos please - Statistics 2",
+      "slug": "link-ta-session-videos-please-statistics-2",
+      "posts_count": 10,
+      "reply_count": 7,
+      "highest_post_number": 10,
+      "image_url": null,
+      "created_at": "2025-10-14T11:12:06.619Z",
+      "last_posted_at": "2025-10-14T17:58:08.583Z",
+      "bumped": true,
+      "bumped_at": "2025-10-14T17:58:08.583Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 246,
+          "name": "diploma-level",
+          "slug": "diploma-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        },
+        {
+          "id": 364,
+          "name": "term3-2025",
+          "slug": "term3-2025"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 37,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 46337,
+            "username": "dilips",
+            "name": "DILIP SIVARAMAN",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/dilips/{size}/119796_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 31125,
+            "username": "MursleenK",
+            "name": "Mursleen Khan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mursleenk/{size}/119923_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 36907,
+            "username": "Praveen1",
+            "name": "Praveen Mishra",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/praveen1/{size}/165469_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Spreadsheet link needed for May 2025 term",
+      "id": 174346,
+      "title": "Spreadsheet link needed for May 2025 term",
+      "slug": "spreadsheet-link-needed-for-may-2025-term",
+      "posts_count": 8,
+      "reply_count": 2,
+      "highest_post_number": 8,
+      "image_url": null,
+      "created_at": "2025-05-12T14:27:22.155Z",
+      "last_posted_at": "2025-05-13T14:07:28.602Z",
+      "bumped": true,
+      "bumped_at": "2025-05-13T14:07:28.602Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 112,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 36556,
+            "username": "AnushaK",
+            "name": "Anusha Karthikeyan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/anushak/{size}/169757_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 35981,
+            "username": "sarang27",
+            "name": "Sarang Balakrishnan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/sarang27/{size}/164552_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39630,
+            "username": "24f3000936",
+            "name": "BHAVEN",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3000936/{size}/110916_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 35761,
+            "username": "swathy",
+            "name": "Swathy",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/swathy/{size}/111463_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": true,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 719726,
+      "username": "25f2001205",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001205/{size}/177985_2.png",
+      "created_at": "2026-02-09T05:12:54.072Z",
+      "cooked": "<p>TA sessions are not recorded, but you can watch instructor sessions from the previous term because they are recorded and easily available on YouTube.</p>\n<p>If you want to watch instructor session, then this link will be very helpful : <a href=\"https://www.youtube.com/watch?v=0f76kWM13Wg&amp;list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs\" rel=\"noopener nofollow ugc\">https://www.youtube.com/watch?v=0f76kWM13Wg&amp;list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs</a></p>",
+      "post_number": 2,
+      "topic_id": 195741,
+      "url": "/t/statistic-2-ta-session-playlist/195741/2",
+      "accepter_username": "25f2008992"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 51298,
+        "username": "25f2008992",
+        "name": "Taniya",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 22851,
+        "username": "23f2004661",
+        "name": "Tarang",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png",
+        "post_count": 3,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 47966,
+        "username": "25f2001205",
+        "name": "-",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2001205/{size}/177985_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 51298,
+      "username": "25f2008992",
+      "name": "Taniya",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008992/{size}/112079_2.png"
+    },
+    "last_poster": {
+      "id": 22851,
+      "username": "23f2004661",
+      "name": "Tarang",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2004661/{size}/78579_2.png"
+    },
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=0f76kWM13Wg&list=PLS0oU19ihRFuT33R1BZgo_sECwYq82xjs",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 11,
+        "user_id": 22851,
+        "domain": "www.youtube.com",
+        "root_domain": "youtube.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

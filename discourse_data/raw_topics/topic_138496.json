@@ -1,0 +1,1383 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 496367,
+        "name": "Manoj Kumar",
+        "username": "23f2005102",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+        "created_at": "2024-07-05T07:07:31.250Z",
+        "cooked": "<p>Dear TAs,</p>\n<p>Pl release the mock quiz 1 solutions.</p>\n<p>Regards,<br>\nManoj.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-07-05T07:07:31.250Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 40,
+        "readers_count": 39,
+        "score": 23.0,
+        "yours": false,
+        "topic_id": 138496,
+        "topic_slug": "solution-for-mock-quiz-1",
+        "display_username": "Manoj Kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22511,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solution-for-mock-quiz-1/138496/1",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 496771,
+        "name": "Manoj Kumar",
+        "username": "23f2005102",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+        "created_at": "2024-07-05T16:19:46.163Z",
+        "cooked": "<p>Still waiting for the needful. Request for the needful ASAP.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-07-05T16:19:46.163Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 33,
+        "readers_count": 32,
+        "score": 11.6,
+        "yours": false,
+        "topic_id": 138496,
+        "topic_slug": "solution-for-mock-quiz-1",
+        "display_username": "Manoj Kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22511,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solution-for-mock-quiz-1/138496/2",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 497122,
+        "name": "Manoj Kumar",
+        "username": "23f2005102",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+        "created_at": "2024-07-06T07:20:11.647Z",
+        "cooked": "<p>Still waiting for the needful. Request for the needful ASAP.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-07-06T07:20:11.806Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 26,
+        "readers_count": 25,
+        "score": 10.2,
+        "yours": false,
+        "topic_id": 138496,
+        "topic_slug": "solution-for-mock-quiz-1",
+        "display_username": "Manoj Kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22511,
+          "username": "23f2005102",
+          "name": "Manoj Kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22511,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": "Automatically removed quote of whole previous post.",
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solution-for-mock-quiz-1/138496/3",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 497130,
+        "name": "Manoj Kumar",
+        "username": "23f2005102",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+        "created_at": "2024-07-06T07:25:40.681Z",
+        "cooked": "<p><a class=\"mention\" href=\"/u/nikita\">@Nikita</a>, <a class=\"mention\" href=\"/u/mayurg\">@mayurg</a>, <a class=\"mention\" href=\"/u/prashant2\">@Prashant2</a>, <a class=\"mention\" href=\"/u/ankits\">@AnkitS</a>, <a class=\"mention\" href=\"/u/23f2000345\">@23f2000345</a>, <a class=\"mention\" href=\"/u/andrew\">@andrew</a></p>\n<p>Request for the solution PDF for the mock for quiz 1, to be held on tommorow.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-07-06T07:25:40.681Z",
+        "reply_count": 1,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 27,
+        "readers_count": 26,
+        "score": 10.4,
+        "yours": false,
+        "topic_id": 138496,
+        "topic_slug": "solution-for-mock-quiz-1",
+        "display_username": "Manoj Kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 22511,
+          "username": "23f2005102",
+          "name": "Manoj Kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22511,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solution-for-mock-quiz-1/138496/4",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 497324,
+        "name": "Ankit Sharma",
+        "username": "AnkitS",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankits/{size}/156256_2.png",
+        "created_at": "2024-07-06T12:05:43.846Z",
+        "cooked": "<p>Here’s the solution PDF</p>\n<aside class=\"onebox allowlistedgeneric\" data-onebox-src=\"https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&amp;followup=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&amp;ifkv=AdF4I7759e3m-CMBJEEmKmX-OWDHWT5gVDznLSofgvNaRxTY66L6Ix31E9R-GwmbxAFqq_TcCV7RdQ&amp;osid=1&amp;passive=1209600&amp;service=wise&amp;flowName=GlifWebSignIn&amp;flowEntry=ServiceLogin&amp;dsh=S-1056702201%3A1720267546464109&amp;ddm=0\">\n  <header class=\"source\">\n\n      <a href=\"https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&amp;followup=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&amp;ifkv=AdF4I7759e3m-CMBJEEmKmX-OWDHWT5gVDznLSofgvNaRxTY66L6Ix31E9R-GwmbxAFqq_TcCV7RdQ&amp;osid=1&amp;passive=1209600&amp;service=wise&amp;flowName=GlifWebSignIn&amp;flowEntry=ServiceLogin&amp;dsh=S-1056702201%3A1720267546464109&amp;ddm=0\" target=\"_blank\" rel=\"noopener nofollow ugc\">accounts.google.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    \n\n<h3><a href=\"https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&amp;followup=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&amp;ifkv=AdF4I7759e3m-CMBJEEmKmX-OWDHWT5gVDznLSofgvNaRxTY66L6Ix31E9R-GwmbxAFqq_TcCV7RdQ&amp;osid=1&amp;passive=1209600&amp;service=wise&amp;flowName=GlifWebSignIn&amp;flowEntry=ServiceLogin&amp;dsh=S-1056702201%3A1720267546464109&amp;ddm=0\" target=\"_blank\" rel=\"noopener nofollow ugc\">Google Drive: Sign-in</a></h3>\n\n  <p>Access Google Drive with a Google account (for personal use) or Google Workspace account (for business use).</p>\n\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n",
+        "post_number": 5,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-07-06T12:05:43.846Z",
+        "reply_count": 1,
+        "reply_to_post_number": 4,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 21,
+        "readers_count": 20,
+        "score": 14.2,
+        "yours": false,
+        "topic_id": 138496,
+        "topic_slug": "solution-for-mock-quiz-1",
+        "display_username": "Ankit Sharma",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&followup=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&ifkv=AdF4I7759e3m-CMBJEEmKmX-OWDHWT5gVDznLSofgvNaRxTY66L6Ix31E9R-GwmbxAFqq_TcCV7RdQ&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1056702201%3A1720267546464109&ddm=0",
+            "internal": false,
+            "reflection": false,
+            "clicks": 9
+          }
+        ],
+        "read": false,
+        "user_title": "Course TA",
+        "title_is_group": false,
+        "reply_to_user": {
+          "id": 22511,
+          "username": "23f2005102",
+          "name": "Manoj Kumar",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "group_moderator": true,
+        "user_id": 12026,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solution-for-mock-quiz-1/138496/5",
+        "can_assign": false,
+        "user_cakedate": "2022-04-30",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 497388,
+        "name": "Manoj Kumar",
+        "username": "23f2005102",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+        "created_at": "2024-07-06T13:22:35.574Z",
+        "cooked": "<p>Thanks sir for the needful, regards, Manoj</p>",
+        "post_number": 6,
+        "post_type": 1,
+        "posts_count": 6,
+        "updated_at": "2024-07-06T13:22:35.574Z",
+        "reply_count": 0,
+        "reply_to_post_number": 5,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 18,
+        "readers_count": 17,
+        "score": 3.6,
+        "yours": false,
+        "topic_id": 138496,
+        "topic_slug": "solution-for-mock-quiz-1",
+        "display_username": "Manoj Kumar",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 12026,
+          "username": "AnkitS",
+          "name": "Ankit Sharma",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankits/{size}/156256_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 22511,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/solution-for-mock-quiz-1/138496/6",
+        "can_assign": false,
+        "user_cakedate": "2023-09-22",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      496367,
+      496771,
+      497122,
+      497130,
+      497324,
+      497388
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      798
+    ],
+    [
+      3,
+      797
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "2 marks bonus for stat 2",
+      "id": 215198,
+      "title": "2 marks bonus for stat 2",
+      "slug": "2-marks-bonus-for-stat-2",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-11T02:53:10.671Z",
+      "last_posted_at": "2026-09-11T06:30:48.923Z",
+      "bumped": true,
+      "bumped_at": "2026-09-11T06:30:48.923Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 27,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 63057,
+            "username": "25f2009103",
+            "name": "Abhilasha karn ",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/f6c823/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user": {
+            "id": 54771,
+            "username": "Shreyasi",
+            "name": "Shreyasi Kundu",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shreyasi/{size}/159597_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "About week 9-10",
+      "id": 215170,
+      "title": "About week 9-10",
+      "slug": "about-week-9-10",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-09-10T12:48:26.503Z",
+      "last_posted_at": "2026-09-10T12:51:57.573Z",
+      "bumped": true,
+      "bumped_at": "2026-09-10T12:51:57.573Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 366,
+          "name": "term2-2026",
+          "slug": "term2-2026"
+        },
+        {
+          "id": 44,
+          "name": "extra-resources",
+          "slug": "extra-resources"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 33,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 25210,
+            "username": "23f30002661",
+            "name": "Cherukuru Poorna Chandrika ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f30002661/{size}/67520_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 17223,
+            "username": "23f1001758",
+            "name": "anshv",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1001758/{size}/174522_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 39,
+      "name": "clarification",
+      "slug": "clarification"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Solution for Mock quiz 1",
+  "id": 138496,
+  "title": "Solution for Mock quiz 1",
+  "posts_count": 6,
+  "created_at": "2024-07-05T07:07:31.054Z",
+  "views": 50,
+  "reply_count": 4,
+  "like_count": 1,
+  "last_posted_at": "2024-07-06T13:22:35.574Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "solution-for-mock-quiz-1",
+  "category_id": 24,
+  "word_count": 77,
+  "deleted_at": null,
+  "user_id": 22511,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_138496",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 6,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Mock solutions for quiz 1",
+      "id": 67732,
+      "title": "Mock solutions for quiz 1",
+      "slug": "mock-solutions-for-quiz-1",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2022-10-14T17:55:28.448Z",
+      "last_posted_at": "2022-10-14T17:55:28.626Z",
+      "bumped": true,
+      "bumped_at": "2022-10-14T17:55:28.626Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 45,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 14,
+            "username": "mayurg",
+            "name": "Mayur",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mayurg/{size}/15_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Is the solution for Mock 1 relwased yet ? I could see solution only for Mock for quiz 1",
+      "id": 71151,
+      "title": "Is the solution for Mock 1 relwased yet ? I could see solution only for Mock for quiz 1",
+      "slug": "is-the-solution-for-mock-1-relwased-yet-i-could-see-solution-only-for-mock-for-quiz-1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-11-18T05:02:57.901Z",
+      "last_posted_at": "2022-11-19T05:31:16.749Z",
+      "bumped": true,
+      "bumped_at": "2022-11-19T05:31:16.749Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 77,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 13727,
+            "username": "priyanka_2703",
+            "name": "priyanka mukherjee",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/priyanka_2703/{size}/49903_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7007,
+            "username": "RAVIKANT_LALITKISHOR",
+            "name": "RAVIKANT LALITKISHORE JOSHI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ravikant_lalitkishor/{size}/43849_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Statistics 2 mock test solution",
+      "id": 79132,
+      "title": "Statistics 2 mock test solution",
+      "slug": "statistics-2-mock-test-solution",
+      "posts_count": 8,
+      "reply_count": 5,
+      "highest_post_number": 8,
+      "image_url": null,
+      "created_at": "2023-02-25T04:12:30.304Z",
+      "last_posted_at": "2023-02-25T15:08:15.217Z",
+      "bumped": true,
+      "bumped_at": "2023-02-25T15:08:15.217Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 91,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 715,
+            "username": "Aerobender",
+            "name": "Utsa Dastidar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/aerobender/{size}/17036_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 15626,
+            "username": "Puja",
+            "name": "Puja Ghosh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/puja/{size}/69895_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 14169,
+            "username": "akasharma",
+            "name": "Akash Sharma ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/akasharma/{size}/116511_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 13471,
+            "username": "PRASHANT_PRIYADARSHI",
+            "name": "PRASHANT PRIYADARSHI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/prashant_priyadarshi/{size}/31608_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 6952,
+            "username": "21f2000705",
+            "name": "rebba chandrasekhar",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000705/{size}/13697_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Mock Test End term Solution document not available in portal",
+      "id": 60430,
+      "title": "Mock Test End term Solution document not available in portal",
+      "slug": "mock-test-end-term-solution-document-not-available-in-portal",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2022-08-05T01:50:46.578Z",
+      "last_posted_at": "2022-08-05T10:28:56.527Z",
+      "bumped": true,
+      "bumped_at": "2022-08-05T10:28:56.527Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 91,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 6290,
+            "username": "21f2000549",
+            "name": "Ramesh Kumar chandran",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000549/{size}/40_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 25,
+            "username": "Nikita",
+            "name": "Nikita Kumari",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/nikita/{size}/772_2.png",
+            "flair_name": "course_support",
+            "flair_url": "scale-balanced",
+            "flair_bg_color": "0040ff",
+            "flair_color": "1affc6",
+            "flair_group_id": 41,
+            "primary_group_name": "course_support",
+            "trust_level": 4
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 8470,
+            "username": "21f1002538",
+            "name": "Rishabh Singh",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f1002538/{size}/79946_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 8489,
+            "username": "21f2000817",
+            "name": "Sachin Panchal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f2000817/{size}/14200_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 1909,
+            "username": "Sumit26",
+            "name": "Sumit Pandey",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/5fc32e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Solution of Mock for Quiz 1",
+      "id": 67676,
+      "title": "Solution of Mock for Quiz 1",
+      "slug": "solution-of-mock-for-quiz-1",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2022-10-14T11:18:44.711Z",
+      "last_posted_at": "2022-10-14T12:51:07.982Z",
+      "bumped": true,
+      "bumped_at": "2022-10-14T12:51:07.982Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 31,
+          "name": "quiz",
+          "slug": "quiz"
+        },
+        {
+          "id": 145,
+          "name": "mock",
+          "slug": "mock"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 41,
+      "category_id": 24,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 13964,
+            "username": "21f3001472",
+            "name": "H Sathvika Varsa",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/21f3001472/{size}/91664_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 14364,
+            "username": "22f2001362",
+            "name": "Anonymous",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/22f2001362/{size}/45392_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 497388,
+      "username": "23f2005102",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+      "created_at": "2024-07-06T13:22:35.574Z",
+      "cooked": "<p>Thanks sir for the needful, regards, Manoj</p>",
+      "post_number": 6,
+      "topic_id": 138496,
+      "url": "/t/solution-for-mock-quiz-1/138496/6",
+      "accepter_username": "23f2005102"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "discourse_zendesk_plugin_zendesk_id": null,
+  "discourse_zendesk_plugin_zendesk_url": "https://your-url.zendesk.com/agent/tickets/",
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 22511,
+        "username": "23f2005102",
+        "name": "Manoj Kumar",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png",
+        "post_count": 5,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 12026,
+        "username": "AnkitS",
+        "name": "Ankit Sharma",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/ankits/{size}/156256_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 22511,
+      "username": "23f2005102",
+      "name": "Manoj Kumar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png"
+    },
+    "last_poster": {
+      "id": 22511,
+      "username": "23f2005102",
+      "name": "Manoj Kumar",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2005102/{size}/68387_2.png"
+    },
+    "links": [
+      {
+        "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&followup=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1abDwu47FQyh6Q_5N-NmUuYsU3GiA-80a%2Fview%3Fusp%3Ddrivesdk&ifkv=AdF4I7759e3m-CMBJEEmKmX-OWDHWT5gVDznLSofgvNaRxTY66L6Ix31E9R-GwmbxAFqq_TcCV7RdQ&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1056702201%3A1720267546464109&ddm=0",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 9,
+        "user_id": 12026,
+        "domain": "accounts.google.com",
+        "root_domain": "google.com"
+      }
+    ]
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}

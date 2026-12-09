@@ -1,0 +1,1125 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 477335,
+        "name": "Vansh Jain",
+        "username": "24f2003255",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/3be4f8/{size}.png",
+        "created_at": "2024-06-09T12:30:25.566Z",
+        "cooked": "<p>why is the answer 2? i can only find an error with was being an adjective. Can someone please help me find the other error.<br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png\" data-download-href=\"/uploads/short-url/Aojc7vrNrDkTVflnKC82T8E4hbf.png?dl=1\" title=\"2024-06-09 17_55_32-Window\" rel=\"noopener nofollow ugc\"><img src=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d_2_690x282.png\" alt=\"2024-06-09 17_55_32-Window\" data-base62-sha1=\"Aojc7vrNrDkTVflnKC82T8E4hbf\" width=\"690\" height=\"282\" srcset=\"https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d_2_690x282.png, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png 1.5x, https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png 2x\" data-dominant-color=\"FBFBFB\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">2024-06-09 17_55_32-Window</span><span class=\"informations\">942×385 25 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-09T12:30:25.566Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 37,
+        "readers_count": 36,
+        "score": 17.4,
+        "yours": false,
+        "topic_id": 133316,
+        "topic_slug": "doubt-in-sanity-of-data-ungraded-assignment",
+        "display_username": "Vansh Jain",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png",
+            "internal": false,
+            "reflection": false,
+            "title": "ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png",
+            "clicks": 0
+          }
+        ],
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32701,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-sanity-of-data-ungraded-assignment/133316/1",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true,
+        "can_vote": false
+      },
+      {
+        "id": 477352,
+        "name": "Balusu Sri Koushik Chowdhary",
+        "username": "Koushik_24f2001929",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png",
+        "created_at": "2024-06-09T12:53:06.845Z",
+        "cooked": "<p>Saturday letter count is not 3 and was is not adjective it is a verb</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-09T12:53:06.845Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 31,
+        "readers_count": 30,
+        "score": 41.2,
+        "yours": false,
+        "topic_id": 133316,
+        "topic_slug": "doubt-in-sanity-of-data-ungraded-assignment",
+        "display_username": "Balusu Sri Koushik Chowdhary",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 30284,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-sanity-of-data-ungraded-assignment/133316/2",
+        "can_assign": false,
+        "user_cakedate": "2024-06-02",
+        "user_birthdate": "1904-04-26",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": true,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 477962,
+        "name": "Archit Samvart",
+        "username": "Archit_Samvart",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/archit_samvart/{size}/66772_2.png",
+        "created_at": "2024-06-10T04:58:04.142Z",
+        "cooked": "<p>Saturday 's letter count is not 4 and was is a verb …not adjective , so there are 2 mistakes.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-10T04:58:04.142Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 20,
+        "readers_count": 19,
+        "score": 4.0,
+        "yours": false,
+        "topic_id": 133316,
+        "topic_slug": "doubt-in-sanity-of-data-ungraded-assignment",
+        "display_username": "Archit Samvart",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 16417,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-sanity-of-data-ungraded-assignment/133316/3",
+        "can_assign": false,
+        "user_cakedate": "2023-01-27",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      },
+      {
+        "id": 478280,
+        "name": "Vansh Jain",
+        "username": "24f2003255",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/3be4f8/{size}.png",
+        "created_at": "2024-06-10T12:29:48.938Z",
+        "cooked": "<p>Ok actually I didn’t know we have to refer to the dataset. I didn’t read the question properly</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2024-06-10T12:29:48.938Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 15,
+        "readers_count": 14,
+        "score": 3.0,
+        "yours": false,
+        "topic_id": 133316,
+        "topic_slug": "doubt-in-sanity-of-data-ungraded-assignment",
+        "display_username": "Vansh Jain",
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_bg_color": "",
+        "flair_color": "",
+        "flair_group_id": 294,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": false,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 30284,
+          "username": "Koushik_24f2001929",
+          "name": "Balusu Sri Koushik Chowdhary",
+          "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "can_act": true
+          },
+          {
+            "id": 6,
+            "can_act": true
+          },
+          {
+            "id": 3,
+            "can_act": true
+          },
+          {
+            "id": 4,
+            "can_act": true
+          },
+          {
+            "id": 8,
+            "can_act": true
+          },
+          {
+            "id": 10,
+            "can_act": true
+          },
+          {
+            "id": 7,
+            "can_act": true
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 32701,
+        "hidden": false,
+        "trust_level": 0,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/doubt-in-sanity-of-data-ungraded-assignment/133316/4",
+        "can_assign": false,
+        "user_cakedate": "2024-06-04",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": true
+      }
+    ],
+    "stream": [
+      477335,
+      477352,
+      477962,
+      478280
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      913
+    ],
+    [
+      3,
+      912
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "id": 221475,
+      "title": "An issue regarding computational thinking week 7 graded assessment answers",
+      "slug": "an-issue-regarding-computational-thinking-week-7-graded-assessment-answers",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/optimized/3X/1/d/1d47260c16570693d2d85f74e26e7b827981d028_2_768x1024.jpeg",
+      "created_at": "2026-12-07T15:17:20.930Z",
+      "last_posted_at": "2026-12-07T15:17:21.136Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T15:17:21.136Z",
+      "archetype": "regular",
+      "unseen": true,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 37,
+          "name": "operational",
+          "slug": "operational"
+        },
+        {
+          "id": 372,
+          "name": "term3-2026",
+          "slug": "term3-2026"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 15,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 64191,
+            "username": "26f3000939",
+            "name": "Shivansh Vatsaya",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/54ee81/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "Doubt in Sanity of Data - Ungraded Assignment",
+  "id": 133316,
+  "title": "Doubt in Sanity of Data - Ungraded Assignment",
+  "posts_count": 4,
+  "created_at": "2024-06-09T12:30:25.387Z",
+  "views": 48,
+  "reply_count": 1,
+  "like_count": 2,
+  "last_posted_at": "2024-06-10T12:29:48.938Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "doubt-in-sanity-of-data-ungraded-assignment",
+  "category_id": 20,
+  "word_count": 88,
+  "deleted_at": null,
+  "user_id": 32701,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_133316",
+  "draft_sequence": 0,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": true
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 3,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 942,
+      "height": 385,
+      "url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/f/f/ff0dbdc3ebdeb38b37d8f73581b003bcf682f81d.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "tags_disable_ads": false,
+  "related_topics": [
+    {
+      "fancy_title": "Sanity of Data",
+      "id": 97438,
+      "title": "Sanity of Data",
+      "slug": "sanity-of-data",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/3/5/358a1cb19fd49add7e9a6d38d8bd3e7ba4e3c3b0.png",
+      "created_at": "2023-07-31T17:48:46.503Z",
+      "last_posted_at": "2023-07-31T18:34:35.020Z",
+      "bumped": true,
+      "bumped_at": "2023-07-31T18:34:35.020Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 28,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 19624,
+            "username": "23f2001476",
+            "name": "DIPALI KUMARI",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2001476/{size}/67290_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster, Accepted Answer",
+          "user": {
+            "id": 18578,
+            "username": "Manaswi",
+            "name": "Siripurapu Manaswi",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/manaswi/{size}/66738_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "CT activity 1.6 question 1",
+      "id": 132556,
+      "title": "CT activity 1.6 question 1",
+      "slug": "ct-activity-1-6-question-1",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2024-06-06T11:34:00.526Z",
+      "last_posted_at": "2024-06-07T07:55:12.812Z",
+      "bumped": true,
+      "bumped_at": "2024-06-07T07:55:12.812Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 27,
+          "name": "activity-question",
+          "slug": "activity-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 4,
+      "views": 66,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 32724,
+            "username": "Siddharth1",
+            "name": "Siddharth",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/s/76d3ee/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 30781,
+            "username": "24f20012118",
+            "name": "Om Prashant Buddhiwant",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f20012118/{size}/99777_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 32251,
+            "username": "Shivansh_dutt",
+            "name": "Shivansh Dutt",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/shivansh_dutt/{size}/119620_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Wrong options",
+      "id": 187569,
+      "title": "Wrong options",
+      "slug": "wrong-options",
+      "posts_count": 6,
+      "reply_count": 4,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2025-09-22T07:11:19.106Z",
+      "last_posted_at": "2025-09-22T10:51:43.480Z",
+      "bumped": true,
+      "bumped_at": "2025-09-22T10:51:43.480Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 39,
+          "name": "clarification",
+          "slug": "clarification"
+        },
+        {
+          "id": 245,
+          "name": "foundation-level",
+          "slug": "foundation-level"
+        },
+        {
+          "id": 341,
+          "name": "term2-2025",
+          "slug": "term2-2025"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 47,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 50679,
+            "username": "25f2008175",
+            "name": "Kuldeep ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/25f2008175/{size}/119137_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 42261,
+            "username": "24f3004375",
+            "name": "Rishabh ",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3004375/{size}/120025_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 32349,
+            "username": "mr.sheikhazad",
+            "name": "Sheikh Azad",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/mr.sheikhazad/{size}/66863_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Week-4 Graded-Question - Answers coded incorrectly",
+      "id": 153513,
+      "title": "Week-4 Graded-Question - Answers coded incorrectly",
+      "slug": "week-4-graded-question-answers-coded-incorrectly",
+      "posts_count": 37,
+      "reply_count": 23,
+      "highest_post_number": 37,
+      "image_url": "https://europe1.discourse-cdn.com/flex013/uploads/iitm/original/3X/5/8/58c11a386f7ba3f783af2bef9ce963421d5f666b.png",
+      "created_at": "2024-10-23T19:23:50.717Z",
+      "last_posted_at": "2024-10-26T13:45:53.838Z",
+      "bumped": true,
+      "bumped_at": "2024-10-26T13:45:53.838Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 6,
+          "name": "week-4",
+          "slug": "week-4"
+        },
+        {
+          "id": 28,
+          "name": "graded-question",
+          "slug": "graded-question"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 14,
+      "views": 134,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 3,
+      "has_accepted_answer": false,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 40873,
+            "username": "Hari2024",
+            "name": "Hari Raghavendar R",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/h/87869e/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 40221,
+            "username": "24f2007059",
+            "name": "Ramesh Swaminathan",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f2007059/{size}/111045_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 16417,
+            "username": "Archit_Samvart",
+            "name": "Archit Samvart",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/archit_samvart/{size}/66772_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 39791,
+            "username": "karthik.b",
+            "name": "Karthik Basu",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/k/c57346/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 38208,
+            "username": "24f3002449",
+            "name": "Dhriti Jindal",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/24f3002449/{size}/111723_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Error in answers of week 3 graded assignment ct",
+      "id": 93475,
+      "title": "Error in answers of week 3 graded assignment ct",
+      "slug": "error-in-answers-of-week-3-graded-assignment-ct",
+      "posts_count": 7,
+      "reply_count": 4,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2023-06-28T18:39:14.696Z",
+      "last_posted_at": "2023-06-29T08:03:04.429Z",
+      "bumped": true,
+      "bumped_at": "2023-06-29T08:03:04.429Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": true,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 270,
+          "name": "graded-assignment",
+          "slug": "graded-assignment"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 47,
+      "category_id": 20,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": true,
+      "can_have_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 18457,
+            "username": "23f2002628",
+            "name": "Sarthak Mehra",
+            "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/a698b9/{size}.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 0
+          }
+        },
+        {
+          "extras": null,
+          "description": "Accepted Answer",
+          "user": {
+            "id": 16910,
+            "username": "23f1000257",
+            "name": "Shivanshu Narayan Mall",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f1000257/{size}/70216_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 20400,
+            "username": "salins13",
+            "name": "Salin",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/salins13/{size}/66937_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 17532,
+            "username": "23f2000493",
+            "name": "Rohith R",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/23f2000493/{size}/68127_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 18200,
+            "username": "PujithramV",
+            "name": "VEMANA VENKATA PUJITHRAM",
+            "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/pujithramv/{size}/67005_2.png",
+            "flair_name": "ds-students",
+            "flair_group_id": 294,
+            "primary_group_name": "ds-students",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "summarizable": true,
+  "has_cached_summary": false,
+  "can_assign": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "rocket",
+    "-1"
+  ],
+  "accepted_answers": [
+    {
+      "id": 477352,
+      "username": "Koushik_24f2001929",
+      "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png",
+      "created_at": "2024-06-09T12:53:06.845Z",
+      "cooked": "<p>Saturday letter count is not 3 and was is not adjective it is a verb</p>",
+      "post_number": 2,
+      "topic_id": 133316,
+      "url": "/t/doubt-in-sanity-of-data-ungraded-assignment/133316/2"
+    }
+  ],
+  "has_accepted_answer": true,
+  "shared_issue_count": 0,
+  "user_created_shared_issue": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": true,
+  "can_vote": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "can_create_post": true,
+    "can_reply_as_new_topic": true,
+    "can_flag_topic": true,
+    "participants": [
+      {
+        "id": 32701,
+        "username": "24f2003255",
+        "name": "Vansh Jain",
+        "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/3be4f8/{size}.png",
+        "post_count": 2,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 0
+      },
+      {
+        "id": 30284,
+        "username": "Koushik_24f2001929",
+        "name": "Balusu Sri Koushik Chowdhary",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/koushik_24f2001929/{size}/67742_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      },
+      {
+        "id": 16417,
+        "username": "Archit_Samvart",
+        "name": "Archit Samvart",
+        "avatar_template": "/user_avatar/discourse.onlinedegree.iitm.ac.in/archit_samvart/{size}/66772_2.png",
+        "post_count": 1,
+        "primary_group_name": "ds-students",
+        "flair_name": "ds-students",
+        "flair_url": null,
+        "flair_color": "",
+        "flair_bg_color": "",
+        "flair_group_id": 294,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 32701,
+      "username": "24f2003255",
+      "name": "Vansh Jain",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/3be4f8/{size}.png"
+    },
+    "last_poster": {
+      "id": 32701,
+      "username": "24f2003255",
+      "name": "Vansh Jain",
+      "avatar_template": "https://avatars.discourse-cdn.com/v4/letter/2/3be4f8/{size}.png"
+    }
+  },
+  "pending_posts": [],
+  "bookmarks": []
+}
