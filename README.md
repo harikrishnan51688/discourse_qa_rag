@@ -4,8 +4,8 @@ Production-ready Retrieval-Augmented Generation (RAG) application built over sol
 
 ## Architecture
 
-- **Vector Database (`pgvector`)**: `pgvector/pgvector:pg16` storing chunked Discourse Q&A threads with cosine similarity (`langchain-postgres`) and JSONB metadata (`topic_id`, `url`, `is_accepted_answer`, `content_hash`).
-- **Incremental Ingestion**: Idempotent pipeline that cleans Discourse image placeholders, splits long threads with `RecursiveCharacterTextSplitter`, hashes thread content, and skips unchanged topics on re-runs.
+- **Vector Database (`pgvector`)**: storing chunked Discourse Q&A threads with cosine similarity and JSONB metadata.
+- **Incremental Ingestion**: Idempotent pipeline that cleans Discourse image placeholders, splits long threads with, hashes thread content, and skips unchanged topics on re-runs.
 - **RAG Orchestration (`LangGraph`)**:
   1. `rewrite_query` — condenses multi-turn follow-up questions into standalone search queries.
   2. `retrieve` — queries pgvector, deduplicates chunks per `topic_id`, and filters by `MIN_SIMILARITY`.
