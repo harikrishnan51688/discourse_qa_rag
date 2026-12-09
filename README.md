@@ -13,35 +13,6 @@ Production-ready Retrieval-Augmented Generation (RAG) application built over sol
   4. `generate` — streams grounded TA responses with structured source citations.
 - **Web UI (`Streamlit`)**: Streaming multi-turn chat with source citations, a raw pgvector Retrieval Explorer, and a Knowledge Base management tab for incremental re-ingestion and Discourse scraping.
 
-## Project Structure
-
-```text
-├── Dockerfile
-├── docker-compose.yml
-├── pyproject.toml
-├── requirements.txt
-├── .env.example
-├── sql/
-│   └── init.sql
-├── discourse_data/
-│   ├── qa_units.jsonl
-│   └── raw_topics/
-├── scripts/
-│   ├── scrape.py
-│   ├── ingest.py
-│   ├── check_retrieval.py
-│   └── cli_chat.py
-├── src/discourse_rag/
-│   ├── config.py
-│   ├── logging_config.py
-│   ├── scraper/
-│   ├── ingestion/
-│   ├── vectorstore/
-│   ├── rag/
-│   └── ui/
-│       └── app.py
-└── tests/
-```
 
 ## Quick Start (Docker)
 
